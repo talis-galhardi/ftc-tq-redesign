@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Fatec Taquaritinga — Faculdade de Tecnologia pública e gratuita do Centro Paula Souza. Cursos, vestibular, editais e Área do Aluno.">
+<meta name="theme-color" content="#B20000">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAwFBMVEX+/v45U2CwDRXp6etRaHO7xMkAAAC0HCR1h5CNnKPZio7///////////+rtrxccny3JCvMZGnclpnDy8/sx8lleYOGlp6Zp62yFBvfnqHQ1tnjqq3x1Nb///9CW2fESlDZ3uG/O0LIVly7MDeirrSxvMHRcXXVfoLgn6Lpu73qv8IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACMM1bHAAAAQHRSTlP+//////8A/////xCB1f///////////////////y3/////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAA4b+tJQAAATZJREFUeNqFk+mWgyAMhZPggktxrTraVtvZ5/0fcAgu5wzi9P4BSQ73kyQQBEl6AqdOaRIEEFzhH10DSHitlB3plTBrAikvHgor4bycpMD+Aj37hvVkxvPxLIw42UhhA/VlS29xlgRoli36NRVbQuSxEFum8WaJmErbFntNg+vnnS5/4xXeAJSmyUMjyq0LIkaQ2A7E6sKwsBIyVIzQf1DhflXECSZt80qDM17x07yhFNQJZ8KCoAa6ux0yfAe44VTQ5xGCgF7b5PTtjPuM0KK8UAcHCA3XWJU0HiH4xuZBsTNuasB/GlJ9gJAZm5rCI4TI2MT0cCd4WLGNGHdNsCHISGqEzm6CDcEo+tk1wXqDbwSxo9Tr2NWxVk5fu3C67EbTSGSXOp1HT6ssX7R2vZI8H95n4/8LxLMM2IEjd1wAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiRmF0ZWMgVGFxdWFyaXRpbmdhIiwic2hvcnRfbmFtZSI6IkZhdGVjIFRRIiwibGFuZyI6InB0LUJSIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiI0ZGRkZGRiIsInRoZW1lX2NvbG9yIjoiI0IyMDAwMCIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQU1BQUFCbEFwdzFBQUFBd0ZCTVZFWCsvdjQ1VTJDd0RSVUFBQUJTYUhULy8vOTFoNUN0dDczdDZlcUptYUgvLy8rWXBxM1AxZGhEVzJqS1hXSmxlWU83dzhqMDMrRC8vLy8vLy8reEV4ci8vLytEazV2RXk4L2ZuYURudDduLy8vL0RSMDFjY255NEp5N3F2c0RYaDR2c3hjZnkxdGovLy8rMEdpTE5aMjNpcWF1aXJyVFVmWUhSZEhuZDRlUEhWRnE4TXpxenZjTGNsSmkvTzBIQVBrVmdkWC9hM3VIZ242Si9rSmdBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUM3OUtsa0FBQUFRSFJTVGxQKy8vOEEvdzMvLy8vL3pmLy8vLy8vLy8rdVdmK04vLy8vLzIzLy8vLy8vLy8vS1AvLy8vLy8vLy8vLy8vLy8vLy8vLy8vQUFBQUFBQUFBQUFBQUFBQUpnaGVHUUFBQndCSlJFRlVlTnJkbld0am9qb1FoZ2NGUk5ERkJjWDEwbnBwdGJXMTNjdjUvLy90dEZVUmlBTVRLdWxNNTdzNkw4bVR1UVFUYUplWnM0Nm5rZS9ERjVudlI5TjQ3WlM2Q0NYZVR5TmdZZEhVMFJmZ3hFeThQNDRGcXVHeUFHY0U3R3pra0FWd2RCK1ZBQmNtRDdDMUN4TkpFYkQyZ2JINTZ5b0JNVEMzdUZRQTE5bGZRa0pPZ09PREFQTWRUSUFNL3dzS1FKNy9lUVVnMFArY0FwRG9mMVpCS21BRW9teFVGQkNETUl2ekF0WWd6dFpaQWJJQXlHRndFREFGZ1RZOUMzQkFwRG1wZ0pGTUFhT1RBS0VEY0JnQ2tEc0FoeUVBd1FQd01RUWdNSWJsb3RtYkFGTC9wQk9HYyt2ZCtrRWpyb3pEb3lWYUhhTjNBYlFaMUxkT05tOUVRUHI5ZmMwNUJMUWcxa3Y5dDl4R0JpRDkrbEF6bUFGeEJwMEZOREtGZ3ZUck82QTNoNEEyZzVLemdGNFRBc0wwNnozTmRRaG9lZWo4TEtBSi83MzAyMjNkbkJSaVRZYkRKZ1RzYXhNV3cwanZDVm5kSmdTNDZkZHZkVk5TSURFOHNHcENSalM3Tm1FUitIcUxSQ01NbndlNHIvdFJueVlnclA4TGVvdTBxeStBWkEySE1iZlpJSk9MdzUxRzg0aG1na3d1RHZlYWZUNE5aYTFKczc4UU5CdGtjcXVjRFkzbUVRMGhrQWxqVFR5aW5UcEJ2ZVh0aDYydTh3dVpNR2E1WGNXQzdiWnpzbkV4VGU1VVdtQXJFM1F5YkIxczZGMUZRTmVpVy80WHQ1YVduV3FsMzYyVHJhNjhUT3NLc1BVRW5QS3Mwd0MwN3E3TmNLWFpHRHdrTzA3QVNUb0FUOWRtdU5KY0xINlE3UGl4eDFUQXk5VVpycklPc2o1cUlYQnpaUVFDRFI5MlNBcEZzbU5IeFd0ZEdZRjVYUVIybWdMMnpTQUFOWmFSZWdnY1Y3RDdWTURDT01POXp5RGdOb1FBdUhhSjlTOHRJMHFXL0Q2N3Fpdzg4ck5LL2I4eDBsL05ScmtReTVKMXNyVEZ0UkhRRUJCZ0dZaE9JVHE3TWdMMFhOaXlCbGdBMXlsRTB6eWlkV3RFQUpvSWVWYXRRdlM4aUE2TitOKzdFRW5WQUs1UmlKN3ppSmtSQWNHVkVmRHVEQ013UjUvelhNa1JGajhxYlhZbW9EVXhqVUFmalgrRHd1eW1tV2NhZ1FRdHhnNnUvTkR6LzdkeEJQWllmTENMNnlQSnpFY0J0Sm84RE0ydDVnd3lnb0NuZ2NDRG52OW1vc0FZclNaVkJHYmNFUWl3dVZVUGdZY3ZqZ0xLNnFTN2lDNU5Sd0ViWFY3SGhSU0JaSy9HRWZnUFErQUk5M09HejRkZmwyd3p1VDBiR0VkZ2dFVUJ0OUJxTURXOWRSRkE1OVlCN2sxR3dJcUwveDVhVFk0VnVNK3RCa09scm03TExzRG1sb3JBUFJzQmlkcVhWYU9BaXNDR2pRQ2Jnc0NBTHdLMEtPRHhSV0NNOWhSVkJNNkZZdXVSallBdXBabzhJTERram9CZGtVb3ZURmVLdWxFQTM1aFJVdWxuQVZGQXJTYnZPT1lST0FMOUl0eEw0Mm55cHhEb0tRaGtVdWs3NEloQWw0N0FFM0NNQW1ncVBWY1FlSkdGUUNBUmdaMmliTUVkZ1FSRkFJb0l6TmdJNkZBUStLTTBWQlpzQkxqMGFuTENIWUc1eEdvUzBDaWdic3pjY0t3bXgvUzlTWjZwZEplQ3dKWnZLcDE5em1IRjN1UVR4MVRhbyt4TnFxbjBQY3RhSUo5SC9Dbkd0eFZMQkJKMEQxalpudDl3UjhCRmgrWXYzeWlBdndhUktBamN5RUpBMlp2a21VcWpyMEgweXZZbSthVFNPQUtCVWswK2MweWwvNklJS0EwVm5oc3pXM1I3WG1tb1RFeHZ2ZXZXQWpZNk5HTVpDS0FObFNQY3J4d1hVWSsrTjVtdEp2K3hqQUplZVVObHduSmpKc0dxeVo0UzMxajJGTFBQT2FIdlRUNnhSR0NQYmN5RVNoVGcwMVBjb3dnb1ZjNEx5MVRhcFcvUFA1bCtmMGtYQVkxcWtrOGVzYU9uMGl1V2VjUUFTNlYzU256TElEQmtpVURWM3VRUGpxazBqb0JiVmszeTZVcjNwQ01RWUQxRnJ3d0JDVkZnb1B5ZmI4WWRnVzFGUTRYbHhveUgvbTlTcVhJMkxCc3FuVnB2dWc2Qkl3SkpCZHpzRVJoZ1hlbGpLczBlQWE5OFk0Wm5OWWtpb0tiU0R5ejNKbDNDYTM0VzQ0WktGb0c5eERkZGQvUnFjaU1MZ2IwU0JlNWxJWkNVdmVuNnhCS0JNWDE3L2gvSDl3djZGWHRtdjFpbTBnRWxsZmFLRFpWWFBqTW9KRFJVNWtvMStTQUxnYTVTVFM1WlJnSGJ6WmhkMmxBQmxxL0pWWnl3d3pPVkR1bW53N0JNcFlGK3dnN1AxL3g2RkFISy94MkdMS09BVEFUbTlFT212aE1DSzVZN1N4WG5yRDJ5VEtVSDlET2FXUDV2OGczaTdnWExCbVIzcXh5d3c2aWFoRG9IN0xSYVB5VUs0SW1BaHQzd1JJQnNTNWJiOC9WbWtKRW9VUDhTSSsvbkpWczlHMFhBcnkxZ1FqaHE1TjZFZ09qenFIN2xDVHNSakQ2LzJIL2xDVHRUaUQrUEttWW1Xbkl4MUx4SzdabkpJVk5ycUhlUmtjZmxoQjJIZUkxTDBUWUUvMDI4NWhkUkw5SXBHdVhJdFptUlcrR2czbVZZUXlhSFREbmt5NlMwbzhCdzVwbVlRYld2OHpya0VSNkw2N3pFWDZnbS9rbzcrWmNLaXIvV1VmN0Ztakt2Tm8yLzArV3k0cS8zbFgvQnN2d3JydHRPSk1uL3lQbCsxN3hMVXBEeFB5dEFqSUtzL3prQlFqaUlzdjduQmJRZEFXdlJLT2QvUVlDQWVCQVhIQzRLYUs5WmcrQ3YyMVVDMmc3alFaZzY3V29CZkVrWU9SZWN2U1RnVGNKVWlQdVlnUGVKeEdwSmpXSUhjUlFUOERFTVREUkVVd2Yzc2tUQXg1b1VUeVAveTlZbDM0K204YnJjdy84Qjd5dDc2T2l0VEFzQUFBQUFTVVZPUks1Q1lJST0iLCJzaXplcyI6IjE5MngxOTIiLCJ0eXBlIjoiaW1hZ2UvcG5nIiwicHVycG9zZSI6ImFueSJ9LHsic3JjIjoiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FNQUFBRERwaVRJQUFBQXdGQk1WRVgrL3Y0NVUyQ3dEUlZpZG9GRlhXcnc2dXZOMDlmdXpjNVFaM1BqcXExMGhvK1lwcXk1S1RDcXRicU1tNks2dzhpRWxKekV5OCt5RkJ2T2FXN3gxdGRkY24zRFNVL2NsWmpudDduSFZWdlhoWW15dk1IUmRIamZuYUMxSENTOE5EdmQ0ZVRaM3VHaHJiVDAzK0MvT2tIS1hHSFZmWUZnZFgvcXZzSEFQa1hnbjZKL2tKZ0FBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFCUUEydi9BQUFBUUhSU1RsUC8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy93QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUF6RnUzOUFBQURVTkpSRUZVZU5ydG5XdHoya2dRUlZzV0VrSVlCQmo1aFYrWTJFNTIvLy8vMjFSdDFXNGdFcHFIQnFWSDUzd09GWnNaUzNkdTMrNFJBUUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBZ0Y3STF0WGlYM1pWenRjeEl2WnA4aHVGcWkyUS9mWWJGRytzcXpGRjBzQkswMjlRSy8vNUI2WnAvWk5TMFMrd1NOZ0FIbFNKOWlkQXd5c3NtYk93cGl3Yk40Q2lMekJyK3ZtUnNjWjhOVzZBU3M4dnNHdjQ4UXZXMVU4Q0pKbWVYMkNPQlBBaGIxei9RcmtFV0xPd1BoSTZTWmE2SDJFVDF0V1lWZU1HVVBRWHRGWitpUDBUSDZCSm9ud0hjd2dVUHgrd1Z2NExWS3lyM3lGZ3FWekVacXlyM3lHZzBuMElSQVA2SGdMMnV0OEFLZXRxVEtsZEF5Wm93UDQxWUtIN0VFZ2hRUHdLS1pxTzBVaUFBSDlBbWg2aEpUWlFBQTJvNkJBd3dRV1EvbzNnVFBjcGxtWDExSUNwYmdsQUZzQ2NmZU1ENEYzM0JrWUNtUE9lNkQ1RlpjcjM3NTlwQTAyVWExaGNBRThKVUNyZndDeXIrSlVDMzNVZkFtdVcxYk1VbU92KytTa0VpRmVnV3RNamRJNEVrUDU3UWdyZGNUWUtBU095Z1JKY0FDL2VsSGNGVmtpQUVKV2doZTVESUJKQVBDdEJTOTFubU5OL05YMjhPZUpweThLZmxRQS9INks3ZGQ3TjI4QWx3MnhuRkdoL3ZEcmxoWVUvM3hacXhlUTNpdlQ4UTNoZkZwTWVhUHVCVHA1ZjkxZS9jOC9LeTVrMGtEK3B5Mk9uTDNiSC85c3RHMEFzUzRIK0ZOYmVUWThjdjVpeVRjTUdRQVNjMVlDQk4wRGdCMERSL1FiWXNQSm4yMEw5S1FQcmpuT2NTSURQaGcxd3k4cExleW10RHhZRDZJNld0dlltQ1hESHlwOXJDZWlCZklEWFRvc0wwQ1FCYUJ3Ti9jYzR4Rk9uMlFYNDNyRCszMWo1d0hvOHRaNUplRkVKOE1US24yMEw5V2R1UFpPd1AwNWFRbDRiTnNDTWxRLzhOTTZIT3dTZXVBRGJLeVNBYlV0QVdBbVFKUmQxQVdZTjYzL055c3U1V25CWUZ5QzBCRGo1djU4YU5zQURLeC9ZQmxvTTZBUFB1MTJBUjFZK3NDV1hEZWdDNU4yRkFDcEJjaTVOMGZ0SmZNaEN3RE9GZ0FFa3dIeUFUZGVTWm54QUFnendPdDRQNER5MC9OOHZGQUl1dndHR0xBVi9DUzdBNEJwZ3lGTHdTU1h3cm1IOVgxbjQvMFZBbWJwUkY0Nkh3SFlYb0VpOUtWZW5rNEYrTkd5QUc5YTluODB6Y1pFQWJZZkFWWkRuY3VNYkFBa2dRUVBsNXh2eml1U1NqU2lQVFJ0Z3l0S0YzUUNsZytvSTlDUGU0Z0lNWUNQTzdjOGRvWHBSTjRSQjVNSmRwUjAzelh4ZDlBMHd2U0lNSWhlK2JMU2pFT0FnRy91V0FCUUNKT1JsbytkdG9NcEJObnJ3Z0FTUXk1ZVNWL2FId0ZEekhGN29DQmhBQTFZT3JjZ1hsQUJrQVNSd29OeGgwd1NhNS9DRUN5Q1hieXBNN1RkTklBbVF2U0FCQnJDQkhGeUFRQkxnNWdvSklKY3ZKT2IyV1lBVDFaQnRwLzU4bnpXNWdMZ0FFanBNVkRoMElSeS91RGRYSWFFbEpMQUVXTnBMZ0xvcnc5Y25CNVl1ckFSdzZBbysyak1mWWRlZmxwREFMb0JMS2JqcUt0LzBDR0dRd0JyUXBTVW82NGh3SVFGRVQ1eDBaLytab2l2QzFTTWI4cUE5MFZMV1RkNzhKRUFXK0FGQUZpRHdaSm1KUS9XbzZtamw3Uk5jQUFsNXlZUmJJTHpUdkVNQ2lKckJJdS8yR3ZESUJiZ092QUdRQUlGTHdRNCs4UHlDRWdBWFFBSVBGdkVzQmQ4SDNnQWZMRjFZQ1ZCN3BzRStBMjhBV2tJa2JCeHdaZitaSTluNExmQUdJQXdpWVFzQmxWOUxFQkpBKzN6WnpQNHorUVZkQUFvQkVqWUxVRHQ4UmpwUzNIMUNSMEJnRjJCdS81bjBncFZBM2dCRHVnQUdFbURLR1VCVUI4SW5EcHNtNjJya2NpbjV2VnczUVVOQWFBbFFlcWJCYnR1MDI3MWhFSFI3T0J3d2UyV3dPR0JsN3dMTXV4cTVDSElyY2dFY1BwTjNqWFBoZmk5Uk14ZWdkSEFPcEZzQzhBRFFJZ0VjQmtTYlNBQzB1eFlYSUxOUGtDME5YQURlQUtMamtoR1hscUNxdXhTTWV5TVJCTUpOWElBYi9IdFJIUWhmZUtiQlhrbng2YUR1cnlmc0tFRklpay9pRFlRWDNXK0FLVUYrVVYwSUtPMGpoTFYwOTRUaEFzUWdBUllHUG5CTEZvQUtqaFlYd0NFUW51TUNTRHlGZ014UEFzeHdBWFJyd01LekVQQkFMNStvSGhDOHN1OGlxQTNlQU9TNFJVa1d3TE1uN0h0THRvY3ZYSWtFY0NrRTdMdG1lbks5azZqSkFqak1CaXNNZkdCNitiUzRBSG1Zd1NEUGZPT2lZMFM4Wnhwc1JpRkFWSGNFcEo3WFJIMGlBVVIxRm1EbGVVM1VMVDZ3cUk0RDd1emZHaWFCY0Z3QWlTQU9hQ0FicC9qQThib0FsWHNnbkRTWUZnbXd0RDhFa2dZYml3dVFkdStaTFlmQThmbkFWWGNZaURTWUtDa0ZMejFkZ0paQ3dDZmZ1T2dvQmE4OVhZQUhCcnJvbGdEaTZRSzBaQUg0d3BXNEFDNkRRZDZrc3ljTUgxZ2lhQXJNRFQ3eVJCb3NYaGRnYnZBUlhJQ0lYWUN5V3pabXBNRkVkVlBneFBPbXlCa3RRYnBkZ0ZVWUNVQXBXSXNMVUhsZUZ2MkROSmlvRG9RN3ZEV09Kb1RURXlhcUN3R3B3MXVEbmpDSkp4QSt0MjhKU2czdUNpWUxJRXB1aVZuYkh3TGZEWHhnQ2dHaTVKWVloME9nd1RWUkwzemhvcU1qb0hBWUppTGRzOEVlK01KRlIwZUF3elZScWNGTmtSd0NSY2xOZ1R2N2M0TkpHdXpBTnk0Nk9nSWNyb2t5U0lOUkNoWWxXWURhb1hxWWRiY0VVUW9XSlZtQXVmMURvK1lRS1BGa0FUd0hnOXhUQ3RidEFoU2VsMFUvSWdGRWRTRmdaZThDVEF5Nmd2R0JSVWtXd0tFVXZETG9DaVlOcGtVQ09Kd2JLbnJDRlBKdWZ3Z2tEU2J4RndJY2VzSlNnMElBYVRCUlVnaW93Z1RDR1F3aVN1S0FtZjFEWTJFd0hBNEpJRHJpZ0w0dUFGa0E1UzdBMHY2aFlSSUlKd3VneFFYd0hBOUtGa0NVWHhQa09SNjBaVGJZQmdtZ3hBVnc2QXFlR0l3SDVRMGdTcklBcGVkZ0VMcUNSWGNXWUdIZkV2UnJLZmpBRzBDNUJIQklnNjJaRFNhanlBSlU3dGRFVVFyVzRnTE03U1ZBWVZBS3Z1TUxGeDFOZ1E1cHNHWDNJWkJDZ0NnSmhMc01CbGwzcDhHSUE4WndDTXpkSlFCWkFDMkh3SjNuWUpCWEpJQ29Ub05SQ2g2M0JLZ2RTc0cvTHU0emJ3RGRFc0FoRFZZYlNBQXFnVnBjZ0xWOThjamttaWplQUtJa0RpajJFaUR2RG9RekdrcUxCaXc4OTh4ZmxJSkY5WUJnaDU2d0x5RVFMdEYwQkZUMnhTT1ROQmh0NFRGSWdJS2VNSW05SThCbFBLZ3dHV1ljTHNEQy9iSm9Kc05JQkdtdzB2MmFLQ1NBS09rSWVQUHJJMlF5ak9pT0E3cU1CMzJqSlVpaWlRT3VQTk5nMXdUQ0pkcENRTWxsMFJKN0hEQlFHb3hTc0NqSkFwU2VQV0czaElGMHV3QUx6elRZaGp5d2JoZkFNdzEyNEJDb1d3SVVZYTZKUWdLSWtrTEEwdjVtb1lKU3NNU1RCZkE4QkxhbHdiN3poWXVPTElEbklYQ0xCQkRWaFlEYXN5WG9EaDlZVk44VXVQUWNESEtEQzZEYkJhanNYeHB6ZzBJQWR3WEg0QUlZU0lBRGdYQlJIUWl2SFVZSkdFZ0FCb05vT1FRNlhCWnQwaFAyeVJmK3AxSGJ1d0FyOTU0dzBtQXhwTUU4eG9QeWhZc09IM2ppMlVUUWtnWDQ0QXRYSWdGS3p3VGhOOUpndWwyQW5YMkM4RzhHZzBUa0FvaGZUeGd0UWNvMVlCcG1OaGd1Z0JZTitPNVpDTmdnQVVSMVI4RGUzamg0NzI0Sm9oQWdTam9DQ2svajRJNXJva1IxSEhCbG55RTNTWVBoQW9pU1cySXErM1BqaXA0d0dYVWFqTUVnRXM5a21LOHdhVEF1Q1JFbFdRRGZOTmdEZ1hEZExrQ2dOQmc5WWFLa0VKRFpWd0xYakFlVmFBb0JoYWNFbU9FRHh5c0JUS2JLMzNBSWxGSDNoRjF6Q0l6WEJUQVlKak5GQXVoMkFSd0tBUk9ETkJnU1FJc0VLRDJIeVRBWlJuU1BCbHJZdnpSV0Jsa0FTc0YvSEt2ZUxvdGVkQjhDU1lOSkJGbUF5bUF5ekEwRG9wV3c3NjBRWUhKWk5QZUVpWklzd0pyTG9uRUJoTXVpUitzQ09MUUVKUWFIUUNiRGlKSlNzRU5MVUduZ0F5TUJJamdFdHZuQVhCWTlra09neVdYUkxUZEYvdUQ3RnYyQjhEVnBNSWwrT056Ty9xWHhidUFDY0FnVUpUMWhtWDFQMkw0N0RVWkxrQllYd0VFQ0hKV0NuMmtKMHUwQ0xEMUx3YVRCSk5ycjR2Y1Q5MEE0aDBCUmtnVklKbWtMTFFMZ2VEWVlnWEJSM2hGZ3o0VHhvQkxSYUNCN1ROSmcrTUJhSklBRHY3b0FHV2t3NVM2QUErdnVOQmdTUUxUY0ZldUFRUm9NQ1NCYUJnVGJVeHNjQWhrUUhiRUVtQnVrd1hBQlJFa2MwSUY5OXlHUU5KaG9pUVBhYytRY2ZuQlZxS2d1QkRoZ01odU1uakJSa2dWd1lHZVFCc01Ga0doOTRDTUpnQXN3UWhkQTZBbVRhT0tBRHFRR0VvRExva1hKWkJnSGxsd1dQZTQzUU01bDBhUGVBQ21EUWNhOUFYSUdnNHo2RkhqVVEwQWFUQTk1UFRIamZCVG82TytmOGFDeGttWDcvQ2VaWlBtdnZKMytPd0xoSStjYUNUQnFrQUFqQnhkZzVOd2lBY1l0RlVtRDhRWmdQQ2h2QUNUQVdOa3dHV2JVM0RNZWROeDhNQm1HTndDVFlTSmlleit6NGVrS0Z5QW1waTIrdmpXNEFDckorbHAvWEFDZFBQYTAvaHdDbGZMYTF3YWdGQnpWbWQ0YVNzRTZlZXByQTlBU0pERkZlK3hoTUlqT00yQmY2MDlMa01SVTJMWG5HOStsU2g2UUFFaUFYc0FIbG9qU3ZmakFZMkYyaFErTUJFQUNDSlY5Sk1Bb2ViNmlFQ0NrZTdHQmhQNE9UMmdMSC9jaGNFTWVXQ2VmTDMwcy84c3RoU0MxVFA5Ni9vL1pkSnY5NUxDZGJnK0h6QlMrUXdBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQWdBajRCMElDMjNKT1oyUUZBQUFBQUVsRlRrU3VRbUNDIiwic2l6ZXMiOiI1MTJ4NTEyIiwidHlwZSI6ImltYWdlL3BuZyIsInB1cnBvc2UiOiJtYXNrYWJsZSJ9XX0=">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fatec TQ">
+<title>Fatec Taquaritinga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@600;700&display=swap">
+<style>
+/* =========================================================
+ Tokens — Manual de Identidade Visual CPS (jan/2026)
+ Vermelho C0 M100 Y100 K30 = RGB 178,0,0 · Preto · Cinza K60 = RGB 102,102,102
+ Fonte principal: Verdana · Serifada complementar: Spectral / Noto Serif
+ ========================================================= */
+:root{
+ --c-red:#B20000;--c-red-dark:#8A0000;--c-red-tint:#FBEAEA;
+ --c-ink:#1A1A1A;--c-ink-2:#444;--c-gray:#666;--c-gray-2:#767676;
+ --c-line:#DDD;--c-bg:#F4F4F2;--c-paper:#FFF;--c-dark:#1E1E1E;
+ --c-ok:#1F6B33;--c-ok-tint:#E3F1E6;--c-info:#1F4E9A;--c-info-tint:#E6EEF8;
+ --c-warn:#C77700;--c-warn-tint:#FFF4E0;
+ --f-sans:Verdana,Geneva,"DejaVu Sans",sans-serif;
+ --f-serif:"Spectral","Noto Serif",Georgia,serif;
+ --f-doc:Roboto,Arial,Helvetica,sans-serif;
+ --wrap:70rem;--gutter:1rem;--zoom:1;
+}
+html.is-contrast{--c-ink-2:#1A1A1A;--c-gray:#333;--c-gray-2:#333;--c-line:#888;--c-bg:#FFF}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{font-size:calc(100% * var(--zoom));-webkit-text-size-adjust:100%;scroll-padding-top:3.5rem}
+body{font:0.875rem/1.6 var(--f-sans);color:var(--c-ink);background:var(--c-paper);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+img,svg{display:block}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #005FCC;outline-offset:2px}
+[tabindex="-1"]:focus{outline:0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.icon{width:1.25rem;height:1.25rem;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:.5rem;top:-3rem;z-index:100;background:#000;color:#fff;padding:.5rem .75rem}
+.skip:focus{top:.5rem}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.wrap--flush{padding-inline:0}
+.ph{display:block;width:100%;height:100%;object-fit:cover;background:#D9D6CF}
+.logo{display:block;width:auto;max-width:100%;flex:none}
+.logo-govsp{aspect-ratio:486/90}.logo-cps{aspect-ratio:544/365}.logo-fatec{aspect-ratio:373/118}
+.logo-govsp{aspect-ratio:1101/239}.logo-cps{aspect-ratio:544/365}.logo-fatec{aspect-ratio:373/118}
+.logo-govsp{aspect-ratio:1101/239}.logo-cps{aspect-ratio:544/365}.logo-fatec{aspect-ratio:373/118}
+
+/* ---------- Botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.125rem;border-radius:3px;font-size:.8125rem;font-weight:700;text-decoration:none}
+.btn:hover{text-decoration:none;filter:brightness(.92)}
+.btn--red{background:var(--c-red);color:#fff}
+.btn--white{background:#fff;color:var(--c-red)}
+.btn--line{border:1px solid currentColor}
+.btn-row{display:flex;flex-wrap:wrap;gap:.625rem}
+
+/* ---------- Barra do governo ---------- */
+.gov-bar{background:#000;color:#fff;font-size:.6875rem}
+.gov-bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:2.125rem}
+.gov-bar__tools{display:flex;align-items:center;gap:.625rem}
+.a11y{display:flex;gap:.25rem}
+.a11y button{border:1px solid #555;border-radius:3px;padding:.0625rem .4rem;font-size:.6875rem;color:#fff}
+.a11y button[aria-pressed="true"]{background:#fff;color:#000}
+.gov-bar__label{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.gov-bar .logo{height:1.625rem;--logo-ink:#fff}
+
+/* ---------- Cabeçalho ---------- */
+.masthead{border-bottom:1px solid var(--c-line)}
+.masthead .wrap{display:flex;align-items:center;gap:.875rem;padding-block:.875rem}
+.logo--masthead{height:2.75rem}
+.brand{flex:1;min-width:0}
+.brand:hover{text-decoration:none}
+.brand .brand__sub{margin-top:.375rem}
+.brand__name{display:block;font:700 1.375rem/1.1 var(--f-serif)}
+.brand__sub{display:block;margin-top:.2rem;font-size:.6875rem;color:var(--c-gray)}
+.icon-btn{display:grid;place-items:center;width:2.5rem;height:2.5rem;flex:none;border:1px solid var(--c-line);border-radius:4px}
+.search{display:none}
+
+/* ---------- Menu principal ---------- */
+.nav-main{position:sticky;top:0;z-index:30;background:var(--c-red);box-shadow:0 2px 0 var(--c-red-dark)}
+.nav-main ul{display:flex;overflow-x:auto;scrollbar-width:none}
+.nav-main ul::-webkit-scrollbar{display:none}
+.nav-main a{display:block;padding:.8rem .875rem;color:#fff;font-size:.75rem;font-weight:700;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase}
+.nav-main a:hover,.nav-main a[aria-current="page"]{background:var(--c-red-dark);text-decoration:none}
+.nav-main .nav-main__student{background:#000}
+
+/* ---------- Banner ---------- */
+.hero{position:relative;display:flex;align-items:flex-end;min-height:21rem;color:#fff}
+.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(0,0,0,.78))}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:2.5rem 1.75rem}
+.kicker{display:inline-block;margin-bottom:.75rem;padding:.25rem .625rem;background:var(--c-red);font-size:.6875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{max-width:16ch;font:700 1.875rem/1.15 var(--f-serif)}
+.hero p{max-width:46ch;margin:.625rem 0 1.125rem;opacity:.92}
+.hero__dots{display:flex;gap:.375rem;margin-top:1.375rem}
+.hero__dots span{width:1.375rem;height:3px;background:rgba(255,255,255,.45)}
+.hero__dots .is-on{background:#fff}
+
+/* ---------- Acesso rápido ---------- */
+.quick{background:var(--c-bg);border-bottom:1px solid var(--c-line)}
+.quick ul{display:grid;grid-template-columns:1fr 1fr}
+.quick li{border-bottom:1px solid var(--c-line)}
+.quick li:nth-child(odd){border-right:1px solid var(--c-line)}
+.quick a{display:flex;align-items:center;gap:.625rem;padding:.875rem .75rem;font-size:.75rem;font-weight:700;color:var(--c-ink-2)}
+.quick .icon{width:1.125rem;height:1.125rem;color:var(--c-red)}
+
+/* ---------- Seções ---------- */
+.section{padding-block:2.25rem}
+.section--alt{background:var(--c-bg)}
+.section__head{display:flex;align-items:flex-end;justify-content:space-between;gap:.75rem;margin-bottom:1.25rem;padding-bottom:.625rem;border-bottom:1px solid var(--c-line)}
+.section__head h2{position:relative;font:700 1.5rem/1.1 var(--f-serif)}
+.section__head h2::after{content:"";position:absolute;left:0;bottom:-.7rem;width:3rem;height:3px;background:var(--c-red)}
+.section__more{font-size:.75rem;font-weight:700;color:var(--c-red);white-space:nowrap}
+.meta{display:flex;align-items:center;gap:.5rem;font-size:.6875rem;color:var(--c-gray)}
+.meta__cat{color:var(--c-red);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+
+/* Notícias */
+.news{display:grid;gap:1.375rem}
+.news-card a{display:block}
+.news-card a:hover{text-decoration:none}
+.news-card a:hover h3,.news-item:hover h3{text-decoration:underline}
+.news-card .ph{aspect-ratio:16/9}
+.news-card .meta{margin:.75rem 0 .375rem}
+.news-card h3{font:600 1.1875rem/1.25 var(--f-serif)}
+.news-card p{margin-top:.375rem;font-size:.8125rem;color:var(--c-ink-2)}
+.news-item:hover{text-decoration:none}
+.news-item{display:grid;grid-template-columns:6rem 1fr;gap:.75rem;padding-block:.875rem;border-top:1px solid var(--c-line)}
+.news-item .ph{aspect-ratio:4/3;font-size:.5625rem}
+.news-item .meta{margin-bottom:.25rem}
+.news-item h3{font:600 1rem/1.3 var(--f-serif)}
+
+/* Cursos */
+.courses{display:grid;gap:.75rem}
+.course{--course:var(--c-red);display:block;height:100%;padding:.875rem 1rem .875rem 1.375rem;background:var(--c-paper);border:1px solid var(--c-line);border-left:6px solid var(--course)}
+.course:hover{text-decoration:none;border-color:var(--c-gray-2);border-left-color:var(--course)}
+.course--ads{--course:#1F4E9A}.course--si{--course:#0E7C7B}.course--agro{--course:#3B7D23}.course--pi{--course:#555}
+.course--gpi{--course:#7A3E9D}.course--ge{--course:#C77700}.course--ams{--course:#2F6FB3}.course--pos{--course:var(--c-red)}
+.course small{font-size:.65625rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--c-gray)}
+.course h3{margin:.2rem 0 .375rem;font:600 1.125rem/1.25 var(--f-serif)}
+.course span{font-size:.75rem;font-weight:700;color:var(--c-red)}
+
+/* Faixa vestibular */
+.cta-band{background:var(--c-red);color:#fff}
+.cta-band .wrap{display:flex;flex-direction:column;gap:.875rem;padding-block:1.75rem}
+.cta-band h2{font:700 1.5rem/1.15 var(--f-serif)}
+.cta-band p{font-size:.8125rem;opacity:.9}
+
+/* Institucional */
+.about{display:grid;gap:1.375rem}
+.about .ph{aspect-ratio:4/3}
+.about p{margin-bottom:.75rem;color:var(--c-ink-2)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:1.125rem 0;border-block:1px solid var(--c-line)}
+.facts div{padding:.875rem .375rem;text-align:center}
+.facts div+div{border-left:1px solid var(--c-line)}
+.facts dt{order:2;font-size:.6875rem;color:var(--c-gray)}
+.facts dd{font:700 1.625rem/1.1 var(--f-serif);color:var(--c-red)}
+.facts div{display:flex;flex-direction:column}
+
+/* Editais e agenda */
+.split{display:grid;gap:2rem}
+.row-link{display:flex;align-items:center;gap:.75rem;padding-block:.75rem;border-top:1px solid var(--c-line)}
+.row-link:hover{text-decoration:none}
+.row-link:hover strong{text-decoration:underline}
+.row-link strong{display:block;font-size:.8125rem;line-height:1.4}
+.row-link small{display:block;font-size:.6875rem;color:var(--c-gray);font-weight:400}
+.pdf-badge{display:grid;place-items:end center;flex:none;width:2.125rem;height:2.5rem;padding-bottom:.25rem;border:1px solid var(--c-red);color:var(--c-red);font-size:.5625rem;font-weight:700}
+.date-badge{flex:none;width:3.375rem;text-align:center;background:var(--c-paper);border:1px solid var(--c-line)}
+.date-badge abbr{display:block;background:var(--c-red);color:#fff;font-size:.625rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+.date-badge b{display:block;padding-top:.25rem;font:700 1.375rem/1.1 var(--f-serif)}
+
+/* Rodapé */
+.site-footer{background:var(--c-dark);color:#C4C4C4;font-size:.78125rem;border-top:4px solid var(--c-red)}
+.site-footer .wrap{padding-block:2rem 1.25rem}
+.site-footer__cols{display:grid;gap:1.5rem}
+.site-footer h2{margin-bottom:.625rem;color:#fff;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.site-footer address{font-style:normal}
+.site-footer p,.site-footer li,.site-footer address{line-height:1.7}
+.site-footer a:hover{color:#fff}
+.logo-ruler{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:1.25rem 2rem;margin-top:1.75rem;padding:1.125rem 1.25rem;background:#fff}
+.logo-ruler .logo--fatec{height:2.25rem}.logo-ruler .logo--cps{height:3.25rem}.logo-ruler .logo--govsp{height:2.5rem}
+.site-footer__copy{margin-top:1rem;font-size:.6875rem;color:#999}
+
+/* ---------- Menu lateral (dialog nativo) ---------- */
+.drawer{margin:0 0 0 auto;width:min(88vw,24rem);height:100%;max-height:none;border:0;background:var(--c-paper);overflow-y:auto}
+.drawer::backdrop{background:rgba(0,0,0,.45)}
+.drawer__head{display:flex;align-items:center;justify-content:space-between;padding:.5rem .5rem .5rem 1rem;background:var(--c-red);color:#fff;font-size:.8125rem;font-weight:700;letter-spacing:.05em}
+.drawer__head .icon-btn{border-color:rgba(255,255,255,.4)}
+.drawer__search{padding:.875rem 1rem;border-bottom:1px solid var(--c-line)}
+.drawer__search input{width:100%;height:2.5rem;padding:0 .75rem;border:1px solid var(--c-line)}
+.drawer details{border-bottom:1px solid var(--c-line)}
+.drawer summary{display:flex;justify-content:space-between;padding:.875rem 1rem;font-size:.78125rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;list-style:none}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary::after{content:"+";color:var(--c-red)}
+.drawer details[open] summary::after{content:"–"}
+.drawer details ul{padding:0 1rem .75rem}
+.drawer details a{display:block;padding:.45rem 0 .45rem .75rem;border-left:2px solid var(--c-line);font-size:.8125rem;color:var(--c-ink-2)}
+
+/* =========================================================
+ Área do Aluno
+ ========================================================= */
+.student{background:var(--c-bg);border-bottom:1px solid var(--c-line)}
+.student .wrap{display:flex;align-items:center;gap:.875rem;padding-block:1.125rem}
+.avatar{width:3.5rem;height:3.5rem;flex:none;object-fit:cover;background:var(--c-ink)}
+.student h2{font:700 1.375rem/1.15 var(--f-serif)}
+.student p{font-size:.75rem;line-height:1.5;color:var(--c-gray)}
+.student p strong{color:var(--c-ink)}
+.tabs ul{display:grid;grid-template-columns:repeat(3,1fr)}
+.tabs a{text-align:center;padding-inline:.375rem}
+.tabs a[aria-current="page"]{box-shadow:inset 0 -3px 0 #fff}
+.panel{padding-block:1.375rem 1.875rem}
+.panel:focus{outline:0}
+.panel-grid{display:grid;gap:1.375rem;align-items:start}
+.panel-grid>*{min-width:0}
+
+.alert{display:flex;gap:.625rem;margin-bottom:.625rem;padding:.75rem 1rem;background:var(--c-red-tint);border-left:4px solid var(--c-red);font-size:.78125rem}
+.alert--warn{background:var(--c-warn-tint);border-color:var(--c-warn)}
+.alert strong{display:block}
+
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:.625rem;margin-block:1rem 1.375rem}
+.actions a{display:flex;align-items:center;gap:.625rem;padding:.875rem;background:var(--c-paper);border:1px solid var(--c-line);font-size:.75rem;font-weight:700}
+.actions a:first-child{grid-column:1/-1;background:var(--c-ink);border-color:var(--c-ink);color:#fff}
+.actions .icon{width:1.125rem;height:1.125rem}
+
+.box{margin-bottom:1.375rem;background:var(--c-paper);border:1px solid var(--c-line)}
+.box__head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.875rem 1rem;border-bottom:1px solid var(--c-line)}
+.box__head h3{font:700 1.125rem var(--f-serif)}
+.box__head small{font-size:.75rem;color:var(--c-gray)}
+.box__body{padding:1rem}
+.box__note{padding:.75rem 1rem;background:var(--c-bg);border-top:1px solid var(--c-line);font-size:.6875rem;color:var(--c-gray)}
+.box ul>li+li{border-top:1px solid var(--c-line)}
+
+.subject{display:flex;gap:.75rem;padding:.875rem 1rem}
+.subject__code{flex:none;width:3.4rem;white-space:nowrap;padding-top:.2rem;font-size:.625rem;font-weight:700;color:var(--c-gray)}
+.subject h4{font:600 1rem/1.25 var(--f-serif)}
+.subject p{font-size:.71875rem;line-height:1.5;color:var(--c-gray)}
+.subject__nums{flex:none;margin-left:auto;text-align:right}
+.subject__nums b{display:block;font:700 1.25rem/1.1 var(--f-serif)}
+.subject__nums small{font-size:.65625rem;color:var(--c-gray)}
+.meter{width:4.5rem;height:4px;margin:.375rem 0 0 auto;background:#EAEAEA}
+.meter span{display:block;height:100%;background:var(--c-ink)}
+.meter--low span{background:var(--c-warn)}
+
+.progress__top{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:.5rem}
+.progress__top b{font:700 1.875rem/1 var(--f-serif);color:var(--c-red)}
+.progress__top span{font-size:.75rem;color:var(--c-gray)}
+.progress__bar{position:relative;height:.625rem;background:#EAEAEA}
+.progress__bar span{position:absolute;inset:0 auto 0 0;background:var(--c-red)}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:.25rem;margin-top:.75rem}
+.steps li{padding-top:.375rem;border-top:3px solid #E0E0E0;text-align:center;font-size:.65625rem;color:var(--c-gray)}
+.steps .is-done{border-color:var(--c-ink);color:var(--c-ink)}
+.steps .is-now{border-color:var(--c-red);color:var(--c-red);font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--c-line)}
+.kpis div{display:flex;flex-direction:column;padding:.875rem .5rem;text-align:center}
+.kpis div+div{border-left:1px solid var(--c-line)}
+.kpis dt{order:2;font-size:.65625rem;color:var(--c-gray)}
+.kpis dd{font:700 1.5rem/1.1 var(--f-serif)}
+.pending{font-size:.78125rem;line-height:1.9}
+
+/* Notas */
+.chips{display:flex;gap:.375rem;margin-bottom:1rem;overflow-x:auto;scrollbar-width:none}
+.chips button{flex:none;padding:.5rem .875rem;background:var(--c-paper);border:1px solid var(--c-line);font-size:.75rem;font-weight:700}
+.chips button[aria-pressed="true"]{background:var(--c-ink);border-color:var(--c-ink);color:#fff}
+.grade{padding:.875rem 1rem}
+.grade__top{display:flex;justify-content:space-between;align-items:flex-start;gap:.625rem}
+.grade h4{font:600 1rem/1.25 var(--f-serif)}
+.badge{flex:none;padding:.2rem .45rem;font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.badge--ok{background:var(--c-ok-tint);color:var(--c-ok)}
+.badge--cur{background:var(--c-info-tint);color:var(--c-info)}
+.badge--bad{background:var(--c-red-tint);color:var(--c-red)}
+.grade__table{display:grid;grid-template-columns:repeat(5,1fr);margin-top:.625rem;border:1px solid var(--c-line)}
+.grade__table div{display:flex;flex-direction:column;padding:.375rem .125rem;text-align:center}
+.grade__table div+div{border-left:1px solid var(--c-line)}
+.grade__table dt{font-size:.59375rem;letter-spacing:.04em;text-transform:uppercase;color:var(--c-gray)}
+.grade__table dd{font-size:.875rem;font-weight:700}
+.grade__table .is-final{background:var(--c-bg)}
+.chart{display:flex;align-items:flex-end;gap:.625rem;height:8rem}
+.chart li{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:.65625rem;color:var(--c-gray)}
+.chart b{margin-bottom:.25rem;font-size:.75rem;color:var(--c-ink)}
+.chart i{display:block;width:100%;max-width:2.5rem;background:var(--c-ink)}
+.chart .is-now i{background:var(--c-red)}
+
+/* Declaração: tela */
+.field label{display:block;margin-bottom:.25rem;font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--c-gray)}
+.field select{width:100%;height:2.625rem;padding:0 .625rem;background:#fff;border:1px solid var(--c-line);font-size:.8125rem}
+.doc-actions{display:grid;grid-template-columns:1fr 1fr;gap:.625rem;margin-top:1rem}
+.doc-actions .btn--red{grid-column:1/-1;padding-block:.875rem}
+.doc-actions .btn--line{color:var(--c-ink)}
+.hint{margin-top:.75rem;font-size:.71875rem;line-height:1.55;color:var(--c-gray)}
+.doc-stage{margin-inline:calc(var(--gutter) * -1);padding:.875rem;background:#D9D9D9}
+
+/* Declaração: documento (modelo A4 — referência: SIGA/CPS, Júpiter/USP, SIGAA, SIGAD/Unicamp) */
+.doc{--s:.5;width:100%;max-width:40rem;height:calc(297mm * var(--s));margin-inline:auto;overflow:hidden;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.doc__sheet{width:210mm;container-type:inline-size;transform:scale(var(--s));transform-origin:0 0}
+.doc__page{position:relative;display:flex;flex-direction:column;aspect-ratio:210/297;overflow:hidden;padding:3.5cqw 8cqw 3.5cqw;font-family:var(--f-doc);color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.doc__sys{white-space:nowrap;display:flex;justify-content:space-between;gap:2cqw;margin-inline:-3cqw;font-size:1.25cqw;color:#555}
+.doc__head{display:flex;align-items:center;justify-content:space-between;gap:3cqw;margin-top:3cqw}
+.doc__logos{display:flex;align-items:center;gap:3cqw}
+.doc__logos .logo--cps{height:8cqw}.doc__logos .logo--govsp{height:5.2cqw}
+.doc__inst{text-align:right;font-size:1.55cqw;line-height:1.45;color:#333}
+.doc__inst b{display:block;font-size:1.8cqw;color:#111}
+.doc__rule{margin-top:2.4cqw;border:0;border-top:.35cqw solid var(--c-red)}
+.doc__title{margin-top:4cqw;text-align:center;font:700 2.9cqw var(--f-doc);letter-spacing:.06em}
+.doc__num{margin-top:.6cqw;text-align:center;font-size:1.5cqw;color:#555}
+.doc__ident{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:3.5cqw;border:1px solid #999;font-size:1.65cqw}
+.doc__ident div{display:flex;flex-direction:column;padding:1cqw 1.4cqw;border-right:1px solid #CCC;border-bottom:1px solid #CCC}
+.doc__ident div:nth-child(3n){border-right:0}
+.doc__ident .is-wide{grid-column:span 2}.doc__ident .is-full{grid-column:1/-1;border-right:0}
+.doc__ident dt{font-size:1.2cqw;letter-spacing:.05em;text-transform:uppercase;color:#666}
+.doc__ident dd{font-weight:700;line-height:1.3;text-wrap:balance}
+.doc__body{margin-top:3.5cqw;font-size:1.95cqw;line-height:1.7;text-align:left;text-indent:7cqw;text-wrap:pretty}
+.doc__body+.doc__body{margin-top:1.6cqw}
+.doc__place{margin-top:2.5cqw;text-align:right;font-size:2cqw}
+.doc__sign{margin:4.5cqw auto 2.5cqw;width:62%;padding-top:1.2cqw;border-top:1px solid #333;text-align:center;font-size:1.55cqw;line-height:1.45}
+.doc__sign b{display:block;font-size:1.7cqw}
+.doc__verify p{text-wrap:pretty}.doc__verify b,.doc__address li,.doc__inst{white-space:nowrap}
+.doc__verify{display:flex;align-items:center;gap:2.6cqw;margin-top:auto;padding:2cqw;border:1px solid #999;font-size:1.45cqw;line-height:1.5}
+.doc__qr{flex:none;width:12cqw;height:12cqw}
+.doc__qr rect{fill:#111}
+.doc__verify strong{display:block;margin:.3cqw 0 .6cqw;font:700 2.3cqw/1.1 ui-monospace,Consolas,"DejaVu Sans Mono",monospace;letter-spacing:.06em}
+.doc__address{display:flex;flex-wrap:wrap;justify-content:center;gap:.4cqw 1cqw;margin-top:2cqw;padding-top:1.4cqw;border-top:1px solid #CCC;font-size:1.25cqw;color:#555}
+.doc__address li+li::before{content:"•";margin-right:1cqw}
+
+/* ---------- Telas maiores ---------- */
+@media (min-width:45em){
+ .brand__name{font-size:1.75rem}
+ .search{display:flex;align-items:center;gap:.5rem;width:15rem;height:2.5rem;padding:0 .625rem;border:1px solid var(--c-line);border-radius:4px;color:var(--c-gray)}
+ .search input{flex:1;min-width:0;border:0;background:none;font-size:.75rem}
+ .search input:focus{outline:0}
+ .search:focus-within{outline:3px solid #005FCC;outline-offset:2px}
+ .hero{min-height:27.5rem}
+ .hero h1{font-size:2.75rem}
+ .quick ul{grid-template-columns:repeat(4,1fr)}
+ .quick li{border-right:1px solid var(--c-line)}
+ .news{grid-template-columns:1.4fr 1fr}
+ .courses{grid-template-columns:1fr 1fr}
+ .cta-band .wrap{flex-direction:row;align-items:center;justify-content:space-between}
+ .about,.split{grid-template-columns:1fr 1fr}
+ .about{align-items:center}
+ .site-footer__cols{grid-template-columns:1.3fr 1fr 1fr 1fr}
+ .panel-grid{grid-template-columns:1.5fr 1fr;gap:1.5rem}
+ .tabs ul{max-width:35rem}
+ .doc-stage{margin-inline:0}
+}
+@media (min-width:62.5em){
+ .masthead .menu-btn{display:none}
+ .courses{grid-template-columns:repeat(4,1fr)}
+}
+
+/* ---------- Impressão: só a declaração, em A4 ---------- */
+@media print{
+ .is-printing-doc body *{visibility:hidden}
+ .is-printing-doc .doc,.is-printing-doc .doc *{visibility:visible}
+ .is-printing-doc .doc{position:absolute;inset:0 auto auto 0;width:210mm;height:297mm;max-width:none;box-shadow:none}
+ .is-printing-doc .doc__sheet{transform:none}
+}
+@page{size:A4;margin:0}
+@media print{html:not(.is-printing-doc) body{padding:12mm}.is-printing-doc,.is-printing-doc body{height:297mm;overflow:hidden}}
+</style>
+</head>
+<body>
+
+<!-- Ícones (sprite SVG reutilizável) -->
+<svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+ <symbol id="i-portal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></symbol>
+ <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></symbol>
+ <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></symbol>
+ <symbol id="i-file-down" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M12 18v-6M9 15l3 3 3-3"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+ <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+ <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+ <symbol id="logo-govsp" viewBox="0 0 486 90"><g class="ink" style="fill:var(--logo-ink,#000000)" transform="scale(0.166667)"><path d="M1452,15c1,0,2,0,3,0c5-1,7-1,11,2c3,4,2,6,2,10c-3,13-9,28-20,36c-7,4-15,4-22,4c-1,0-2,0-3,0c-13,0-26-5-39-9c-1,0-2-1-4-1c-1-1-2-1-3-1c-4-1-6-1-10,0c-3,2-3,2-5,6c-5,5-5,5-9,6c-3,0-6,0-9,0c-1,0-1,0-3,0c-4,1-6,0-10-2c-3-4-3-7-2-12c3-13,7-24,18-32c11-7,22-8,34-5c22,5,22,5,30,9c5,2,10,2,16,1c3-2,6-4,8-7c6-5,10-5,17-5Z"/><path d="M1247,94c1,0,1,1,2,1c13,5,13,5,17,10c1,6-2,10-5,14c-3,6-6,11-8,17c-2,5-4,10-8,14c-5,1-9-1-13-4c-10-7-23-10-35-8c-8,2-15,6-19,13c-1,5-1,8,0,12c10,12,28,17,42,21c12,3,23,9,33,16c1,0,2,1,2,1c8,5,12,12,16,20c0,0,0,0,1,2c9,15,9,38,4,54c-6,20-17,37-36,48c-30,16-65,15-97,6c-7-2-14-6-21-9c-1,0-2-1-2-1c-14-7-14-7-16-11c-1-4,0-7,3-11c0,0,0,0,1-3c1-1,1-2,2-3c1-2,3-5,4-7c1-2,1-3,2-4c1-3,3-5,4-8c1-1,1-2,2-3c0-1,1-2,1-3c3-5,3-5,5-6c3,0,4,0,7,1c0,1,0,1,2,2c16,13,33,19,53,17c7-1,12-2,16-8c5-5,6-10,5-17c-1-3-2-5-4-8c-1-1-1-2-2-3c-4-4-9-5-14-7c-2-1-4-2-6-2c-6-3-13-5-20-7c-5-2-11-5-16-7c-1-1-2-1-3-2c-8-4-14-8-20-15c-1-1-2-2-2-3c-13-15-13-35-11-54c2-19,11-35,25-47c12-9,24-15,38-17c1,0,1,0,2,0c24-3,47,1,69,9Z"/><path d="M1711,103c1,1,2,1,3,2c6,3,12,7,17,12c1,1,1,1,2,2c10,7,17,18,23,29c1,1,1,2,2,3c17,27,18,63,11,93c-6,21-17,38-32,54c-1,1-3,3-4,5c-3,3-6,6-9,8c-1,0-2,1-2,1c-6,4-13,8-19,11c-1,1-3,1-4,2c-27,14-60,15-89,9c0,0,0,0-2,0c-12-2-25-7-36-13c-1,0-1-1-2-1c-12-7-25-16-33-27c0-1-1-1-1-2c-16-20-28-46-29-72c0-1,0-1,0-2c-1-26,5-51,19-73c1-1,1-2,2-3c2-3,4-6,6-9c1-1,1-2,2-3c8-10,19-18,31-25c1-1,2-1,2-2c16-9,31-15,49-17c1,0,2,0,2,0c33-4,63,2,91,18Zm-121,63c-5,6-9,12-12,19c0,1-1,2-1,3c-7,16-5,33,1,49c7,13,16,24,30,31c1,1,3,1,4,2c1,1,2,1,3,2c0,0,1,0,1,1c8,3,16,3,24,3c0,0,0,0,3,0c18,0,35-9,47-21c13-15,17-34,16-53c-1-15-10-31-21-41c-29-20-69-21-95,5Z"/><path d="M2843,104c1,1,2,1,3,2c25,15,45,41,52,69c1,3,2,6,2,9c1,3,1,3,2,6c0,3,0,6,0,8c0,1,0,2,0,3c1,36,1,36-6,53c0,1-1,2-1,3c-4,10-9,19-16,27c-1,1-1,2-2,3c-7,8-13,16-22,23c-1,1-1,1-2,2c-7,5-15,8-22,12c-2,1-4,2-6,2c-9,4-17,7-26,8c0,1-1,1-2,1c-34,6-72,1-101-18c0,0,0,0-2-1c-8-4-14-10-20-16c-1-1-1-1-2-2c-4-4-8-9-11-14c-1-2-3-4-4-6c-18-24-22-58-18-88c3-18,9-33,19-49c1-1,1-2,2-2c1-3,2-5,4-7c1-1,1-2,2-3c13-17,35-29,55-37c0,0,0,0,2-1c40-15,83-8,120,13Zm-125,64c-13,17-16,34-14,55c3,18,14,31,28,42c16,11,33,13,52,11c15-3,32-14,41-27c9-14,15-32,12-48c-3-12-7-21-14-31c0,0,0,0-1-2c-9-12-27-19-40-21c-24-4-47,3-64,21Z"/><path d="M136,86c1,0,3,0,4,0c4,0,8,0,12,0c4,0,8,0,12,0c11,0,21,0,31,0c5,0,10,0,15,0c16,0,32,0,48,0c4,0,8,0,12,0c1,0,2,0,3,0c17,0,33,0,50,0c17,0,35,0,52,0c9,0,19,0,29,0c8,0,16,0,24,0c4,0,9,0,13,0c4-1,7-1,11,0c2,0,3,0,4-1c2,0,4,0,6,1c1,0,2,0,3,0c4,0,5,1,8,4c1,5,1,9,1,14c0,1,0,2,0,3c0,3,0,5,0,8c0,2,0,4,0,6c0,5,0,11,0,16c0,4,0,9,0,13c0,11,0,22,0,32c0,11,0,22,0,33c0,9,0,18,0,28c0,5,0,11,0,16c0,6,0,11,0,16c0,2,0,4,0,6c0,3,0,5,0,8c0,1,0,1,0,2c0,5,0,9-4,13c-2,0-2,0-4,0c-1,0-2,0-3,0c0,0,0,0-3,0c0,0,0,0-2,0c-4,1-7,1-10,1c-2,0-4,0-6,0c-9,0-19,0-29,0c-3,0-7,0-10,1c0,1-1,2-1,3c1,0,1,1,2,1c3,2,7,3,10,5c1,0,2,1,3,1c11,5,19,11,27,19c0,1,1,2,2,2c5,5,9,11,13,17c1,1,1,2,2,2c15,23,18,52,14,79c-5,28-24,53-47,69c-19,12-40,18-62,18c-1,0-3,0-4,0c-4,0-8,0-12,0c-5,0-9,0-13,0c-9,0-17,0-26,0c-7,0-14,0-21,0c-1,0-2,0-3,0c-2,0-4,0-6,0c-18,0-37,0-56,0c-16,0-32,0-48,0c-19,0-38,0-56,0c-2,0-4,0-6,0c-1,0-2,0-3,0c-7,0-14,0-21,0c-8,0-17,0-25,0c-5,0-9,0-13,0c-4,0-8,0-12,0c-1,0-3,0-4,0c-2,0-4,0-6,0c-1,0-2,0-3,0c-3,0-5,0-7-2c-2-3-1-7-1-10c0-1,0-2,0-3c0-3,0-6,0-8c0-3,0-5,0-7c0-5,0-11,0-16c0-4,0-7,0-11c0-11,0-22,0-33c0-13,0-25,0-38c0-10,0-19,0-29c0-6,0-12,0-18c0-5,0-11,0-16c0-2,0-4,0-6c-1-3-1-6,0-9c0,0-1-1-1-2c1-4,1-6,3-8c3-3,6-3,10-3c1,0,1,0,3,0c1,0,3,0,4,0c0,0,0,0,3,0c5,0,10,0,15,0c4,0,7,0,11,0c1,0,2,0,3,0c5,0,10,0,15-1c0-2,0-2-1-4c-2-2-2-2-5-3c0,0-1-1-2-2c-1,0-2-1-3-1c-2-1-4-3-6-4c-1,0-2-1-3-1c-16-9-27-22-36-37c-1-1-1-2-2-3c-13-23-15-53-8-78c3-13,8-24,15-35c0-1,1-1,1-2c2-4,5-8,9-11c0-1,0-1,1-2c7-6,14-11,22-16c1,0,1-1,2-1c9-6,18-10,29-13c0,0,0,0,2,0c11-3,23-3,35-3Z"/><path d="M1375,91c1,0,1,0,4,0c1,0,2,0,3,0c1,0,2,0,4,0c2,0,5,0,7,0c4,0,8,0,12,0c2,0,5,0,7,0c1,0,1,0,4,0c6,0,11,0,16,3c5,6,8,14,10,22c2,4,4,8,6,13c2,6,5,13,7,21c1,3,2,6,4,9c1,2,2,5,2,7c4,12,9,25,15,37c3,6,5,12,7,19c1,3,3,7,4,10c1,2,1,3,1,5c2,4,3,8,5,12c2,6,4,12,6,18c1,1,1,2,1,2c1,2,1,3,2,5c1,3,2,7,4,10c2,4,3,7,4,11c3,8,6,17,10,24c1,3,1,4,1,7c-2,3-4,3-7,4c-2,0-3,0-5,0c-1,0-2,0-3,0c-1,0-3,0-4,0c-1,0-2,0-3,0c-3,0-5,0-8,0c-3,0-7,0-11,0c-2,0-5,0-7,0c-1,0-2,0-3,0c-7,0-10,0-15-4c-3-5-4-10-6-16c-1-3-2-7-3-10c0-1,0-2-1-2c-1-6-1-6-4-7c-3-1-6-1-10-1c-1,0-1,0-2,0c-3,0-5,0-8,0c-2,0-4,0-5,0c-4,0-8,0-12,0c-4,0-9,0-14-1c-4,0-8,0-11,0c-2,0-4,0-6,0c-2,0-5,0-7,0c-1,0-2,0-2,0c-4,0-6,1-9,3c-2,4-4,7-5,11c0,0-1,1-1,2c-1,3-2,6-3,9c-2,7-5,13-11,16c-2,0-3,0-5,0c-1,0-2,0-4,0c-1,0-2,0-3,0c-1,0-3,0-4,0c-2,0-5,0-7,0c-4,0-8,0-12,0c-3,0-5,0-8,0c0,0,0,0-3,0c-1,0-2,0-4,0c0,0-1,0-2,0c-3,0-5-1-7-3c-1-5,0-8,2-12c4-7,6-14,9-21c0-3,1-6,2-9c1,0,1-1,1-2c2-5,4-10,6-15c6-14,6-14,8-21c1-5,3-8,5-12c2-5,4-10,6-15c0-1,1-3,1-4c1-2,1-3,2-5c1-4,3-8,5-12c1-2,2-5,3-7c4-14,9-27,14-40c1-4,3-7,4-10c3-9,7-19,11-28c3-5,5-11,7-16c1-3,2-4,5-6c3-1,5-1,8-1Zm22,81c-4,5-6,10-8,16c-1,1-1,3-2,5c0,0,0,1,0,2c-1,2-2,4-3,7c-2,4-4,9-5,14c-2,5-3,10-5,15c-1,2-1,4-1,7c2,2,3,3,6,3c2,0,5,0,7,0c1,0,1,0,3,0c2,0,4,0,6,0c3,0,6,0,9,0c2,0,4,0,6,0c0,0,1,0,2,0c4,0,6,0,10-1c2-3,1-5,1-8c-1-2-1-2-2-5c-3-6-5-11-6-17c-1-1-1-2-1-3c-2-4-3-8-4-12c-1-3-2-6-3-9c0,0,0-1-1-2c-2-9-2-9-5-12c-1,0-3,0-4,0Z"/><path d="M1888,91c1,0,2,0,3,0c4,0,7,0,10,0c2,0,3,0,4,0c6,0,12,0,18,0c7,0,13,0,19,0c5,0,10,0,15,0c2,0,5,0,7,0c27,0,48,6,68,25c5,5,8,9,11,15c0,1,1,1,1,2c9,21,10,49,2,70c-8,18-20,34-38,42c-17,6-35,7-53,7c-2,0-4,0-6,0c-6,0-11,0-16,0c-2,8-2,15-2,23c0,1,0,3,0,4c0,4,0,9,0,13c0,5,0,10,0,14c0,2,0,4,0,6c0,1,0,1,0,4c0,0,0,0,0,3c0,4-1,7-4,10c-2,1-4,1-7,1c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-1,0-4,0c-2,0-4,0-7,0c-3,0-7,0-11,0c-2,0-4,0-6,0c-2,0-3,0-4,0c-9,0-9,0-13-3c-2-3-1-7-1-11c0,0,0,0,0-3c0-3,0-6,0-9c0-2,0-5,0-7c0-7,0-15,0-22c0-2,0-5,0-7c0-11,0-22,0-32c0-3,0-6,0-8c0-1,0-2,0-2c0-11,0-22,0-33c0-12-1-23-1-34c0-7,0-13,0-19c0-6,0-12,0-18c0-2,0-5,0-7c0-3,0-6,0-9c0-1,0-1,0-2c0-5,1-6,3-10c6-4,12-3,18-3Zm44,53c-3,5-2,10-2,16c0,1,0,2,0,3c0,2,0,4,0,6c0,3,0,6,0,9c0,2,0,4,0,6c0,1,0,2,0,3c0,5,0,8,3,12c10,3,26,1,36-1c9-5,13-11,15-21c2-8,0-14-3-21c-4-6-9-10-16-13c-5-1-9-1-14-1c-2-1-3-1-4-1c-11,0-11,0-15,3Z"/><path d="M2132,91c1,0,1,0,4,0c3,0,5,0,8,0c3,0,7,0,11,0c3,0,5,0,8,0c1,0,2,0,3,0c10,0,10,0,15,3c1,2,1,2,2,5c1,1,1,1,2,3c0,2,1,3,1,4c1,3,2,6,3,8c9,21,9,21,12,29c2,5,4,11,6,16c10,26,10,26,15,39c1,4,2,7,4,11c1,3,2,6,3,9c2,5,5,11,7,17c2,5,4,10,6,15c2,7,5,13,7,19c3,6,5,12,7,18c1,3,2,6,4,9c2,6,3,12,5,17c1,3,1,3,3,6c0,2,0,2,0,4c0,1,0,1,0,2c0,3-1,3-3,5c-2,0-2,0-5,0c-1,0-1,0-4,0c-1,0-2,0-3,0c-2,0-3,0-4,0c-3,0-5,0-8,0c-4,0-8,0-12,0c-2,0-5,0-7,0c-2,1-3,1-4,1c-8-1-8-1-12-3c-6-7-9-17-12-26c-3-10-3-10-7-12c-3,0-5,0-8,0c0,0,0,0-2,0c-3,0-5,0-8,0c-2,0-4,0-6,0c-3,0-7,0-11,0c-5,0-10,0-15,0c-4,0-7,0-11,0c-2,0-4,0-6,0c-2,0-5,0-7,0c-1,0-2,0-2,0c-4,0-6,0-9,2c-1,3-1,3-2,7c-1,1-1,2-2,3c0,3-1,5-1,7c-5,14-5,14-11,20c-3,1-5,1-8,1c-1,0-3,0-4,0c-1,0-2,0-3,0c-1,0-3,0-4,0c-2,0-5,0-8,0c-3,0-7,0-11,0c-3,0-5,0-8,0c-1,0-2,0-3,0c-1,0-2,0-4,0c0,0,0,0-2,0c-3,0-5-1-7-3c-1-5,1-9,3-13c1-3,2-6,3-10c3-7,6-15,9-22c0-1,1-2,1-3c2-5,4-10,7-14c2-6,4-12,6-18c1-4,2-8,4-12c1-2,1-3,2-5c0-1,0-2,1-3c1-2,2-5,3-8c2-8,5-16,9-24c3-6,5-11,7-16c2-8,5-15,8-22c0-1,0-1,1-3c1-1,1-3,2-4c3-8,5-15,8-22c6-17,6-17,8-24c1-1,1-1,2-3c2-4,4-7,8-9c6-1,11-1,16-1Zm12,80c-3,7-6,13-8,20c0,1-1,2-1,3c-2,7-5,14-7,21c-1,5-3,10-5,14c-1,3-1,6-1,9c2,2,3,3,6,3c2,0,5,0,7,0c1,0,2,0,3,0c2,0,4,0,6,0c3,0,6,0,9,0c2,0,4,0,6,0c0,1,1,1,2,1c6-1,6-1,10-3c1-2,1-2,1-6c-2-6-5-13-7-20c-1-1-1-3-2-5c-2-7-5-14-8-21c0-1-1-2-1-3c-1-1-1-1-2-4c0,0,0-1-1-2c-1-3-2-5-4-7c-1,0-2,0-3,0Z"/><path d="M2279,91c1,0,1,0,3,0c1,0,2,0,3,0c1,0,2,0,3,0c2,0,4,0,6,0c3,0,7,0,10,0c2,0,4,0,6,0c1,0,2,0,3,0c5,0,10,0,15,3c2,4,2,8,2,12c0,1,0,2,0,3c0,2,0,3,0,4c0,2,0,3,0,4c0,3,0,6,0,9c0,5,0,10,0,14c0,2,0,3,0,5c0,1,0,2,0,2c0,11,0,22,0,33c0,8,0,15,0,22c0,4,0,8,0,12c0,46,0,46,12,58c7,5,16,9,25,9c1,0,1,0,2,0c12,1,22-2,31-10c8-9,11-19,11-30c0-1,0-3,0-4c0-1,0-3,0-4c0-2,0-3,0-4c0-3,0-7,0-10c0-5,0-9,0-14c0-14,0-28,0-42c0-8,0-15,0-23c1-4,1-8,1-12c0-4,0-8,0-12c0-1,0-2,0-4c0-14,0-14,3-19c3-2,6-2,10-2c1,0,2,0,3,0c0,0,0,0,3,0c0,0,0,0,3,0c2,0,4,0,7,0c3,0,6,0,10,0c2,0,4,0,6,0c1,0,1,0,3,0c9,0,9,0,13,3c2,4,2,7,2,12c0,0,0,0,0,3c0,1,0,1,0,4c0,0,0,0,0,4c0,3,0,7,0,10c0,4,0,8,0,11c0,7,0,13,0,19c0,7,0,15,0,22c0,6,0,12,0,18c0,4,0,8,0,12c0,77,0,77-27,105c-3,3-7,5-11,7c-1,1-3,2-4,2c-8,5-16,8-25,10c-2,0-3,1-5,1c-33,7-72,4-101-14c-18-14-30-35-34-57c-2-14-1-29-1-44c0-4,0-7,0-11c0-8,0-16,0-24c0-8,0-17,0-25c0-7-1-14,0-21c0-5,0-9-1-13c0-4,0-8,0-12c0-2,0-3,0-5c0-2,0-4,0-6c0-1,0-2,0-3c1-4,2-5,5-7c3-1,5-1,8-1Z"/><path d="M2511,91c1,0,2,0,3,0c1,0,2,0,3,0c0,0,0,0,3,0c2,0,4,0,6,0c4,0,7,0,11,0c2,0,4,0,6,0c1,0,2,0,3,0c5,0,9,0,14,3c2,4,2,5,2,10c0,0,0,0,0,2c0,2,0,5,0,7c0,2,0,4,0,5c0,4,0,8,0,11c0,6,0,12,0,18c0,12,0,24,1,36c0,14,0,27,0,40c0,6,0,12,0,17c0,4,0,8,0,11c0,2,0,4,0,5c0,2,0,5,0,7c0,1,0,3,0,4c0,3,0,5,2,7c4,2,7,2,11,2c1,0,1,0,4,0c1,0,3,0,4,0c1,0,3,0,4,0c6,0,12,0,17,0c4,0,8,0,11,0c2,0,4,0,6,0c1,0,1,0,4,0c1,0,2,0,3,0c4,1,5,2,7,5c0,2,0,2,0,4c0,1,0,1,1,3c-1,0-1,0-1,3c0,1,0,2,0,3c0,1,0,3,0,5c0,3,0,7,0,10c0,1,0,3,0,5c0,1,0,2,0,3c0,1,0,2,0,3c0,0,0,1,0,2c0,2-1,4-2,6c-3,2-4,2-8,2c-1,0-1,0-3,0c-1,0-3,0-4,0c0,0,0,0-4,0c-3,0-6,0-10,0c-2,0-5,0-8,0c-7,0-13,0-20,0c-7,0-13,0-20,0c-6,0-12,0-18,0c-3,0-7,0-10,0c-4,1-8,0-12,0c-1,0-2,1-4,1c-1,0-2,0-3-1c0,0,0,0-3,0c-3,0-4-1-6-4c-1-4-1-8-1-12c0-1,0-2,0-3c0-3,0-6,0-9c0-2,0-4,0-6c0-6,0-12,0-18c0-5,0-10,0-15c0-11,0-23,0-34c0,0,0-1,0-2c0,0,0-1,0-2c0-10,0-21,0-32c0-11,0-22,0-33c0-7,0-13,0-19c0-6,0-12,0-18c0-2,0-4,0-6c0-3,0-6,0-9c0-1,0-2,0-3c0-4,0-7,2-11c3-3,5-3,9-3Z"/><path d="M1181,414c0,0,0,0,3,1c10,4,19,11,24,21c0,3,0,3,0,6c-5,5-14,8-21,9c-5-1-8-4-12-8c-5-4-8-6-14-6c-11,1-16,5-23,13c-4,6-4,13-4,20c0,1,0,2,0,3c0,7,1,13,6,19c7,6,13,11,22,11c5-1,10-3,14-7c2-3,3-5,3-8c-3-2-5-2-8-2c-6-1-6-1-9-3c-3-4-2-9-2-14c2-4,3-5,7-7c2,0,2,0,4,0c1,0,2,0,3,0c1,0,1,0,2,0c1,0,2,0,3,0c2,0,4,0,6,0c3,0,6,0,9,0c2,0,4,0,5,0c1,0,2,0,3-1c4,1,6,1,10,3c4,4,3,7,3,13c-1,13-5,27-15,37c-13,9-28,14-44,13c-16-2-31-6-41-20c-12-16-15-32-12-52c3-15,13-27,26-37c4-2,7-3,11-4c2-1,4-1,5-2c13-3,24-2,36,2Z"/><path d="M1308,413c1,0,2,1,3,1c15,4,27,15,35,29c6,15,7,32,1,47c-6,14-15,26-29,32c-18,7-40,7-57-1c-12-6-22-19-27-31c-5-15-6-33,2-47c0-1,1-2,2-3c1-2,3-3,4-5c1-1,1-2,2-3c1-1,2-2,3-4c14-18,41-21,61-15Zm-44,40c-4,6-4,14-3,21c1,7,5,12,10,17c7,5,15,10,24,8c9-3,17-8,23-16c4-9,4-18,1-27c-4-9-11-12-20-16c-13-4-26,3-35,13Z"/><path d="M1892,421c13,10,21,23,25,39c0,1,0,2,0,3c0,1,0,2,0,2c1,16-7,34-17,45c-1,1-2,2-3,3c-1,1-1,1-2,2c-11,10-29,13-44,12c-15-1-30-7-40-18c-10-12-14-25-14-40c0-1,0-2,0-4c-1-14,5-26,15-36c8-8,14-12,24-15c1-1,2-1,3-1c18-5,38-3,53,8Zm-60,29c-5,8-7,15-6,25c2,7,7,14,13,18c2,1,3,1,4,2c1,0,1,0,2,1c5,2,9,3,15,3c4-1,4-1,7-3c1-1,2-1,4-2c5-3,9-7,12-12c1-1,1-2,2-3c3-5,3-11,1-18c-4-10-11-15-20-21c-12-4-26,0-34,10Z"/><path d="M2164,411c1-1,2-1,3-1c7,1,13,2,20,5c1,0,3,1,4,1c11,4,23,16,28,26c6,15,7,36,0,52c-7,15-18,24-33,30c-17,5-38,4-54-5c-13-7-22-19-26-33c-3-11-4-21-1-32c0-1,0-2,0-3c3-13,15-23,25-31c3-2,6-4,10-5c1,0,2-1,2-1c8-3,14-3,22-3Zm-25,41c-5,7-6,16-5,25c2,7,8,13,14,17c7,4,14,6,23,4c8-2,15-8,20-16c2-8,3-16,1-24c-4-8-11-15-19-18c-13-4-26,1-34,12Z"/><path d="M2445,418c2,1,2,1,3,3c1,7-1,11-5,16c-2,2-2,2-5,3c-4,0-7-1-10-2c-6-1-10-1-16,1c0,1,0,2,0,4c0,0,0,1,0,2c0,3,2,4,4,6c5,3,10,5,16,6c9,3,17,9,21,17c4,9,3,21,0,30c-2,5-5,8-8,11c-1,1-2,2-3,3c-9,7-22,9-33,8c-25-3-25-3-31-11c-1-3-1-5,0-8c1-2,1-3,2-4c0,0,0,0,1-2c2-6,2-6,5-8c6,0,9,1,14,5c6,2,12,3,19,1c2-1,2-1,4-4c1-5,1-5,0-8c-5-6-12-7-19-9c-9-2-16-5-21-13c-5-9-4-21-2-30c3-8,8-14,15-19c16-7,33-7,49,2Z"/><path d="M2879,422c1,1,1,1,2,2c1,1,1,1,2,2c10,8,18,19,19,32c2,18-1,33-11,47c-11,12-23,20-38,21c-4,1-7,1-11,1c-1,0-2,0-3,0c-16-1-27-5-39-15c-1,0-1-1-2-2c-9-7-14-21-15-32c-2-18,0-33,11-47c2-2,5-4,7-6c1-1,2-1,3-2c22-16,53-18,75-1Zm-60,27c-6,9-8,15-7,25c1,4,2,7,5,10c1,1,1,1,2,2c6,8,13,12,22,13c9,0,18-5,25-12c4-5,7-13,6-21c-1-8-4-16-11-21c-14-9-31-8-42,4Z"/><path d="M1371,415c1,0,1,0,3,0c5,0,8,0,12,3c1,2,3,4,4,6c0,1,0,2,1,2c4,9,7,18,10,26c5,13,5,13,8,18c2,1,2,1,4,1c2-4,4-7,5-11c2-5,5-11,7-16c1-4,2-7,4-10c0-1,0-1,0-2c1-2,2-4,3-6c2-5,4-9,9-11c4,0,7,0,11,0c1,0,1,0,3,0c1,0,2,0,3,0c1,0,2,0,3-1c2,1,2,1,4,3c1,3,1,5,0,8c-2,5-4,9-6,13c-2,5-4,9-6,14c-4,12-9,23-15,35c-4,8-7,16-11,25c0,1-1,2-1,3c0,0-1,1-1,2c-2,3-3,5-7,6c-2,0-4,0-6,0c-1,0-3,0-4,0c-4,0-7-1-10-4c-2-3-4-7-5-11c-1,0-1-1-1-2c-1-2-2-4-3-6c0-1-1-2-1-3c-1-2-2-4-3-6c-1-2-2-5-3-7c-4-10-8-20-12-30c-1-2-1-4-2-6c-1-1-2-3-2-5c-2-3-3-5-4-8c0-1,0-1-1-2c0-2-1-4-2-6c-1-3-2-5-1-9c3-4,9-3,13-3Z"/><path d="M1494,415c1,0,2,0,3,0c1,0,1,0,3,0c1,0,1,0,4,0c2,0,5,0,7,0c3,0,7,0,11,0c2,0,4,0,7,0c1,0,2,0,3-1c0,0,0,0,3,1c1,0,2,0,3,0c3,0,4,2,6,4c2,5,2,12,0,17c-2,2-3,3-6,4c-4,0-7,0-11,0c-5,0-8,0-13,3c-2,3-2,5-1,9c4,4,9,4,15,4c1,0,2,0,3,0c4,0,7,0,10,3c3,5,3,10,2,16c-1,3-1,3-4,5c-5,1-10,1-15,1c-4,0-7,0-11,3c-1,3-1,5,0,9c1,2,2,3,5,5c2,0,2,0,5,0c1,0,2,0,3,0c2,0,4,0,6,0c7,1,7,1,11,3c2,4,2,7,2,11c0,1,0,2,1,3c-1,4-3,6-6,8c-4,1-8,1-11,1c-1,0-1,0-4,0c-2,0-5,0-7,0c-3,0-7,0-11,0c-2-1-4-1-7-1c-1,0-2,0-3,0c-9,0-9,0-13-3c-2-3-1-7-1-11c0-1,0-2,0-3c0-3,0-6,0-9c0-2,0-5,0-7c0-4,0-9,0-13c0-6,0-12,0-18c0-4,0-9,0-13c0-2,0-5,0-7c0-3,0-6,0-9c0-1,0-1,0-2c0-1,0-2,0-3c0-1,0-1,0-2c0-2,1-4,2-6c3-2,6-2,9-2Z"/><path d="M1579,415c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,3,0c2,0,5,0,7,0c4,0,7,0,11,0c2,0,4,0,6,0c1,0,2,0,3,0c10,0,19,2,26,9c8,9,10,18,9,30c-2,11-9,19-17,25c-1,0-1,1-2,1c0,5,2,7,5,11c4,4,7,8,10,12c3,4,6,7,8,11c2,2,2,4,2,7c-3,3-4,2-7,2c-1,0-1,0-4,0c-1,0-2,0-3,0c-1,0-3,0-4,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-4,0-8-1-11-4c-6-7-11-16-15-24c-1-3-1-3-4-4c-2,2-3,3-3,6c0,0,0,0,0,3c0,1,0,2,0,3c0,2,0,5,0,7c0,1,0,2,0,3c0,1,0,2-1,3c0,3,0,3-2,5c-4,2-8,2-13,2c-1,0-2,0-3,0c-3,0-5,0-8-1c-4-4-3-10-3-15c0,0,0,0,0-3c0-3,0-6,0-9c0-2,0-4,0-6c0-4,0-8,0-13c0-5,0-11,0-16c0-5,0-9,0-13c0-2,0-4,0-6c0-3,0-6,0-9c0-1,0-2,0-3c0-5,0-9,3-13c3-1,4-1,7-1Zm19,26c-1,3-1,3,0,7c0,1,0,2,0,4c0,4,2,7,5,10c4,1,6,1,9-1c4-3,6-5,8-10c0-3,0-3-1-6c-7-8-7-8-13-9c-4,1-5,2-8,5Z"/><path d="M1690,415c1,0,2,0,3,0c5,0,9,0,13,4c2,2,4,5,6,7c4,6,8,11,12,16c6,7,11,14,16,21c1,1,1,2,2,3c0,0,1,1,1,2c2,2,2,2,5,4c2,0,2,0,4-1c1-3,1-6,1-9c0-1,0-2,0-2c0-1,0-2,0-3c0-3,0-5,0-7c0-3,0-6,0-10c0-3,0-6,0-9c0-1,0-2,0-3c0-5,0-7,3-11c3-2,4-3,7-3c1,0,1,0,3,0c0,0,0,0,2,0c1,0,2,0,2,0c1,0,2,0,3,0c0,0,0,0,2,0c3,1,5,3,7,6c1,3,1,6,1,10c0,0,0,1,0,2c0,4,0,7,0,10c0,2,0,4,0,6c0,5,0,9,0,14c0,6-1,12,0,18c0,4-1,9-1,13c0,2,0,4,0,7c0,3,0,6,0,9c0,1,0,1,0,2c0,6,0,6-1,10c-4,3-9,2-14,2c-1,0-2,0-3,0c-6,0-11-1-16-5c-5-4-8-9-11-14c-4-7-9-12-14-18c-1-2-3-4-5-7c0,0-1-1-1-2c-1-1-2-2-3-3c-2-4-4-5-8-6c-1,0-2,0-3,0c-1,2-1,4-1,7c0,0,0,0,0,3c0,1,0,2,0,3c0,2,0,4,0,6c0,4,0,7,0,11c0,3,0,7-1,10c0,1,0,2,0,3c0,1,0,2,0,3c0,1,0,2,0,3c0,2-1,3-3,5c-3,2-6,1-10,1c0,0-1,0-2,0c-5,0-8,0-12-3c-2-2-1-7-1-10c0-1,0-2,0-3c0-3,0-6,0-9c0-1,0-3,0-4c0-5,0-11,0-17c0-6,0-11,0-17c0-5,0-9,0-14c0-2,0-4,0-6c0-3,0-6,0-9c0-1,0-2-1-3c1-4,1-6,3-10c4-4,9-3,15-3Z"/><path d="M2004,415c1,0,2,0,3,0c1,0,1,0,3,0c1,0,2,0,3,0c2,0,4,0,6,0c4,0,7,0,10,0c2,0,4,0,6,0c1,0,2,0,3,0c17,0,28,9,40,21c10,11,11,25,11,39c0,8-3,14-7,21c0,1-1,2-1,2c-7,11-17,19-28,23c-3,1-5,1-8,1c-1,0-1,0-2,0c-8,1-15,1-23,1c-2,0-5,0-7,0c-1,0-3,0-4,0c-1,0-1,0-3,0c-5,0-8,0-12-4c0-3,0-6,0-9c0-1,0-2,0-3c0-3,0-7,0-10c0-2,0-4,0-6c0-5,0-10,0-14c0-6,0-12,0-18c0-5,0-9,0-14c0-2,0-4,0-6c0-3,0-6,0-9c0-1,0-2,0-3c0-6,0-6,1-10c3-2,6-2,9-2Zm20,26c-1,2-1,4-1,7c0,1,0,2,0,3c0,1,0,2,0,3c0,2,0,3,0,4c0,2,0,5,0,7c0,4,0,8,0,11c0,3,0,5,0,7c0,1,0,3,0,4c0,1,0,2,0,3c0,1,0,2,0,3c0,3,1,4,4,6c7,1,15-3,21-6c5-4,10-9,10-16c0-3,0-5,0-8c0,0,0,0,0-2c0-8-2-15-7-21c-7-5-19-10-27-5Z"/><path d="M2301,415c1,0,2,0,3,0c5,0,9,0,14,0c3,0,5,0,8,0c3,0,7-1,10-1c1,0,2,0,4,0c7,0,7,0,11,3c3,4,3,6,3,10c0,1,0,2,0,4c-1,4-2,5-5,8c-3,1-6,1-9,1c0,0,0,0-2,0c-2,0-4,0-6,0c-6,1-6,1-10,3c-1,3-1,5-1,8c0,1,1,2,1,3c3,1,5,1,8,1c1,0,1,0,3,0c1,0,3,0,4,0c6,1,10,2,14,6c2,6,1,11-1,17c-3,2-4,2-7,2c-1,0-2,0-3,0c0,0,0,0-2,1c-13,0-13,0-17,4c0,4-1,8,2,11c3,2,5,2,9,2c0,0,1,0,2,0c2,0,4,0,6,0c4,1,6,1,10,3c3,3,3,6,3,11c0,1,0,2,0,3c0,3-1,5-3,7c-3,1-5,1-8,1c0,0,0,0-3,0c-1,0-2,0-3,0c-1,0-1,0-3,0c-3,0-5,0-7,0c-4,0-7,0-11,0c-2,0-4,0-7,0c-1,0-2,0-3,0c-9,0-9,0-13-3c-2-3-1-7-1-11c0-1,0-2,0-3c0-3,0-6,0-9c0-2,0-5,0-7c0-4,0-9,0-13c0-6,0-12,0-18c0-4,0-9,0-13c0-2,0-4,0-7c0-3,0-6,0-9c0,0,0-1,0-2c0-5,0-8,3-12c2-1,4-1,7-1Z"/><path d="M2475,414c2,0,3,0,4,0c2,0,3,0,5,0c1,0,2,0,4,0c3,0,6,0,9,1c4,0,8,0,12,0c2,0,5,0,8,0c2,0,3,0,5,0c2,0,4,0,6,0c0,0,0,0,3,0c3,0,5,0,7,2c2,3,2,6,2,10c0,2,0,3,0,4c0,4-1,5-4,8c-3,1-6,1-9,1c-7,1-7,1-10,2c-2,3-1,6-1,9c0,1,0,2,0,2c0,2,0,3,0,5c0,2,0,5,0,7c0,5,0,11,0,16c-1,6-1,12-1,18c0,2,0,5,0,7c0,2,0,3,0,5c0,1,0,2,0,4c0,3-1,5-3,7c-4,1-7,1-11,1c-1,0-1,0-2,0c-5,0-7,0-11-3c-1-3-1-5-1-9c0,0,0-1,0-2c0-1,0-3,0-4c0-2,0-5,0-7c0-7,0-13,0-20c0-4,0-8,0-12c0-1,0-3,0-5c0-2,0-4,0-6c0-1,0-2,0-4c0-3,0-5-2-8c-5-3-9-3-15-3c-3-1-4-2-6-5c-1-3-1-3-1-7c0-2,0-3,0-4c2-7,6-10,12-10Z"/><path d="M2596,415c1,0,2,0,4,0c10,0,10,0,14,3c1,2,3,4,4,7c0,0,0,1,0,2c3,6,5,12,7,18c4,14,10,29,15,43c3,6,5,12,8,18c0,1,0,1,1,2c3,9,3,9,2,12c-4,4-10,3-15,3c-1,0-2,0-3,0c-4,0-6,0-10-2c-3-3-4-5-5-9c-2-3-4-4-7-6c-5-1-10-1-14-1c-2,0-3,0-4,0c-11,0-11,0-15,3c-2,3-3,4-4,7c-1,3-3,5-5,7c-4,1-9,1-14,1c0,0,0,0-2,0c-1,0-2,0-3,0c0,0-1,0-2,0c-2,0-2,0-5-2c-2-13,6-26,11-38c2-4,3-7,5-10c0-2,0-3,1-4c2-6,5-12,7-18c3-7,5-14,8-21c0-1,1-2,1-3c5-11,9-13,20-12Zm-2,43c-1,3-3,6-4,9c0,1-1,1-1,2c-2,4-3,7-1,12c3,2,4,2,8,2c1,0,2,0,3,0c2,0,4,0,6-2c2-6,1-9-2-14c0-1,0-2-1-2c-1-3-2-5-4-7c-1,0-3,0-4,0Z"/><path d="M2679,415c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,3,0c3,0,5,0,7,0c3,0,7,0,10,0c2,0,4,0,7,0c0,0,0,0,3,0c13,0,25,5,34,14c1,1,3,3,4,4c1,1,2,2,2,3c9,10,12,22,12,36c-2,14-7,24-16,35c-1,1-1,1-2,2c-9,11-22,13-35,14c-6,0-11,0-17,0c-3,0-5,0-8,0c-1,0-3,0-5,0c-1,0-1,0-2,0c-5,0-7,0-11-3c-1-4-1-8-1-12c0-1,0-2,0-3c0-3,0-6,0-9c0-2,0-4,0-7c0-4,0-8,0-13c0-6,0-11,0-17c0-5,0-9,0-13c0-3,0-5,0-7c0-3,0-6,0-9c0-1,0-1,0-2c0-5,0-8,3-12c2-1,4-1,6-1Zm23,26c-2,3-2,5-2,9c0,1,0,2,0,3c0,1,0,2,0,3c0,1,0,2,0,3c0,2,0,4,0,7c0,3,0,6,0,10c0,2,0,4,0,6c0,1,0,2,0,3c0,9,0,9,3,13c4,2,7,2,11,0c2-1,4-2,6-3c1,0,1,0,2-1c5-2,9-5,12-10c0-1,1-1,1-2c4-7,3-17,1-25c-4-8-9-12-17-16c-6-2-11-3-17,0Z"/></g><g class="red" fill="#D83730" transform="scale(0.166667)"><path d="M600,90c1,0,2,0,4,0c3,0,7,0,11,0c3,0,7,0,11,0c8,0,15,0,23,0c6,0,12,0,18,0c1,0,2,0,3,0c2,0,3,0,5,0c17,0,33,0,50,0c15,0,30,0,46,0c15,0,31,0,47,0c8,0,17,0,26,0c7,0,15,0,22,0c4,0,8,0,12,0c4,0,8,0,12,0c1,0,3,0,4,0c11,0,23,1,33,6c1,0,2,1,3,1c29,13,52,34,64,65c2,4,3,7,4,11c0,1,0,1,0,2c5,17,4,34,4,51c0,3,0,5,0,8c0,5,0,10,0,15c0,7,0,14,0,20c0,5,0,10,0,16c-1,2-1,5-1,7c0,34-6,63-29,89c-2,2-3,4-5,5c-8,11-22,17-34,23c-1,0-1,1-2,1c-26,11-56,8-84,8c-1,0-2,0-3,0c-11,0-21,0-31,0c-6,0-12,0-18,0c-2,0-4,0-6,0c-3,0-6,0-9,0c-1,0-2,0-3,0c-8,0-15,2-23,5c0,1,0,1-2,1c-1,1-3,2-4,2c-4,2-8,4-11,6c-1,0-1,0-3,1c-6,3-11,5-17,8c-13,6-26,12-39,19c-8,4-16,8-25,12c-4,2-7,3-11,5c-16,8-16,8-24,11c-8,3-14,7-21,10c-11,6-22,12-34,17c-3,1-6,3-9,5c-3,2-6,1-10,1c-3-2-3-4-3-7c0-2,0-3,0-4c0-1,0-2,0-2c0-3,0-5,0-8c0-2,0-3,0-5c0-5,0-10,0-15c0-5,0-10,0-15c0-10,0-20,0-31c0-8,0-16,0-24c0-31,0-62,0-93c0-6,0-11,0-17c0-27,0-53,0-79c0-7,0-13,0-20c0-8,0-16,1-23c0-4,0-8,0-12c0-4,0-8,0-11c0-2,0-4,0-6c0-20,6-33,19-47c11-10,25-12,39-12Z"/></g></symbol>
+ <symbol id="logo-cps" viewBox="0 0 544 365"><g class="ink" style="fill:var(--logo-ink,#373435)" transform="scale(0.25)"><path d="M1039,1084c1,1,1,1,1,4c0,4-2,7-5,11c-1,0-1,0-2,0c-19-2-38-3-54,9c-1,1-1,1-2,2c-12,9-18,24-20,39c-1,19,0,40,11,56c9,10,20,17,34,19c11,1,21,0,32-1c2,0,2,0,4,1c2,4,3,8,3,12c-6,6-21,5-28,5c-25,0-47-3-66-21c-16-17-20-38-20-61c1-22,8-41,24-57c11-10,25-16,39-19c0,0,0,0,3-1c15-3,31-2,46,2Z"/><path d="M1363,1102c1,2,1,4,1,7c0,0,0,0,0,3c0,2,1,4,1,6c0,0,0,0,0,2c0,1,0,2,0,3c0,2,0,2,1,3c2,0,4,0,6,0c1,0,1,0,4,0c3,0,5,0,8,0c0,0,0,0,4,1c1,0,2,0,3,0c3,0,3,0,5,1c1,2,1,4,1,6c0,1,0,1,0,2c0,2,0,2-2,4c-3,1-5,1-9,1c-1,0-2,0-3,0c-2,0-3,0-4,0c-2,0-3,0-4,0c-3,0-7,0-10,0c0,9,0,19,0,28c0,5,0,9,0,13c0,5,0,9,0,13c0,2,0,3,0,5c0,2,0,4,0,7c0,1,0,2,0,4c0,5,2,8,6,11c4,4,9,3,15,4c5,0,5,0,7,2c1,7,1,7,0,10c-5,4-12,3-18,3c-1,0-2,0-3,0c-10,0-20-1-28-9c-10-10-8-27-8-40c0-2,0-3,0-5c0-3,0-7-1-11c0-4,0-8,0-11c0-8,0-15,0-23c-1,0-2,0-3,0c-2,0-3,0-4,0c-1,0-2,0-2,0c-4-1-7-1-10-3c0-2,0-3,0-5c0,0,0,0,0-3c0-2,0-2,2-4c3,0,5,0,8-1c8,0,8,0,9-1c0-3,0-7,0-10c1-5,2-6,6-9c4-1,4-1,7-2c2-1,3-1,4-1c4-1,7-1,11-1Z"/><path d="M1141,1133c1,1,1,1,2,2c1,1,1,1,2,2c11,9,14,22,15,36c0,0,0,0,0,2c0,3,0,5-2,8c-3,3-5,3-9,3c-1,0-2,0-2,0c-3,0-5,0-8,0c-1,0-3,0-4,0c-5,0-9,0-14,0c-6,0-13,0-20,0c-3,0-5,0-8,0c-1,0-3,0-4,0c-1,0-3,0-4,0c-3,0-3,0-4,1c-1,11,2,20,9,29c7,7,18,10,29,10c0,0,0,0,2,0c1,0,1,0,2,0c6,0,11,0,16-2c3,0,6,0,9,0c3,2,3,4,4,7c0,3,0,3-2,6c-2,1-2,1-5,2c-1,0-2,0-3,0c-24,5-49,4-70-9c-11-8-16-21-19-34c0-4,0-7,0-11c0-1,0-2,0-3c0-16,4-30,15-41c18-17,52-24,73-8Zm-52,14c-5,6-9,14-9,22c1,2,1,2,3,3c1,0,3,0,4,0c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,4,0c2,0,4,0,6,0c3,0,7,0,10,0c2,0,4,0,6,0c2,0,3,0,4,0c0,0,1,0,2,0c1,0,1,0,3,0c3,0,3-1,5-3c1-8-2-15-6-21c-5-6-12-9-20-9c-6,0-13,3-18,8Z"/><path d="M1281,1133c8,6,11,13,13,22c0,3,0,6,0,8c0,1,0,2,0,3c0,3,0,5,0,8c0,2,0,4,0,5c0,4,0,8,0,12c0,5,0,10,0,15c0,4,0,7,0,11c0,2,0,4,0,6c0,2,0,5,0,7c0,1,0,2,0,3c0,2,0,2,0,5c-4,3-8,2-13,2c-1,0-1,0-3,0c-1,0-2,0-3,0c-1,0-1,0-3,0c-3,0-3-1-5-3c0-2,0-5,0-7c0-1,0-1,0-2c0-2,0-4,0-5c0-3,0-5,0-8c0-7,0-14,0-21c0-5,0-9,0-14c0-2,0-5,0-7c0-9-1-19-7-26c-4-5-10-6-16-6c-7,0-13,2-19,6c-6,7-8,15-8,24c0,1,0,2,0,3c0,1,0,3,0,4c0,3,0,5,0,8c0,7,0,14,0,21c-1,4-1,8-1,12c0,2,0,4,0,5c0,3,0,5,0,7c0,1,0,1,0,4c0,3,0,3-2,5c-2,0-2,0-5,0c0,0,0,0-3,0c0,0,0,0-3,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-2,0-2,0-5-2c0-2,0-2,0-4c0-1,0-2,0-3c0-1,0-2,0-3c0-1,0-2-1-3c0-4,0-7,0-11c0-2,0-5,0-7c0-5,0-10,0-16c0-6,0-13,0-19c0-5,0-10,0-15c0-3,0-5,0-8c0-3,0-6,0-10c0,0,0,0,0-3c0-1,0-2,0-3c0,0,0-1,0-2c0-2,0-2,2-4c3,0,6,0,9,0c1,0,2,0,3,0c0,0,0,0,3,0c0,0,1,0,2,0c3,0,3,1,5,3c1,3,1,5,1,8c1-1,2-1,3-2c0,0,0,0,2-1c1-1,3-2,4-2c18-11,42-12,59,0Z"/><path d="M1480,1125c1,0,1,0,3,0c2,0,2,0,4,1c1,3,1,5,1,9c0,0,0,1,0,2c0,3,0,3-2,6c-3,1-5,1-7,1c-11,2-18,5-25,13c-4,6-5,12-5,20c0,0,0,1,0,2c0,1,0,2,0,4c0,2,0,4,0,7c0,6,0,12,0,18c0,4,0,8-1,12c0,1,0,3,0,4c0,2,0,5,0,7c0,1,0,2,0,3c0,3,0,3-1,5c-3,1-4,1-7,1c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-8,0-8,0-10-2c-1-7-1-15-1-22c0-3,0-5,0-7c0-6,0-12,0-17c0-6,0-11,0-17c0-1,0-2,0-2c0-12,0-23-1-34c0-1,0-2,0-3c0-1,0-2,0-3c0-2,0-2,1-5c4-2,8-1,12-1c1,0,2,0,3,0c1,0,2,0,3,0c0,0,1,0,2,0c2,0,2,0,4,2c0,3,0,3,1,6c0,1,0,2,0,3c0,1,0,1,0,3c3-2,6-4,9-6c7-6,17-10,26-10Z"/><path d="M1585,1132c13,10,20,21,24,37c2,18,1,37-11,53c-11,12-24,18-40,20c-16,1-32-3-44-13c-12-12-17-25-18-42c0-10,1-20,5-30c0-1,1-2,1-3c6-12,16-21,28-25c18-6,39-7,55,3Zm-52,15c-11,14-10,33-9,50c1,10,5,18,12,25c8,5,15,6,24,5c7-2,11-6,15-12c8-18,9-40,2-59c-3-7-8-12-14-15c-11-4-22-2-30,6Z"/><path d="M1341,1283c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,3-1c3,1,4,2,6,5c0,3,0,3,0,6c1,2,1,3,1,4c0,2-1,3-1,4c0,2,0,3,0,5c1,4,0,8,0,12c0,4,0,9,0,13c0,7,0,14,0,21c0,9,0,17,0,25c0,8,0,16,0,24c0,4,0,7,0,10c0,4,0,8,0,12c0,2,0,3,0,5c0,2,0,4,0,6c0,1,0,2,0,3c0,3,0,5-2,7c-3,1-6,1-9,1c-1,0-2,0-3,0c-10,0-10,0-14-3c-1-3-1-3-1-6c0-2,0-3,0-4c0-2,0-3,0-5c0-1,0-3,0-4c0-4,0-9,0-13c0-4,0-8,0-13c0-7,0-14,0-22c0-8,1-17,0-25c0-8,1-16,1-24c0-4,0-7,0-11c0-4,0-8,0-12c0-2,0-3,0-5c0-2,0-4,0-6c0-1,0-2,0-3c0-3,0-3,1-5c4-2,8-1,12-1Z"/><path d="M1645,1290c0,5-1,9-4,13c-5,2-8,1-12,0c-14-4-29-3-41,3c-5,4-8,7-10,13c-1,7,1,12,5,18c2,2,5,4,8,6c1,1,2,1,3,2c6,4,13,7,19,10c11,6,21,11,30,20c1,1,1,1,2,2c7,7,9,15,8,25c0,10-4,18-11,25c-19,16-44,19-68,17c-21-2-21-2-26-7c0-5,1-8,3-12c0,0,0,0,2-2c4,0,7,1,11,2c16,4,35,5,49-3c6-4,10-9,12-15c1-8,0-14-5-20c-9-10-20-15-32-21c-15-7-30-16-37-32c-2-7-2-15,1-22c6-12,17-19,30-24c18-5,47-9,63,2Z"/><path d="M962,1287c2,0,5,0,7,0c21,0,43,2,58,17c9,9,10,19,10,32c0,4-1,9-3,13c0,1-1,1-1,2c-8,14-22,21-37,26c-12,3-24,4-36,4c-2,0-2,0-4,1c0,1,0,1,0,2c0,7,0,14,0,21c0,3,0,7,0,11c0,4-1,8-1,12c0,1,0,2,0,4c0,1,0,2,0,3c0,1,0,2,0,3c0,3,0,3-2,6c-7,1-18,3-24,0c-3-3-3-4-3-8c0-1,0-2,0-4c0-1,0-3,0-4c0-1,0-3,0-4c0-4,0-8,0-12c1-4,1-9,0-13c0-7,1-14,1-21c0-8,0-16,0-24c0-8,0-15,0-23c0-3,0-7,0-10c0-4,0-8,0-12c0-1,0-3,0-4c0-2,0-4,0-6c0-1,0-2,0-3c0-3,1-5,3-7c10-3,21-2,32-2Zm-6,16c-2,3-2,6-2,9c0,1,0,2,0,4c0,1,0,2,0,3c0,1,0,2,0,4c0,2,0,5,0,7c0,4,0,8,0,12c0,2,0,5,0,7c0,1,0,2,0,3c0,1,0,3,0,4c0,1,0,2,0,2c0,3,1,5,3,7c11,4,26,0,36-5c8-4,13-10,16-18c2-10,2-19-3-27c-8-10-18-12-30-14c-7,0-14-1-20,2Z"/><path d="M1768,1338c0,0,0,0,2,2c11,8,17,22,19,36c0,1,0,3,0,4c0,1,0,2,0,3c1,17-3,33-15,46c-12,11-26,16-42,16c-1-1-1-1-4-1c-14,0-25-4-36-13c0-1-1-2-2-3c0-1-1-1-1-2c-11-12-14-28-13-44c1-17,7-31,19-42c20-16,52-17,73-2Zm-55,11c-11,14-11,33-10,49c2,12,6,21,15,29c6,4,14,4,21,3c7-2,12-7,16-13c4-8,6-17,6-26c0-1,0-1,0-2c1-14-2-29-10-39c-5-5-9-7-15-7c-9,0-16,0-23,6Z"/><path d="M2150,1337c7,6,10,13,12,22c0,2,0,4,0,6c0,1,0,2,0,3c0,2,0,3,0,4c0,2,0,4,0,6c0,4,0,7,1,11c0,5,0,10,0,16c0,1,0,3,0,4c0,8,0,16,1,25c0,3,0,5-1,8c-4,2-8,1-11,1c-1,0-2,0-3,0c-1,0-2,0-3,0c0,0-1,0-2,0c-3,0-3-1-5-3c-1-3-1-3-2-6c-3,0-5,1-7,3c-8,6-17,7-27,8c-1,0-1,0-3,0c-11-1-22-4-30-12c-6-6-8-12-8-21c0-10,4-17,11-24c14-13,36-16,54-17c3,0,3,0,6-1c2-6,0-11-2-17c-3-5-7-8-14-9c-9-2-18-1-27,1c-1,0-3,1-4,1c-1,0-2,0-3,1c-3,0-3,0-5-2c-3-3-3-6-3-10c20-11,56-12,75,2Zm-53,56c-5,5-8,9-9,15c0,6,1,11,5,16c5,5,10,7,16,7c8,0,14-3,20-7c6-8,7-16,7-26c0,0,0,0,0-2c0-4,0-7-2-11c-12-3-28,1-37,8Z"/><path d="M1134,1338c1,0,1,1,2,1c6,5,10,13,12,21c0,3,0,5,1,8c0,1,0,2,0,2c0,10,0,19,0,28c0,13,0,25,1,38c0,5,0,5-1,8c-4,1-7,1-11,1c-1,0-1,0-2,0c-5,0-7,0-11-3c-1-3-1-3-2-6c-3,0-5,1-7,3c-11,8-24,8-37,7c-7-1-13-3-19-8c-1-1-2-1-2-2c-7-6-10-13-10-22c0-9,3-16,9-23c17-15,41-17,62-19c1-7,1-12-3-18c-4-5-9-7-15-9c-12-1-23,1-35,4c-3-4-5-7-5-12c20-10,54-12,73,1Zm-52,57c-4,4-7,8-7,14c0,7,0,11,4,17c6,6,12,6,20,6c8,0,13-4,18-9c5-6,4-12,5-19c0-2,0-3,0-4c0-1,0-2,0-3c0-1,0-2,0-3c0-3,0-5-2-7c-11-3-29,1-38,8Z"/><path d="M1470,1338c8,6,12,13,14,23c0,3,0,6,0,8c0,1,0,2,0,3c0,2,0,5,0,8c0,1,0,3,0,5c1,5,1,10,1,14c0,5,0,10,0,15c0,10,0,19,0,29c-4,2-7,2-11,2c-2,0-3,0-4,0c-4,0-6,0-9-2c-1-4-1-4-2-7c-4,0-6,1-9,3c-11,8-25,8-38,7c-10-3-19-8-25-17c-4-8-5-17-2-26c1-3,2-5,4-7c1-1,1-2,2-3c14-14,36-18,55-20c1,0,2,0,3,0c1,0,2-1,3-1c2,0,2,0,3-1c1-7,0-13-4-19c-6-6-13-7-22-7c-7,0-14,1-21,3c-2,0-4,1-6,1c-3-2-5-5-6-8c0-2,0-2,1-4c4-3,7-4,12-5c1,0,2,0,3,0c19-4,42-5,58,6Zm-55,59c-4,6-5,12-5,19c1,7,5,10,10,14c6,4,13,3,19,2c7-2,12-6,16-12c2-6,2-12,2-19c0-1,0-2,0-3c0-1,0-2,0-3c0-1,0-2,0-3c0-3,0-3-1-5c-10-6-34,4-41,10Z"/><path d="M1829,1330c1,0,2,0,4,0c0,0,0,0,3,0c1,0,2,0,3,0c0,0,0,0,3,0c0,0,0,0,2,0c2,4,2,6,2,10c0,1,0,1,0,2c0,2,0,3,0,5c0,2,0,5,0,7c0,7,0,14,0,21c0,4,1,8,1,12c0,2,0,4,0,5c0,23,0,23,5,31c7,5,12,5,21,5c6,0,11-2,16-6c6-9,6-20,6-30c0-1,0-3,0-5c0-4,0-9,0-13c0-7,0-15,0-22c0-2,0-5,0-7c0-2,0-3,0-5c0,0,0-1,0-2c0-3,0-5,2-8c2,0,2,0,5,0c1,0,2,0,3,0c1,0,2,0,4,0c0,0,0,0,3,0c8,0,8,0,10,2c0,2,0,2,0,4c0,1,0,2,0,3c0,1,0,2,0,3c0,1,0,2,0,3c0,4,0,7,0,11c1,2,1,5,1,7c0,5,0,10,0,16c0,6,0,13,0,19c0,5,0,10,0,15c0,3,0,5,0,8c0,3,0,6,0,10c0,0,0,0,0,3c0,1,0,2,0,3c0,0,0,1,0,2c0,2,0,2-2,4c-3,0-6,0-9,0c-1,0-1,0-3,0c-6,0-6,0-9-2c-1-3-2-5-2-8c-5,2-11,5-16,8c-12,5-29,5-41,1c-3-1-3-1-5-2c-1,0-1-1-2-1c-8-5-11-13-14-21c-1-5-1-9-1-14c0-1,0-2,0-2c0-3,0-5,0-8c0-2,0-4,0-5c0-4,0-8,0-12c0-4,0-9,0-14c0-4,0-7,0-11c0-2,0-3,0-5c0-3,0-5,0-8c0,0,0-1,0-2c0-8,3-7,10-7Z"/><path d="M1962,1330c0,0,0,0,2,0c1,0,1,0,3,0c3,0,5,0,8,0c2,0,4,0,6,0c4,0,8,0,12,0c5,0,11,0,16,0c4,0,8,0,12,0c2,0,4,0,6,0c2,0,5,0,8,0c1,0,1,0,2,0c6,0,6,0,8,2c1,5,1,9-1,13c-2,3-5,5-7,8c-1,1-2,2-2,3c-2,3-4,5-6,7c-3,4-7,9-10,13c0,1-1,1-2,2c-3,4-6,8-9,12c-10,13-10,13-14,19c-1,0-2,1-2,2c-2,1-3,3-4,5c-1,1-2,1-2,2c-1,1-2,2-3,3c-1,2-1,2-1,6c0,0,0,0,2,0c7,0,15,0,22,0c3,0,7,0,11,0c3,0,7,1,10,1c2,0,3,0,4,0c2,0,4,0,6,0c1,0,2,0,3,0c3,0,3,0,5,2c0,3,0,3,0,6c0,0,0,1,0,2c0,1,0,2,0,3c-4,3-7,2-12,2c0,0,0,0-2,0c-3,0-6,0-9,0c-2,0-4,0-6,0c-5,0-9,0-13,0c-6,0-11,0-17,0c-4,0-8,0-13,0c-2,0-4,0-6,0c-3,0-5,0-8,0c-1,0-2,0-3,0c-6,0-6,0-8-1c-2-3-1-6-1-9c2-5,5-9,9-13c1-2,2-3,3-4c0-1,1-1,1-2c3-4,6-7,9-11c1-1,2-3,3-4c2-2,3-3,4-5c4-5,8-11,12-16c1-1,2-3,4-4c1-2,2-4,4-5c0-1,1-1,1-2c2-3,5-6,7-8c0-1,0-1,1-2c2-1,3-3,4-4c2-3,2-5,3-8c-1,0-1,0-2,0c-7,0-14,0-21,0c-2,0-5,0-8,0c-3,0-7,0-11,0c0,0,0,0-3,0c-1,0-1,0-4,0c0,0,0,0-2,0c-3,0-5-1-7-2c0-2,0-4,0-5c0-1,0-2,0-3c0-6,3-5,8-5Z"/><path d="M1190,1332c1,0,1,0,3,0c1,0,3,0,4,0c1,0,2,0,3,0c1,0,1,0,3,0c9,0,9,0,10,1c0,2,0,4,0,6c0,1,0,1,0,2c0,2,0,3,0,5c0,2,0,5,0,7c0,7,0,13,0,20c1,4,1,8,1,12c0,2,0,3,0,5c0,25,0,25,6,34c5,5,10,6,16,6c7,0,13-1,19-6c8-9,7-21,7-33c0-2,0-4,0-6c0-7,0-13,0-20c0-4,0-8,0-12c0-1,0-3,0-4c0-2,0-4,0-6c0-2,0-3,0-4c0-3,0-5,2-7c4,0,8,0,12,0c1,0,2,0,3,0c1,0,1,0,4,0c0,0,0,0,3,0c0,0,1,0,2,0c2,3,2,4,2,7c0,1,0,2,0,3c0,1,0,2,0,3c0,1,0,2,0,3c0,4,0,7,0,11c0,2,0,4,1,7c0,5,0,10,0,15c0,6,0,13,0,19c0,5,0,10,0,15c0,2,0,5,0,7c0,3,0,7,0,10c0,0,0,0,0,3c0,0,0,0,0,3c0,1,0,1,0,2c0,2,0,2-1,4c-16,3-16,3-21,0c-3-3-3-5-4-8c-6,1-10,4-14,6c-12,6-29,6-41,2c-10-3-15-8-20-17c-3-8-4-17-4-26c0,0,0-1,0-2c0-2,0-5,0-7c0-2,0-3,0-5c0-4,0-7,0-11c0-4,0-8,0-13c0-3,0-7,0-10c0-2,0-3,0-5c0-2,0-5,0-7c0-1,0-3,0-4c0-4,1-5,4-5Z"/></g><g class="red" fill="#AF0F1C" transform="scale(0.25)"><path d="M521,8c2,0,5,0,7,0c3,0,7,0,10,0c1,0,2,0,3,0c7,0,13,1,20,5c6,6,5,15,5,23c0,2,0,3,0,4c0,4,0,7,0,11c0,3,0,6,0,9c1,7,1,14,1,21c-1,7,0,15,0,22c0,6,0,12,0,19c0,3,0,7,0,11c0,4,0,8,0,12c0,1,0,1,0,4c0,1,0,2,0,4c0,1,0,2,0,3c-1,2-1,2-3,4c-4,1-6,1-10,1c0,0-1,0-2,0c-2,0-4,0-6,0c-2,0-3,0-5,0c-3,1-6,1-9,1c-9,0-17,0-25,0c-1,0-2,0-3,0c-19,0-37,1-56,2c-1,0-2,0-3,0c-25,2-50,6-74,11c-1,0-2,0-3,1c-44,10-85,28-119,59c-2,2-4,4-6,5c-46,41-70,108-75,167c0,4,0,7,0,11c0,1,0,1,0,2c-2,57,14,116,47,163c1,1,1,2,2,3c15,21,33,41,54,56c1,0,1,1,2,1c37,28,81,44,127,51c0,0,0,0,3,0c14,2,28,2,42,2c2,0,4,0,6,0c5,0,11,0,16,0c6,0,11,0,17,0c10,0,21,0,32,0c12,0,24,0,36,0c24,0,49,0,74,0c0-1,0-1,0-2c0-1,0-3,0-5c0-2,0-4,0-6c0-6,0-11,0-17c0-19,0-19,0-28c1-50,1-50,3-71c0-1,0-1,0-2c1-4,1-8,2-12c0-1,0-2,0-4c7-48,22-94,42-139c1-2,1-3,2-5c6-12,12-23,19-35c1-1,1-2,2-3c6-12,14-23,22-34c1-1,2-2,2-3c10-13,20-25,31-37c2-2,4-4,6-6c5-6,11-12,17-17c1-1,3-3,4-4c8-7,16-14,25-20c1,0,1-1,2-2c37-27,81-45,126-57c1,0,2-1,3-1c19-5,38-8,57-11c1,0,1,0,4-1c35-4,71-4,106,1c2,0,4,0,5,1c40,5,78,17,114,33c1,0,2,1,2,1c51,22,100,59,136,101c0,0,0,0,2,3c16,18,30,38,42,59c0,1,1,1,1,2c11,19,21,40,29,61c1,2,2,4,3,6c11,31,20,63,25,95c1,3,1,5,2,8c2,14,4,28,5,42c0,1,0,2,0,3c1,12,1,23,1,34c0,3,0,7,0,10c0,15,0,29-2,43c0,1,0,2,0,4c-7,60-26,116-61,166c-13,18-13,18-14,27c2,2,4,1,7,1c0,0,0,0,2,0c1,0,2,0,3,0c3,0,6,0,9,0c2,0,4,0,7,0c6,0,12,0,18,0c6,0,13,0,19,0c13,0,25,0,38,0c10,0,21,0,31,0c3,0,6,0,9,0c1,0,1,0,2,0c21,0,42,0,63,0c0,0,0,0,2,0c4,0,8,0,12,0c1,0,1,0,2,0c2,0,3,0,5,0c25,0,50,0,74,0c28,0,56,0,84,0c3,0,6,0,9,0c1,0,1,0,2,0c12,0,24,0,35,0c12,0,24,0,36,0c6,0,13,0,19,0c6,0,12,0,18,0c2,0,4,0,6,0c15,0,30,0,45-4c1,0,2,0,3,0c17-5,31-11,41-27c8-14,9-31,9-48c0,0,0,0,0-3c0-16-6-29-18-41c-10-10-22-17-34-23c-1,0-1-1-2-1c-37-20-79-31-119-43c-5-2-10-3-14-4c-1-1-2-1-3-1c-81-24-81-24-107-34c-4-1-7-2-11-4c-47-16-94-38-132-70c-1-1-2-2-3-3c-14-11-26-24-37-38c0,0,0,0-2-3c-2-2-3-5-5-7c0,0,0,0-1-2c-13-20-19-42-22-65c0,0,0,0,0-2c-5-39-5-81,7-119c0-1,0-1,1-2c16-47,53-82,97-104c2-1,4-2,6-3c1-1,3-1,4-2c39-19,84-27,127-32c1,0,2,0,3,0c24-2,49-2,73-2c4,0,9,0,13,0c10,0,19,0,29,0c6,0,12,0,18,0c16,0,33,0,50,0c1,0,2,0,3,0c1,0,2,0,3,0c2,0,4,0,7,0c0,0,0,0,3,0c17,0,35,0,52,0c18,0,36,0,54,0c10,0,20,0,30,0c8,0,17,0,25,0c5,0,9,0,13,0c4,0,8,0,12,0c2,0,3,0,4,0c16,0,16,0,22,3c7,7,5,18,5,27c0,1,0,2,0,3c0,4,0,7,0,11c0,2,0,4,0,6c0,8,0,15,0,22c0,7,0,14,0,21c0,6,0,12,0,18c0,4,0,7,0,11c0,4,0,8,0,12c0,1,0,2,0,3c0,1,0,2,0,4c0,0,0,1,0,2c0,3-1,5-2,8c-8,1-16,1-24,1c-1,0-3,0-5,0c-4,0-8,0-13,0c-5,0-9,0-14,0c-8,0-17,0-25,0c-12,0-24,0-36,0c-20,0-39,0-59,0c-1,0-2,0-3,0c-10,0-19,0-28,0c-9,0-17,0-25,0c-1,0-1,0-4,0c-19,0-38,0-58,0c-12,0-24,0-36,0c-8,0-16,0-24,0c-5,0-10,0-15,0c-32,0-32,0-48,0c-1,0-2,1-3,1c-23,1-48,4-65,21c-14,16-16,36-15,56c0,6,2,10,4,15c0,1,1,2,1,3c8,14,20,23,33,31c1,0,1,1,2,1c45,28,102,40,152,55c14,3,27,7,40,11c4,2,9,3,14,4c45,14,91,30,133,52c1,0,2,1,3,1c16,9,32,19,47,30c1,0,1,1,2,1c8,7,16,14,24,21c1,1,1,1,2,2c14,13,26,29,36,46c0,0,0,0,1,2c9,14,14,30,18,47c1,1,1,1,1,2c4,17,6,34,5,51c0,1,0,2,0,3c0,14,0,27-3,41c0,1,0,2-1,3c-8,43-26,82-57,114c-1,1-2,2-3,4c-33,34-81,54-127,63c-1,0-1,0-2,0c-28,6-56,6-84,6c-5,0-10,0-15,0c-9,0-18,0-28,0c-13,0-26,0-40,0c-23,0-45,0-68,0c-22,0-45,0-67,0c-1,0-3,0-4,0c-6,0-12,0-17,0c-16,0-32,0-48,0c0,0-1,0-2,0c-23,0-46,0-69,0c0,0-1,0-2,0c-12,0-24,0-36,0c-48,0-96,0-144,0c-3,0-6,0-9,0c0,0,0,0-2,0c-9,0-17,0-25,0c-1,0-2,0-2,0c-41,0-81,0-121,0c-1,0-3,0-4,0c0,0,0,0-2,0c-2,0-3,0-4,0c-4,0-7,0-11,0c-15,0-31,0-46,0c-1,0-1,0-2,0c-4,0-7,0-11,0c-25,0-50,0-76,0c-13,0-26,0-40,0c-9,0-18,0-26,0c-6,0-11,0-16,0c-4,0-9,0-14,0c-1,0-3,0-5,0c-2,0-4,0-6,0c-2,0-3,0-4,0c-3,0-3,0-5-2c0-3,0-3,0-6c0-1,0-2,0-4c0-1,0-2,0-4c0-1,0-3,0-4c0-4,0-8,0-12c0-4,0-8,0-12c0-7,0-14,0-21c0-8,0-16,0-24c0-7,0-13,0-20c0-4,0-9,0-13c0-3,0-7,0-11c0-2,0-3,0-4c0-2,0-4,0-6c0-1,0-2,0-3c0-3,0-3,2-5c2,0,2,0,5,0c1,0,2,0,3,0c1,0,2,0,3,0c1,0,3,0,4,0c10,0,19,0,29,0c87,2,87,2,123-1c1,0,2,0,3,0c4-1,9-1,14-2c0,0,0,0,2,0c60-8,111-34,148-82c6-8,11-15,16-23c1-1,1-2,2-3c32-51,37-107,37-165c0-2,0-4,0-6c1-75-26-142-78-196c-3-3-7-6-10-9c-1,0-1-1-2-1c-36-31-80-52-127-60c-1,0-2,0-3,0c-15-3-31-4-47-4c-3,0-5,0-8,0c-16,0-32,1-48,4c-1,0-3,1-4,1c-37,8-71,24-99,49c-1,1-1,1-2,2c-6,5-12,11-18,18c-1,1-2,2-3,3c-27,33-45,73-57,114c0,0,0,0-1,3c-15,52-20,106-22,160c0,2,0,4,0,5c0,5,0,9,0,13c1,0,1,0,2,0c35,0,71,0,106,0c5,0,9,0,13,0c1,0,2,0,3,0c13,0,27,0,41,0c14,0,28,0,42,0c9,0,18,0,26,0c6,0,12,0,18,0c4,0,7,0,11,0c3,0,7,0,11,0c0,0,0,0,3,0c7,0,7,0,10,3c1,3,1,6,1,9c0,1,0,1,0,4c0,1,0,2,0,4c0,1,0,2,0,4c0,3,0,7,0,11c0,4,0,8,0,12c0,7,0,13,0,20c0,8,0,15,0,23c0,7,0,15,0,22c0,3,0,6,0,9c0,4,0,8,0,12c0,2,0,4,0,6c0,0,0,0,0,3c0,1,0,2,0,3c0,3-1,5-2,7c-1,0-1,0-2,0c-35,0-71,0-106,0c-4,0-9,0-13,0c-1,0-1,0-2,0c-14,0-28,0-41,0c-15,0-29,0-43,0c-8,0-17,0-26,0c-6,1-12,1-18,1c-3,0-6,0-10,0c-4,0-7,0-11,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-1,0-2,0c-2,3-2,4-2,7c0,1,0,2,0,3c0,1,0,2,0,3c0,1,0,2,0,3c0,3,0,7,0,10c0,3,0,5,0,8c0,5,0,10,0,16c0,8,0,16,0,24c0,13,0,27,0,40c0,14,0,27,0,40c0,1,0,1,0,3c0,4,0,8,0,13c-1,29-1,59-1,89c0,29,0,58,0,87c0,1,0,1,0,3c0,9,0,18,0,27c0,18,0,37,0,55c0,1,0,1,0,2c0,57,0,113,0,169c-3,1-5,1-8,1c-1,0-2,0-4,0c-1,0-3,0-4,0c-1,0-3,0-4,0c-4,0-8,0-12,0c-5,0-9,0-13,0c-7,0-14,0-21,0c-8,0-16,0-25,0c-7,0-14,0-21,0c-4,0-8,0-12,0c-4,0-8,0-12,0c-1,0-3,0-4,0c-2,0-4,0-6,0c-1,0-2,0-3,0c-3,0-3,0-5-1c0-1,0-3,0-4c0-56,0-112,0-168c0,0,0-1,0-2c0-18,0-37,0-55c0-9,0-18,0-27c0-1,0-2,0-3c0-29,0-58,0-87c0-30,0-60,0-90c0-4,0-8,0-13c0,0,0-1,0-2c0-13,0-27,0-40c-1-14-1-27-1-40c0-8,0-16,0-24c0-6,0-12,0-18c0-3,0-5,0-8c0-3,0-6,0-9c0-1,0-2,0-3c0-1,0-2,0-3c0,0,0,0,0-2c0-2,0-2-3-4c-3,0-3,0-7,0c0,0-1,0-2,0c-2,0-4,0-6,0c-2,0-4,0-5,0c-4,0-7,0-11,0c-5,0-11,0-16,0c-9,0-18,0-26,0c-16,0-32,0-47,0c-6,0-11,0-17,0c-27,0-55,0-83-3c0,0,0,0-2,0c-83-7-164-28-230-80c0,0,0,0-2-1c-14-12-27-24-40-37c0,0,0,0-3-3c-4-4-8-8-12-13c-3-3-5-5-7-7c-5-6-9-11-14-17c-1-1-1-1-2-2C39,620,16,546,9,462c0-1,0-2,0-4c-1-14-1-28-1-42c0-3,0-6,0-9c-1-19,0-37,4-56c0-1,0-1,0-2c1-4,2-7,3-11c0-1,0-2,1-3c10-45,26-89,52-127c1-2,3-4,4-6c12-19,26-36,41-52c1-2,2-3,3-5c5-5,10-11,16-16c1-1,2-2,2-3c6-5,11-10,16-14c3-2,5-4,8-6c8-8,17-14,26-20c0,0,0,0,2-1C266,31,360,12,455,9c1,0,3,0,4,0c21-1,41-1,62-1Z"/></g></symbol>
+ <symbol id="logo-fatec" viewBox="0 0 373 118"><g class="ink" style="fill:var(--logo-ink,#395360)" transform="scale(0.125)"><path d="M945,12c2,0,3,0,4,0c2,0,3,0,5,0c1,0,3,0,4,0c5,0,9,0,13,0c5,0,9,0,14,0c9,0,18,0,27,0c8,0,15,0,22,0c21,0,42,0,63,0c0,0,0,0,3,0c1,0,2,0,4,0c18,0,36,0,54,0c19,0,38,0,56,0c11,0,21,0,32,0c9-1,18-1,27,0c4,0,9,0,13-1c4,0,9,0,13,1c1,0,3,0,4-1c2,0,4,0,7,1c1,0,2,0,3,0c4,0,5,1,8,4c1,4,1,7,1,11c0,1,0,1,0,2c0,3,0,5,0,8c0,2,0,4,0,6c0,3,0,7,0,11c0,5,0,10,0,15c0,3,0,7,0,11c0,2,0,4,0,5c0,3,0,5,0,8c0,1,0,1,0,2c0,5,0,7-3,11c-3,2-4,2-8,2c-1,0-1,0-2,0c-1,0-1,0-4,0c0,0,0,0-3,0c-4,0-7,0-11,0c-3,0-5,0-8,0c-6,0-12,0-17,0c-9,0-17,0-25,0c-14,0-27,0-40,0c-1,0-1,0-3,0c-6,0-13,0-19,1c-6,0-12,0-18,0c0,0,0,0-2,0c-13,0-27,0-40,0c-8,0-17,0-25,0c-6,0-11,0-17,0c-3,0-7,0-10,0c-3,0-7,0-10,0c-1,0-1,0-4,0c-1,0-1,0-2,0c-1,0-2,0-3,0c-2,0-2,0-5,2c-1,3-1,6-1,9c0,1,0,3,0,4c0,1,0,3,0,4c0,2,0,3,0,4c0,4,0,8,0,12c0,3,0,5,0,8c0,8,0,16,0,23c0,9,0,18,0,27c0,7,0,14,0,21c0,5,0,9,0,13c0,4,0,8,0,12c0,1,0,3,0,4c0,2,0,4,0,6c0,1,0,2,0,3c0,4,0,5,3,7c3,1,6,1,10,0c0,1,0,1,3,1c3,0,6,0,10-1c2,1,5,1,7,1c5,0,11,0,16,0c7,0,15,0,22,0c13,0,25,0,37,0c1,0,2,0,2,0c3,0,6,0,9,0c8,0,17,0,25,0c0,0,1,0,2,0c12,0,24,0,36,0c8,0,16,0,23,0c6,0,12,0,17,0c3,0,5,0,7,0c4,0,7,0,10,0c1,0,2,0,3,0c5,0,8,0,12,3c2,4,2,7,2,11c0,0,0,0,0,2c0,3,0,6,0,8c0,2,0,4,0,6c0,4,0,7,0,11c0,5,0,10,0,15c0,4,0,8,0,12c0,1,0,3,0,5c0,3,0,5,0,8c0,0,0,1,0,2c0,5,0,8-3,12c-5,2-10,2-16,2c-1,0-2,0-3,0c-3,0-6,0-10,0c-2,0-4,0-7,0c-5,0-10,0-15,0c-7,0-15,0-22,0c-12,0-24,0-36,0c-1,0-1,0-2,0c-5,0-10,0-16,0c-5,0-11,0-17,0c-1,0-1,0-2,0c-12,0-24,0-36,0c-8,0-16,0-24,0c-5,0-10,0-15,0c-2,0-5,0-7,0c-3,0-6,0-9,0c-1,0-1,0-3,0c-4,0-8,0-12,2c-2,3-1,7-1,11c0,1,0,1,0,3c0,3,0,7,0,10c0,2,0,4,0,7c0,5,0,10,0,15c0,8,0,15,0,23c0,3,0,6,0,8c0,1,0,2,0,3c0,7,0,15,0,23c0,0,0,1,0,2c0,11,0,22,0,34c0,12,0,23,0,35c-1,6-1,13-1,20c0,6,0,12,0,18c0,2,0,5,0,7c0,3,0,6,0,9c0,1,0,2,0,3c0,5,0,9-3,14c-3,2-5,2-8,2c-1,0-2,0-2,0c-1,0-1,0-3,0c-1,0-2,0-3,0c-3,0-6,0-9,0c-2,0-4,0-6,0c-5,0-9,0-14,0c-5,0-11,0-17,0c-4,0-8,0-13,0c-2,0-4,0-6,0c-3,0-6,0-9-1c-1,0-2,0-2,0c-5,0-8,0-12-3c-3-5-2-10-2-15c0-1,0-2,0-3c0-3,0-6,0-10c0-2,0-5,0-7c0-5,0-11,0-16c0-8,0-16,0-23c0-15,0-30,0-45c0-11,0-23,0-34c0-2,0-4,0-5c0-3,0-5,0-8c0-23,0-46,0-69c0-1,0-1,0-2c0-5,0-9,0-14c0,0,0-1,0-2c0-2,0-4,0-6c0-27,0-55,0-82c0-31,0-62,0-93c0-3,0-6,0-10c0-1,0-1,0-2c0-12,0-25,0-37c0-14,0-28,0-42c0-8,0-15,0-23c0-6,0-12,0-18c0-2,0-4,0-7c0-3,0-6,0-9c0-1,0-2,0-3c0-5,0-8,3-12c3-2,6-2,10-2Z"/><path d="M51,16c1,0,2,0,3,0c1,0,2,0,4,0c0,0,0,0,3,0c3-1,5-1,8-1c4,0,8,0,12,0c2,0,5,0,8,0c0,0,0,0,3,0c8,0,8,0,12,3c3,8-2,21-4,29c-2,7-3,14-4,21c-1,6-2,11-4,16c-2,8-4,15-5,23c0,2,0,4-1,6c0,3,0,3,2,6c4,1,7,1,10,1c1,0,2,0,3,0c2,0,5,0,7,0c2,0,4,0,6,0c4,0,8,0,12,0c6,0,12,0,18,0c18,0,36,0,53,0c10,1,20,1,30,1c6,0,12,0,18,0c4,0,8,0,12,0c2,0,3,0,5,0c3,0,5,0,7,0c1,0,2,0,3,0c3,0,6,0,9,2c2,6,1,10-1,16c0,1,0,2,0,2c-2,7-3,13-5,19c-2,5-3,11-5,16c-1,5-2,9-3,13c-1,5-2,9-3,14c-2,6-3,12-5,18c-2,5-3,11-5,16c-1,5-2,9-3,13c-1,5-2,9-3,14c-2,6-3,12-5,18c-2,5-3,11-5,16c-1,5-2,9-3,13c-1,5-3,9-3,14c-1,4-2,9-4,13c-2,5-3,10-4,16c-1,6-3,11-5,17c-2,5-3,10-3,15c-2,5-3,11-5,16c-1,4-2,8-3,12c-1,6-3,13-5,20c-2,5-3,11-5,17c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,18c-2,6-4,12-5,18c-1,4-1,4-2,8c0,1-1,2-1,3c2,3,2,3,5,4c2,0,5,0,7,0c1,0,2,0,2,0c3,0,5,0,8,0c0,0,1,0,2,0c4,0,9,0,13,0c5,0,9,0,13,0c4,0,7,0,11,0c1,0,3,0,5,0c2,0,4,0,7,0c1,0,2,0,4,0c3,0,3,0,5-2c3-3,3-6,4-9c0-2,1-3,1-5c0,0,0,0,1-2c0-3,1-6,2-9c2-6,3-11,4-17c2-4,3-9,4-13c1-5,2-9,3-14c2-6,3-12,5-18c2-5,3-11,5-16c1-5,2-9,3-13c1-5,2-9,3-14c2-6,3-11,5-17c2-5,3-11,4-16c1-5,3-10,4-14c2-6,3-12,5-18c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-17c2-6,3-12,5-18c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-17c2-6,3-12,5-18c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-18c2-5,3-11,5-16c1-5,2-9,3-13c1-5,3-9,4-14c0-4,1-9,3-13c2-5,3-11,4-17c2-6,3-12,5-18c2-4,3-9,4-13c0-5,1-9,3-13c2-5,3-10,4-15c1-6,3-13,5-20c2-5,3-11,5-17c0-4,1-7,3-10c1-4,2-7,2-11c2-8,4-16,7-23c0-1,0-2,0-3c1-1,1-2,1-3c1,0,1-1,1-2c1-2,2-3,4-5c4-1,7-1,11-1c1,0,2,0,3,0c3,0,6,0,9,0c2,0,4,0,6,0c4,0,9,0,13,0c7,0,14,0,21,0c20,0,41,0,61,0c11,0,22,0,33,0c6,0,12,0,17,0c6,0,11,0,17,0c2,0,4,0,6,0c3,0,6,0,8,0c1,0,2,0,3,0c5,0,8,0,12-3c4-6,5-14,7-21c1-5,3-9,4-14c3-8,4-16,6-24c2-5,3-11,5-16c1-3,1-6,2-8c0-1,0-2,0-2c1-2,1-4,2-6c1-5,3-7,6-10c3-1,5-1,8-1c1,0,2,0,3,0c1,0,2,0,3,0c0,0,0,0,3,0c2,0,4,0,7,0c3,0,6,0,10,0c2,0,4,0,6,0c1,0,2,0,3,0c1,0,1,0,3,0c1,0,1,0,3,0c3,0,4,1,6,3c1,6-1,11-3,17c-2,5-3,10-4,16c-1,6-2,11-4,17c-2,5-3,10-4,16c-1,7-3,13-5,20c-1,4-2,8-3,13c-1,7-3,13-5,20c-1,4-2,8-3,13c-1,7-3,13-5,20c0,0-1,1-1,2c-1,3-2,6-5,9c-4,1-7,1-11,1c-1,0-1,0-3,0c-2,0-5,0-8,0c-2,0-4,0-6,0c-4,0-9,0-13,0c-7,0-14,0-21,0c-19,0-39,0-58,0c-11,0-22,0-32,0c-6,0-12,0-17,0c-6,0-11,0-17,0c-2,0-3,0-5,0c-3,0-6,0-9,0c0,0-1,0-2,0c-5,0-10,1-14,5c-1,3-2,6-3,10c-1,6-3,11-4,17c-3,7-4,15-6,22c-2,7-3,13-5,19c-2,6-3,11-4,17c-1,3-2,6-3,9c-2,5-3,10-4,16c-1,6-3,11-5,17c-2,5-3,10-3,15c-2,5-3,11-5,16c-1,4-2,8-3,12c-1,6-3,13-5,20c-2,5-3,11-5,17c0,4-1,7-2,10c-2,5-3,9-4,14c-1,6-3,13-5,20c-2,5-3,11-5,17c0,4-1,7-2,10c-2,5-3,9-4,14c-1,6-3,13-5,20c-2,5-3,11-5,17c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,18c-2,5-3,11-5,16c-1,5-2,9-3,13c-1,5-3,9-3,14c-2,5-3,10-5,16c-1,5-2,10-3,15c-2,6-4,10-9,14c-4,2-7,3-12,3c0,0-1,0-2,0c-3,0-6,0-9,0c-2,0-4,0-6,0c-5,0-11,0-16,0c-6-1-12-1-18,0c-9,0-19-1-29-1c-11,0-22,0-33,0c-11,0-22,0-33,0c-4,0-9,0-14,0c-5,0-10,0-16,0c-2,0-4,0-6,0c-2,0-5,0-8,0c0,0,0,0-2,0c-5,0-5,0-8-1c-2-4-2-8-2-12c1-3,2-6,3-8c0-2,1-4,1-6c1-1,1-2,1-2c1-4,2-7,3-10c0-5,2-9,3-13c2-5,3-11,4-16c1-7,3-14,5-21c2-6,3-11,5-17c1-6,2-12,4-18c1-3,2-7,3-10c0-5,2-9,3-13c2-5,3-11,4-16c1-7,3-14,5-21c2-6,3-11,5-17c1-6,2-12,4-18c1-3,2-7,3-10c0-5,2-9,3-13c2-5,3-11,4-16c1-7,3-14,5-21c2-6,3-11,5-17c1-6,2-12,4-18c1-3,2-7,3-10c0-5,2-9,3-13c2-5,3-11,4-16c1-7,3-14,5-21c2-6,3-12,5-18c0-3,1-7,2-10c2-5,3-10,4-14c1-6,2-11,4-16c2-6,3-11,4-16c1-7,3-14,5-21c2-6,3-12,5-18c0-3,1-7,2-10c2-5,3-10,4-14c1-6,2-11,4-16c2-6,3-11,4-16c1-7,3-13,5-19c2-8,4-16,4-25c-5-3-8-3-13-3c-1,0-1,0-2,0c-3,0-5,0-7,0c-2,0-4,0-6,0c-3,0-7,0-11,0c-5,0-11,0-17,0c-11,0-22,0-33,0c-15,0-29,0-43,0c-6,0-12,0-18,0c-3,0-7,0-10,0c-2,0-4,0-5,0c-2,0-5,0-7,0c-1,0-3,0-4,0c-3,0-5,0-7-2c-4-7,0-17,2-24c2-7,3-13,4-19c1-9,3-17,5-26c2-5,3-11,4-18c1-5,2-11,4-16c1-7,2-13,4-20c1-9,3-18,5-28c1-1,1-3,1-5c1,0,1-1,1-2c0-1,0-1,0-2c2-5,6-5,11-5Z"/><path d="M1879,71c1,0,1,0,2,0c3,0,6,0,9,1c2,0,4,0,6-1c4,0,8,1,12,1c6,0,11,0,17,0c4,0,8,0,12,0c2,0,4,0,6,0c3,0,5,0,8,0c1,0,1,0,3,0c4,0,8,0,12,3c1,3,1,4,1,7c0,1,0,2,0,3c0,1,0,2,0,3c0,0,0,0,0,2c0,3,0,5,0,7c0,3,0,7,0,10c0,9,0,19,0,29c0,5,0,11,0,17c0,2,0,5,0,7c0,3,0,6,0,9c0,1,0,1,0,3c0,5,0,9,3,13c4,3,10,2,15,2c1,0,2,0,3,0c2,0,4,0,6,0c3,0,7,0,10,0c10,0,19,0,29,0c6,0,11,0,17,0c2,0,5,0,7,0c3,0,6,0,9,0c1,0,2,0,3,0c5,0,8,0,12,3c3,4,3,7,3,12c0,0,0,0,0,2c0,3,0,5,0,7c0,2,0,3,0,5c0,3,0,7,0,10c0,4,0,8,0,13c1,3,1,6,0,10c0,1,1,3,1,4c0,3,0,5,0,7c0,1,0,1,0,4c-1,4-2,5-5,7c-3,1-5,1-8,1c-1,0-1,0-3,0c-1,0-1,0-3,0c-1,0-2,0-3,0c-2,0-5,0-7,0c-3,0-7,0-10,0c-10,0-20,0-30,0c-6,1-12,1-18,1c-3,0-5,0-7,0c-4,0-7,0-10,0c-1,0-2,0-3,0c-1,0-2,0-3,0c0,0-1,0-2,0c-2,0-2,0-5,2c-1,4-1,6-1,10c0,0,0,0,0,2c0,3,0,5,0,8c0,1,0,3,0,5c0,5,0,9,0,14c0,3,0,6,0,9c0,11,0,21,0,32c0,9,0,19,0,29c0,8,0,16,0,25c0,5,0,10,0,15c0,35,0,35,1,51c0,1,0,2,0,3c1,13,7,27,17,36c3,3,6,5,10,6c1,0,1,0,3,1c12,5,24,6,37,6c2,0,5,0,8,0c4,0,8,0,12,0c4,0,8,1,12,1c1,0,1,0,4,0c10,0,10,0,15,3c1,3,1,6,1,9c0,1,0,1,0,2c0,3,0,5,0,7c0,2,0,4,0,5c0,4,0,7,0,11c0,4,0,9,0,13c0,4,0,7,0,11c0,1,0,3,0,5c0,2,0,4,0,7c0,1,0,2,0,4c0,3-1,5-3,8c-6,3-15,2-22,2c-2,0-3,0-4,0c-3,0-6,0-8,0c-4,0-7,0-11,0c-14-1-27-1-41-3c-1,0-1,0-4-1c-15-2-29-4-43-10c-2-1-4-1-6-2c-27-10-49-32-63-57c-1-3-3-6-4-9c-1-3-1-3-3-6c-3-6-4-12-5-18c-1-2-1-4-2-6c-3-14-3-28-3-42c0-2,0-4,0-6c0-4,0-9,0-13c0-7,0-14,0-20c0-20,0-39,0-59c0-10,0-21,0-32c-1-6-1-11-1-17c0-5,0-11,0-16c0-2,0-4,0-6c0-3,0-5,0-8c0-1,0-1,0-2c0-6,0-6-1-8c-3-1-5-1-7-1c-1,0-2,0-4,0c-1,0-2,0-3,0c-1,0-1,0-4,0c-4,0-8,0-11,0c-5-1-11-1-16-1c-1,0-2,0-3,0c-1,0-1,0-3,0c-1,0-2,0-3,0c-4,0-5-1-8-3c-1-3-1-6-1-10c0,0,0-1,0-2c0-2,0-4,0-6c0-2,0-3,0-5c0-3,0-7,0-10c0-4,0-8,0-12c0-3,0-7,0-10c0-1,0-3,0-4c0-3,0-5,0-7c0-1,0-2,0-4c0-4,1-6,3-10c3-2,4-2,8-2c1,0,2,0,3,0c1,0,1,0,3,0c1,0,1,0,4,0c4,0,9,0,14,0c3,0,7,0,10,0c1,0,1,0,4,0c1,0,2,0,3,0c1,0,2,0,2,0c3,0,5-1,8-2c2-3,2-5,2-8c0-1,0-2,0-3c0-1,0-2,0-3c0-1,0-1,0-3c0-2,0-5,0-7c0-3,0-7,0-10c0-10,0-20,0-30c0-6,0-12,0-18c0-3,0-5,0-7c0-3,0-7,0-10c0-1,0-2,0-3c0-6,0-6,3-10c4-1,7-2,12-2Z"/><path d="M1698,221c5,4,10,9,15,15c1,1,1,1,2,2c16,21,28,45,30,71c0,1,0,2,0,3c1,12,1,24,2,37c0,1,0,2,0,3c0,26,0,51,0,77c0,4,0,7,0,11c0,13,0,26,0,39c0,10,0,21,0,32c0,11,0,23,0,35c0,6,0,12,0,18c0,6,0,11,0,17c0,2,0,4,0,6c0,3,0,6,0,9c0,0,0,0,0,3c0,5,0,10-3,14c-4,3-9,2-13,2c-1,0-2,0-3,0c-2,0-5,0-7,0c-2,0-3,0-5,0c-4,0-7,0-11,0c-4,0-9,0-13,0c-4,0-7,0-11,0c-2,0-3,0-5,0c-2,0-5,0-7,0c-1,0-1,0-2,0c-5,0-12,0-16-4c-2-5-2-10-2-15c0-1,0-2,0-4c0-2,0-4,0-6c0-2,0-4,0-6c0-1,0-2,0-3c0-3,0-3-1-6c-4-1-6-2-9,0c-2,1-3,2-5,3c-7,6-16,10-25,14c-2,1-3,2-5,2c-14,7-28,14-43,18c-4,1-8,3-12,5c-36,12-83,9-117-6c-7-3-14-7-20-12c0-1,0-1-2-2c-16-12-28-29-35-48c0,0,0,0-1-2c-12-30-10-68,2-98c2-4,4-8,7-12c1-1,1-2,2-3c12-22,36-40,60-49c1,0,3-1,5-2c7-3,15-5,22-6c1,0,2,0,2-1c31-5,61-5,92-5c0,0,0,0,3,0c11,0,21,0,32,0c6,0,12,0,17,0c3,0,5,0,7,0c3,0,6,0,9,0c1,0,1,0,3,0c5,0,9,0,13-3c3-10,0-23-1-33c0,0,0,0,0-3c-2-16-7-32-18-44c-9-7-18-12-29-16c-1,0-2-1-2-1c-27-9-61-6-87,5c-2,1-4,1-5,2c-14,5-23,18-29,31c-3,8-6,16-7,25c-1,3-1,3-3,5c-4,1-7,1-11,1c-1,0-2,0-3,0c-3,0-5,0-8,0c-2,0-4,0-6,0c-4,0-8,0-11,0c-6,0-11,0-16,0c-4,0-7,0-11,0c-2,0-4,0-6,0c-3,0-5,0-8,0c0,0,0,0-2,0c-4,0-7,0-10-2c-5-9,0-25,2-34c0-1,0-2,1-3c1-3,1-7,2-10c1-1,1-2,1-3c2-7,5-13,8-19c1-2,2-3,2-5c14-27,39-48,67-60c1-1,3-2,5-2c8-4,16-7,25-9c2-1,2-1,4-2c8-3,16-4,25-5c1,0,3,0,4,0c4-1,9-1,13-2c1,0,2,0,3,0c54-7,117,5,159,41ZM1520,439c0,0,0,0-3,0c-15,1-30,9-41,20c-10,13-12,27-11,43c1,5,3,9,5,13c0,0,0,0,1,3c5,9,13,16,23,19c1,1,2,1,3,1c0,0,0,0,2,1c22,5,49-1,69-10c2-1,4-1,6-2c5-2,10-4,15-7c1-1,3-1,4-2c9-5,18-10,27-15c2-1,3-1,4-2c0,0,0,0,2-1c3-2,7-4,10-6c5-2,12-5,14-11c0-3,0-7,0-10c0-1,0-2,0-2c0-2,0-4,0-5c0-3,0-5,0-8c0-2,0-3,0-5c0,0,0,0,0-2c0-5,0-7-3-11c-3-2-4-2-7-2c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-4,0-7,0-11,0c-2,0-5,0-7,0c-5,0-10,0-15,0c-7,0-13,0-20,0c-5,0-10,0-15,0c-2,0-5,0-7,0c-12,0-24,0-36,1Z"/><path d="M2354,182c0,0,0,0,2,0c13,2,25,4,38,8c3,1,5,2,8,2c10,3,19,8,28,13c1,0,2,1,3,1c7,4,14,9,20,14c0,0,0,0,3,2c17,13,31,31,40,51c1,1,2,3,2,5c5,9,7,18,9,27c1,2,1,4,2,6c2,7,3,14,3,21c0,0,0,0,0,3c1,3,1,7,1,10c0,1,0,2,0,3c2,24,2,47,1,71c0,1,0,2,0,3c-1,3-1,6-2,9c-3,2-6,2-10,2c0,0,0,0-2,0c-1,0-1,0-3,0c-2,0-3,0-4,0c-3,0-7,0-11,0c-2,0-5,0-8,0c-5,0-11,0-17,0c-8,0-16,0-24,0c-13,0-27,0-40,0c-1,0-2,0-2,0c-12,0-23,0-34,0c-1,0-2,0-3,0c0,0-1,0-2,0c-13,0-26,0-40,0c-8,0-16,0-24,0c-6,0-13,0-19,0c-2,0-5,0-8,0c-3,0-7,0-10,0c-1,0-2,0-3,0c-5,0-10,0-15,2c-6,13,0,39,4,52c4,10,8,19,16,26c0,0,0,0,1,2c5,5,11,8,17,12c1,1,2,1,3,2c12,6,24,8,37,10c1,0,1,0,2,0c14,2,26,1,40-1c0-1,1-1,2-1c18-3,38-7,50-23c1-3,3-5,4-8c1-1,1-2,2-3c2-5,4-9,6-15c1-5,3-9,7-12c8-3,18-2,26-2c2,0,3,0,5,0c3,0,7,0,10,0c4,0,8,0,12,0c4,0,7,0,10,0c2,0,3,0,5,0c2,0,4,0,6,0c1,0,3,0,4,0c4,0,7,1,10,4c4,8,1,21-2,29c-1,5-3,10-4,15c-1,2-1,3-2,5c-8,25-26,45-47,59c-1,1-2,1-3,2c-7,5-14,8-22,12c-2,1-4,2-5,3c-8,4-16,6-25,8c-2,1-2,1-4,2c-8,3-16,4-25,5c-2,0-3,0-5,0c-27,4-52,4-79,0c-1,0-2,0-3,0c-13-2-25-4-37-8c-3-1-5-2-8-3c-5-1-9-4-14-6c-2-1-3-2-5-2c-6-3-12-7-18-11c-1-1-2-1-3-2c-7-5-14-11-20-17c-1-1-2-1-2-2c-5-5-8-9-12-14c0,0,0,0-2-2c-7-11-13-22-17-34c-1-2-2-4-2-5c-3-6-4-13-5-19c0-2-1-4-1-7c-2-12-3-23-3-35c0-1,0-2,0-4c0-3,0-7,0-10c0-1,0-1,0-4c0-6,0-12,0-19c0-6,0-13,0-19c0-6,0-11,0-16c0-2,0-4,0-7c0-16,1-31,3-47c0-1,0-1,0-2c2-14,5-27,11-39c0,0,0,0,1-2c2-4,4-8,6-12c1-1,1-3,2-4c5-10,11-18,19-26c1-1,3-3,5-5c3-4,6-7,10-10c1-1,1-1,2-2c13-10,27-19,42-25c2-1,4-2,7-3c4-2,9-4,14-5c1,0,2-1,3-1c13-3,25-6,39-7c0,0,0,0,2,0c17-1,34-1,51,0Zm-72,89c-2,1-3,1-5,2c-17,8-31,22-38,40c-5,12-7,24-8,37c0,1,0,2,0,4c-1,7-1,7,2,11c4,3,6,3,10,3c1,0,1,0,3,0c2,0,5,0,7,0c2,0,4,0,5,0c5,0,10,0,15,0c5,0,10,0,15,0c8,0,17,0,25,0c10,0,19-1,29,0c10,0,19-1,28-1c4,0,8,0,12,0c5,0,10,0,14,0c2,0,4,0,6,0c2,0,4,0,7,0c0,0,0,0,4,0c3,0,5-1,8-3c4-7,0-18-1-26c-1-2-1-4-2-6c-1-8-3-15-6-22c0-1-1-2-1-3c-8-18-24-31-42-37c-3-1-5-2-8-3c-1,0-2-1-3-1c-10-3-20-3-31-3c0,0,0,0-2,0c-15,0-29,1-43,8Z"/><path d="M2804,182c1,0,2,0,3,0c13,1,25,3,37,6c0,0,0,0,3,1c10,2,20,5,30,10c1,0,2,1,2,1c3,1,6,3,8,4c1,1,2,1,3,2c33,17,56,46,67,81c0,1,0,1,1,2c2,8,3,16,5,23c0,3,1,5,1,8c4,23,4,23,2,28c-2,3-4,3-7,4c-3,0-5,0-8,0c-1,0-2,0-3,0c-2,0-5,0-8,0c-1,0-3,0-5,0c-4,0-8,0-12,0c-5,0-10,0-14,1c-4,0-8,0-12,0c-2,0-3,0-5,0c-3,0-5,0-8,0c-1,0-1,0-2,0c-4,0-6-1-9-3c-2-4-3-6-3-10c-4-20-10-43-27-56c-13-9-28-13-44-16c-1,0-2,0-3-1c-27-3-54,3-76,19c-10,8-15,18-19,29c-1,1-1,2-2,3c-2,5-2,10-3,15c0,1,0,2,0,3c-2,14-2,29-2,44c0,0,0,1,0,2c0,5,0,9,0,14c0,4,0,7,0,11c0,18,0,36,1,55c0,1,1,2,1,3c2,20,9,38,25,51c2,2,3,3,5,4c1,1,1,1,2,2c21,14,51,16,75,12c16-4,30-8,43-18c1-1,1-1,2-2c14-12,18-32,22-49c0-1,0-2,1-4c0,0,0-1,0-2c2-6,2-6,5-8c3-1,6-1,10-1c1,0,1,0,3,0c2,0,5,0,8,0c1,0,3,0,5,0c4,0,8,0,12,0c5,0,10,0,15,0c4,0,8,0,12,0c1,0,3,0,5,0c3,0,5,0,8,0c1,0,1,0,2,0c4,0,6,1,8,3c6,9,1,25-1,34c0,3-1,5-1,8c-2,11-5,21-9,31c-1,2-1,3-2,5c-14,35-46,61-80,75c-4,2-9,3-13,4c-3,1-6,2-9,3c-8,3-18,4-27,5c-1,0-2,1-3,1c-25,3-49,3-74-1c-3,0-6,0-9-1c-11-1-21-3-31-7c-2-1-3-2-5-2c-6-2-12-5-18-8c-1-1-3-1-4-2c-22-11-41-28-55-49c0,0,0,0-2-2c-3-5-5-9-7-14c-1-3-2-5-3-8c-3-5-5-10-6-15c-1-2-1-4-2-6c-2-7-3-15-4-22c0-1,0-1,0-4c-2-18-2-36-2-54c0-1,0-2,0-3c0-5,0-10,0-15c0-4,0-8,0-12c0-21,0-42,1-63c0-1,0-2,0-2c1-11,3-21,6-32c0-2,1-4,1-5c4-12,8-22,14-32c1-1,1-2,2-3c4-7,9-13,14-19c0,0,0,0,2-2c5-6,10-10,16-15c1-1,2-2,3-2c12-11,27-18,42-24c1,0,2-1,3-2c6-2,11-3,17-4c2-1,4-2,6-2c11-3,23-4,35-5c1,0,2,0,3,0c14-1,28-1,42,0Z"/></g><g class="red" fill="#B00D15" transform="scale(0.125)"><path d="M713,116c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,3,0c2,0,4,0,6,0c4,0,7,0,10,0c2,0,4,0,7,0c1,0,2,0,3,0c0,0,0,0,2,0c1,0,2,0,3,0c3,0,3,1,5,3c2,4,1,8,0,12c0,2-1,3-1,4c-2,6-4,13-5,19c-1,6-2,11-4,17c-2,5-3,10-4,16c-1,7-3,13-5,20c-1,4-2,8-3,13c-1,7-3,13-5,20c-1,4-2,8-3,13c-1,6-3,13-5,19c0,1,0,1-1,2c-1,4-2,6-6,8c-3,0-5,0-8,0c-1,0-2,0-3,0c-3,0-6,0-8,0c-3,0-5,0-7,0c-4,0-8,0-13,0c-7,0-14,0-21,0c-13,1-27,1-40,1c-17,0-35,0-52,0c-7,0-14,0-21,0c-4,0-8,0-12,0c-2,0-4,0-6,0c-3,0-6,0-9,0c0,0,0,0-2,0c-7,0-7,0-10,2c-5,7-6,15-8,22c-1,3-1,5-2,7c0,1,0,2,0,3c-1,5-3,9-4,13c-1,3-2,6-2,10c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,5-2,11-4,16c-1,3-2,7-2,10c-1,4-2,9-4,13c-2,5-3,10-4,16c-1,5-2,10-4,15c-2,4-3,9-4,14c-1,7-3,14-5,21c-2,5-3,11-5,16c-1,4-2,9-3,13c-2,6-3,12-5,18c0,4-1,7-2,10c-2,5-3,9-4,14c-1,6-3,13-5,20c-2,5-3,11-5,17c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,17c-2,6-3,12-5,18c-1,4-2,8-3,13c-1,4-3,8-3,13c-2,6-3,12-5,18c-2,5-3,11-5,16c-1,5-2,9-3,13c-2,6-3,12-4,18c-2,6-2,6-6,9c-4,1-7,1-12,1c0,0,0,0-2,0c-3,0-6,0-9,0c-2,0-4,0-6,0c-6,0-11,0-17,0c-4,0-9,0-14,0c-11,0-22,0-33,0c-11,0-22,0-33,0c-10,0-20,1-30,0c-5,0-11,0-17,1c-6,0-11,0-16,0c-2,0-4,0-6,0c-3,0-6,0-9,0c0,0-1,0-2,0c-4-1-6-1-9-3c-1-2-1-2-1-5c1-3,2-6,3-8c2-5,3-9,4-14c1-6,3-12,5-18c0-1,0-2,1-2c1-5,3-8,7-11c4-1,9-1,13-1c2,0,3,0,5,0c3,0,7,0,11,0c4,0,8,0,12,0c7,0,14,0,22,0c11,0,22,0,33,0c1,0,3,0,5,0c0,0,1,0,2,0c5,0,9,0,14,0c3,0,6,0,9,0c2,0,4,0,6,0c1,0,2,0,3,0c1,0,2,0,3,0c3,0,5,0,7-1c0-1,0-1,0-2c2-5,4-11,5-16c3-7,4-13,6-20c1-6,2-11,4-16c1-4,2-8,3-12c1-6,3-13,5-20c2-5,3-11,5-17c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-17c2-6,3-12,5-18c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-17c2-6,3-12,5-18c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-17c2-6,3-12,5-18c1-4,2-8,3-13c1-4,3-8,3-13c2-6,3-12,5-18c2-5,3-11,5-16c1-5,2-9,3-13c1-5,2-9,3-14c2-6,3-12,5-18c2-5,3-11,5-16c1-5,2-9,3-13c1-5,3-9,4-14c0-4,1-9,3-13c2-5,3-11,4-17c2-6,3-12,5-18c2-4,3-9,4-13c1-6,2-11,4-17c2-5,3-11,4-16c1-5,3-10,4-14c2-6,3-11,4-16c1-5,3-10,4-15c1-1,1-3,2-4c0-1,0-1,1-3c0,0,0,0,0-2c1-2,2-3,4-5c4-1,7-1,11-1c1,0,2,0,3,0c3,0,6,0,9,0c2,0,4,0,6,0c4,0,9,0,13,0c7,0,14,0,21,0c20,0,41,0,61,0c11,0,22,0,33,0c6,0,12,0,17,0c6,0,11,0,17,0c2,0,4,0,6,0c3,0,6,0,8,0c1,0,2,0,3,0c5,0,8,0,12-3c5-7,6-16,8-24c1-5,3-11,5-16c1-6,3-12,5-18c1-6,2-11,4-16c1-3,1-6,2-8c3-14,3-14,8-19c3-2,5-2,9-2Z"/><path d="M2348,681c5,3,9,8,11,13c1,7,1,13-4,19c-5,5-9,7-16,7c-6,0-10,0-15-5c-4-5-5-8-5-15c0,0,0,0,0-3c0-5,2-8,5-12c0,0,1-1,2-1c0-1,1-1,1-2c6-4,15-3,21-1Z"/><path d="M2524,681c5,3,9,8,11,13c1,7,1,13-4,19c-5,5-9,7-16,7c-6,0-10,0-15-5c-4-5-5-8-5-15c0,0,0,0,0-3c0-5,2-8,5-12c0,0,1-1,2-1c0-1,1-1,1-2c6-4,15-3,21-1Z"/><path d="M1481,695c1,0,2,0,3,0c1,0,2,0,3,0c2,0,3,0,4,0c4,0,8,0,12,0c2,0,5,0,8,0c5,0,11,0,16,0c7,1,13,0,20,0c5,0,11,0,17,0c3,0,6,0,9,0c4,0,8,0,12,0c1,0,2,0,3,0c0,0,0,0,3,0c1,0,2,0,3,0c3,1,4,3,6,5c1,4,1,8,1,11c0,1,0,3,0,4c0,1,0,2,0,3c0,0,0,0,0,2c-1,4-3,6-6,8c-3,1-3,1-7,1c-1,0-1,0-2,0c-3,0-5,0-7,0c-2,0-5,0-7,0c-2,0-4,0-6,0c-3,0-3,0-6,2c-1,3-1,5-1,8c0,1,0,3,0,4c0,1,0,2,0,3c0,2,0,4,0,6c0,2,0,5,0,7c0,4,0,8,0,13c0,12,0,25,0,37c0,7,0,14,0,21c0,5,0,9,0,13c0,4,0,7,0,10c0,1,0,1,0,4c0,1,0,2,0,4c0,0,0,0,0,2c0,3-1,5-2,7c-6,3-13,2-19,2c-1,0-3,0-4,0c-1,0-2,0-4,0c-1,0-2,0-3,0c-4,0-5-1-7-4c-1-3-1-3-1-6c0-1,0-2,0-3c0-1,0-3,0-4c0-1,0-3,0-4c0-3,0-6,0-9c0-4,0-9,0-13c0-7,0-15,0-22c0-13,0-25,0-38c0-5,0-9,0-14c0-3,0-5,0-8c0-2,0-4,0-6c0-1,0-2,0-4c0,0,0-1,0-3c0-2,0-2-2-5c-5-1-9-1-14-1c-1,0-3,0-4,0c-3,0-5,0-7,0c-3,0-5,0-7,0c-1,0-2,1-2,1c-4,0-6-1-9-3c-2-3-3-5-3-8c0-1,0-2,0-3c0-1,0-2,0-4c0-1,0-2,0-3c0-7,0-7,3-10c2-2,4-3,7-3Z"/><path d="M2434,709c3,3,3,4,3,8c0,1,0,2,0,2c0,2,0,4,0,5c0,1,0,2,1,3c0,0,0,0,0,2c0,3,1,3,3,5c3,1,4,1,7,1c1,0,1,0,4,0c2,0,4,0,6,0c1,0,2,0,3,1c1,0,1,0,3,0c3,0,5,1,7,3c2,6,2,13,0,19c-1,3-1,3-4,5c-4,1-7,1-11,1c-12,0-12,0-16,3c-2,4-2,6-2,10c0,1,0,2,0,3c0,1,0,3,0,4c0,1,0,2,0,3c0,3,0,5,0,7c0,4,0,8,0,12c0,2,0,4,0,7c0,1,0,2,0,3c0,16,0,16,4,22c3,2,5,2,9,2c1,0,2,0,3,0c2,0,5,0,7,0c1,0,2,0,3,0c1,0,2,0,3,0c2,0,2,0,4,1c1,2,1,3,1,6c0,1,0,2,0,2c0,1,0,2,0,3c0,1,0,1,0,2c0,5,0,9-3,13c-2,1-2,1-4,2c0,1-1,1-2,1c-6,3-13,2-20,2c-1,0-1,0-4,0c-11,0-20-2-29-10c-9-11-10-22-10-36c0-2,0-4,0-7c0-5,0-11-1-17c0-5,0-9,0-14c0-2,0-5,0-7c0-1,0-3,0-4c0-1,0-3,0-4c0-3-1-5-2-8c-2-1-2-1-4-1c-4-1-6-1-8-4c-1-4-2-8,0-13c2-2,4-4,7-5c8-6,13-12,16-22c1-6,3-9,8-12c6-3,12-3,18,1Z"/><path d="M1681,736c1,0,3,0,4,0c14,0,29,3,39,13c4,4,6,8,8,12c1,1,1,2,2,3c2,6,2,11,2,17c0,1,0,2,0,3c0,3,0,6,0,9c0,1,0,2,0,4c0,5,0,11,0,16c0,6,0,12,0,17c0,5,0,9,0,14c0,2,0,4,0,6c0,3,0,6,0,9c0,1,0,2,1,2c-1,6-1,6-3,10c-3,2-6,2-10,1c-1,0-1,0-3,0c-4,0-8,0-12-3c-2-3-2-3-3-6c-2-6-2-6-5-7c-3,0-5,2-7,4c-11,9-21,12-35,12c0,0,0,0-3,0c-11,0-21-2-30-10c-9-11-11-22-10-36c1-9,6-16,13-22c16-12,37-12,56-13c1,0,2,0,3,0c1,0,1,0,3,0c2,0,4-1,6-2c2-4,1-9,0-13c-2-5-4-8-9-10c-10-2-19,0-29,2c-5,2-10,2-15,2c-2-2-2-2-4-5c-1-1-1-2-2-3c-5-9-5-9-4-14c4-5,10-6,15-8c1,0,1,0,3-1c10-3,19-3,29-3Zm-6,79c0,0-1,0-2,0c-7,1-10,3-15,7c-3,5-4,8-3,14c2,4,5,6,9,7c9,3,18,1,27-4c4-3,7-8,7-13c0-4,0-6-1-9c-7-4-15-3-22-2Z"/><path d="M1847,747c3,2,3,2,5,2c2-1,2-1,3-3c0-1,0-2,1-3c1-5,1-5,4-7c4,0,8,0,12,0c1,0,2,0,3,0c1,0,1,0,3,0c1,0,2,0,3,0c4,0,5,1,7,4c0,3,1,5,1,7c0,1,0,2,0,3c0,2,0,5,0,7c0,2,0,4,0,6c0,5,0,10,0,14c0,6,0,11,0,16c0,8,0,17,0,26c-1,10,0,20,0,30c0,8,0,17,0,25c0,5,0,11,0,16c0,4,0,9,0,14c0,2,0,4,0,5c0,3,0,5,0,8c0,0,0,1,0,2c-1,3-1,5-3,7c-3,3-5,3-8,2c-1,0-1,0-4,0c-1,0-2,0-3,0c-1,0-1,0-4,0c-10,0-10,0-15-3c-2-3-2-5-2-9c0-1,0-2,0-3c0-1,0-3,0-4c0-1,0-2,0-4c0-3,0-7,0-10c0-5,0-10,0-14c0-3,0-5,0-8c0-1,0-2,0-3c0-1,0-1,0-4c0-2,0-2-1-4c-6,0-10,3-15,6c-6,4-12,4-18,4c-1,0-1,0-3,0c-11,0-20-4-28-12c-7-7-10-15-13-24c0,0-1-1-1-2c0,0,0-1-1-2c0-1,0-1,0-2c-2-7-2-15-2-23c0-2,0-4,0-6c0-19,4-38,16-53c20-17,43-15,63-1Zm-34,27c-7,8-6,18-6,28c0,2,0,4,0,6c0,12,1,20,9,29c5,5,11,4,17,4c6,0,10-2,14-6c8-17,9-35,4-52c-3-7-5-12-12-15c-11-4-19-1-26,6Z"/><path d="M1930,736c1,0,2,0,4,0c1,0,2,0,3,0c1,0,1,0,4,0c10,0,10,0,15,3c2,4,2,5,2,10c0,0,0,1,0,2c0,1,0,3,0,4c0,3,0,5,0,7c0,6,0,12,0,18c0,5,0,10,0,15c0,2,0,4,0,6c0,27,0,27,6,36c6,4,13,5,20,4c6-2,10-6,14-12c4-13,4-29,4-44c0-2,0-5,0-7c0-4,0-8,0-12c0-4,0-8,0-12c0,0,0,0,0-3c0-8,0-8,2-12c5-4,12-3,18-3c1,0,1,0,4,0c1,0,1,0,4,0c0,0,0,0,3,0c4,0,5,1,7,4c1,2,1,2,1,5c0,1,0,2,0,4c0,1,0,2,0,3c0,1,0,3,0,4c0,3,0,7,0,10c0,4,0,7,0,11c0,6,0,12,0,18c-1,7,0,14,0,21c0,5,0,11,0,17c0,4,0,7,0,11c0,4,0,8,0,12c0,1,0,2,0,3c0,1,0,1,0,4c0,1,0,2,0,3c-1,3-2,4-5,6c-2,0-2,0-4,0c-1,0-2,0-3,0c-1,0-2,0-2,0c-1,0-2,0-3,0c-5,0-10,0-14-4c-1-3-2-6-3-9c-1-1-1-1-3-1c-4,0-4,1-7,3c-9,9-20,11-32,11c-1,0-2,0-3,0c-11,0-21-4-29-11c-10-10-13-21-13-34c0-1,0-2,0-3c0-3,0-6,0-9c0-1,0-2,0-4c0-5,0-11,0-16c0-6,0-12,0-17c0-5,0-9,0-14c0-2,0-4,0-6c0-3,0-6,0-9c0-1,0-2-1-2c1-6,1-6,3-10c3-1,5-2,8-1Z"/><path d="M2129,736c1,0,3,0,4,0c14,0,29,3,39,13c4,4,6,8,8,12c1,1,1,2,2,3c2,6,2,11,2,17c0,1,0,2,0,3c0,3,0,6,0,9c0,1,0,2,0,4c0,5,0,11,0,16c0,6,0,12,0,17c0,5,0,9,0,14c0,2,0,4,0,6c0,3,0,6,0,9c0,1,0,2,1,2c-1,6-1,6-3,10c-3,2-6,2-10,1c-1,0-1,0-3,0c-4,0-8,0-12-3c-2-3-2-3-3-6c-2-6-2-6-5-7c-3,0-5,2-7,4c-11,9-21,12-35,12c0,0,0,0-3,0c-11,0-21-2-30-10c-9-11-11-22-10-36c1-9,6-16,13-22c16-12,37-12,56-13c1,0,2,0,3,0c1,0,1,0,3,0c2,0,4-1,6-2c2-4,1-9,0-13c-2-5-4-8-9-10c-10-2-19,0-29,2c-5,2-10,2-15,2c-2-2-2-2-4-5c-1-1-1-2-2-3c-5-9-5-9-4-14c4-5,10-6,15-8c1,0,1,0,3-1c10-3,19-3,29-3Zm-6,79c0,0-1,0-2,0c-7,1-10,3-15,7c-3,5-4,8-3,14c2,4,5,6,9,7c9,3,18,1,27-4c4-3,7-8,7-13c0-4,0-6-1-9c-7-4-15-3-22-2Z"/><path d="M2224,736c1,0,2,0,3,0c0,0,0,0,2,0c1,0,1,0,3,0c5,0,9,0,13,3c1,3,1,3,2,6c1,1,1,2,1,3c1,3,1,3,1,5c3,0,3,0,6-1c1-2,2-3,3-5c5-6,11-9,18-11c3,0,5,0,8,0c0,0,0,0,2,0c4,0,6,0,8,2c2,3,3,4,2,8c0,1,0,2,0,3c0,1,0,2,0,3c0,2,0,3,0,4c0,11,0,11-4,15c-2,0-3,0-5,0c-10,0-20,2-27,10c-7,11-6,26-6,38c0,1,0,3,0,4c0,6,0,11,0,17c0,4,0,7,0,11c0,1,0,3,0,5c0,2,0,3,0,4c0,1,0,2,0,3c0,4-1,5-4,8c-5,2-11,1-16,1c-2,0-3,0-4,0c-1,0-3,0-4,0c0,0,0,0-3,0c-4,0-5-1-7-4c-1-2-1-2-1-5c0-1,0-2,0-4c0-1,0-2,0-3c0-1,0-3,0-4c0-3,0-7,0-10c0-4,0-7,0-11c0-6,0-12,0-18c1-7,0-14,0-21c0-5,0-11,0-17c0-4,0-7,0-11c0-4,0-8,0-12c0-1,0-2,0-3c0-2,0-3,0-4c0-1,0-2,0-3c1-4,5-7,9-6Z"/><path d="M2330,736c1,0,2,0,4,0c1,0,2,0,3,0c1,0,1,0,4,0c10,0,10,0,15,3c2,3,2,4,2,8c0,1,0,2,0,3c0,1,0,2,0,4c0,1,0,2,0,3c0,4,0,7,0,10c0,3,0,6,0,8c0,7,0,13,0,20c0,7,0,13,0,20c0,6,0,12,0,17c0,4,0,7,0,11c1,3,0,7,0,11c0,1,1,2,1,4c-1,7-1,7-3,11c-5,5-12,3-18,3c-2,0-3,0-4,0c-1,0-3,0-4,0c0,0,0,0-3,0c-4,0-5-1-7-4c-1-2-1-2-1-5c0-1,0-2,0-4c0-1,0-2,0-3c0-1,0-3,0-4c0-3,0-7,0-10c0-4,0-7,0-11c0-6,0-12,0-18c1-7,0-14,0-21c0-5,0-11,0-17c0-4,0-7,0-11c0-4,0-8,0-12c0-1,0-2,0-3c0-2,0-3,0-4c0-1,0-2,0-3c2-5,6-7,11-6Z"/><path d="M2506,736c1,0,2,0,4,0c1,0,2,0,3,0c1,0,1,0,4,0c10,0,10,0,15,3c2,3,2,4,2,8c0,1,0,2,0,3c0,1,0,2,0,4c0,1,0,2,0,3c0,4,0,7,0,10c0,3,0,6,0,8c0,7,0,13,0,20c0,7,0,13,0,20c0,6,0,12,0,17c0,4,0,7,0,11c1,3,0,7,0,11c0,1,1,2,1,4c-1,7-1,7-3,11c-5,5-12,3-18,3c-2,0-3,0-4,0c-1,0-3,0-4,0c0,0,0,0-3,0c-4,0-5-1-7-4c-1-2-1-2-1-5c0-1,0-2,0-4c0-1,0-2,0-3c0-1,0-3,0-4c0-3,0-7,0-10c0-4,0-7,0-11c0-6,0-12,0-18c1-7,0-14,0-21c0-5,0-11,0-17c0-4,0-7,0-11c0-4,0-8,0-12c0-1,0-2,0-3c0-2,0-3,0-4c0-1,0-2,0-3c2-5,6-7,11-6Z"/><path d="M2576,736c1,0,2,0,3,0c1,0,2,0,2,0c1,0,2,0,3,0c5,0,10,0,14,4c1,2,1,2,2,6c1,3,1,3,3,4c1,0,1,1,2,1c1-1,1-1,2-2c14-12,28-14,46-13c10,1,20,8,26,16c7,10,9,19,9,30c0,1,0,2,0,3c0,3,0,6,0,9c0,1,0,2,0,3c0,6,0,11,0,17c0,5,0,11,0,17c0,4,0,9,0,13c0,2,0,4,0,6c0,3,0,6,0,9c0,1,0,2,1,3c-1,5-1,5-3,9c-3,1-5,2-8,1c-1,0-1,0-4,0c-1,0-2,0-3,0c-1,0-1,0-4,0c-10,0-10,0-15-3c-2-4-2-5-2-10c0,0,0-1,0-2c0-1,0-3,0-4c0-3,0-5,0-7c0-6,0-12,0-18c0-5,0-10,0-15c0-2,0-4,0-7c0-24,0-24-5-33c-6-5-10-5-18-5c-6,0-10,2-14,7c-9,12-7,33-7,48c0,2,0,5,0,7c0,4,0,8,0,12c0,4,0,8,0,12c0,1,0,2,0,3c0,8,0,8-2,12c-5,4-12,3-18,3c-2,0-3,0-4,0c-1,0-3,0-4,0c0,0,0,0-3,0c-4,0-5-1-7-4c-1-2-1-2-1-5c0-1,0-2,0-4c0-1,0-2,0-3c0-1,0-3,0-4c0-3,0-7,0-10c0-4,0-7,0-11c0-6,0-12,0-18c1-7,0-14,0-21c0-5,0-11,0-17c0-4,0-7,0-11c0-4,0-8,0-12c0-1,0-2,0-3c0-2,0-3,0-4c0-1,0-2,0-3c1-4,5-7,9-6Z"/><path d="M2761,736c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,3,0c1,0,1,0,3,0c1,0,2,0,3,0c3,0,3,0,6,0c5,1,9,1,14,1c1,0,3,0,5,0c3,0,6,0,9,0c2,0,5,0,8,0c1,0,2,0,2,0c6,1,6,1,10,3c2,4,2,8,2,13c-1,4-3,5-6,7c-2,0-3,1-4,1c-3,1-3,1-5,3c-1,6-1,12-1,19c0,11-4,20-11,28c-10,10-22,13-36,14c-4,0-6,0-9,2c-1,4,0,6,2,9c4,4,9,3,15,3c1,0,3,0,4,0c3,0,5,0,8,0c13,1,22,2,33,10c9,9,10,19,10,31c0,12-4,22-12,31c-2,1-3,2-4,3c-1,1-1,1-2,2c-13,10-31,12-47,12c-2,0-4,0-6,0c-14,0-28-2-39-12c-7-8-10-15-10-25c0,0,0-1,0-2c0-8,3-14,8-20c4-4,8-6,13-8c0,0,1-1,1-1c0-5-1-7-4-11c-3-5-3-10-2-16c1-4,3-6,5-8c2-3,3-5,3-9c-1-4-4-6-7-9c-10-11-10-23-9-37c1-9,6-18,13-24c9-6,18-10,28-10Zm-1,27c-4,6-6,13-6,20c1,5,4,10,7,15c3,2,6,2,10,2c5-3,7-6,9-11c3-8,1-14-2-22c-3-6-3-6-6-7c-1,0-2,0-2,0c-1,0-2,0-3,0c-3,0-4,1-7,3Zm-12,114c-3,4-4,7-4,11c2,7,6,11,12,14c7,3,20,2,28,0c6-4,13-8,15-15c0-5,0-8-3-12c-7-5-15-4-24-4c-1,0-2,0-3,0c-8,0-15,0-21,6Z"/><path d="M2913,736c1,0,3,0,4,0c14,0,29,3,39,13c4,4,6,8,8,12c1,1,1,2,2,3c2,6,2,11,2,17c0,1,0,2,0,3c0,3,0,6,0,9c0,1,0,2,0,4c0,5,0,11,0,16c0,6,0,12,0,17c0,5,0,9,0,14c0,2,0,4,0,6c0,3,0,6,0,9c0,1,0,2,1,2c-1,6-1,6-3,10c-3,2-6,2-10,1c-1,0-1,0-3,0c-4,0-8,0-12-3c-2-3-2-3-3-6c-2-6-2-6-5-7c-3,0-5,2-7,4c-11,9-21,12-35,12c0,0,0,0-3,0c-11,0-21-2-30-10c-9-11-11-22-10-36c1-9,6-16,13-22c16-12,37-12,56-13c1,0,2,0,3,0c1,0,1,0,3,0c2,0,4-1,6-2c2-4,1-9,0-13c-2-5-4-8-9-10c-10-2-19,0-29,2c-5,2-10,2-15,2c-2-2-2-2-4-5c-1-1-1-2-2-3c-5-9-5-9-4-14c4-5,10-6,15-8c1,0,1,0,3-1c10-3,19-3,29-3Zm-6,79c0,0-1,0-2,0c-7,1-10,3-15,7c-3,5-4,8-3,14c2,4,5,6,9,7c9,3,18,1,27-4c4-3,7-8,7-13c0-4,0-6-1-9c-7-4-15-3-22-2Z"/></g></symbol>
+
+</svg>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<div class="gov-bar"><div class="wrap">
+ <span class="gov-bar__label">SP + Digital · /governosp</span>
+ <div class="gov-bar__tools">
+ <div class="a11y" role="group" aria-label="Acessibilidade">
+ <button type="button" data-action="zoom-in" aria-label="Aumentar fonte">A+</button>
+ <button type="button" data-action="zoom-out" aria-label="Diminuir fonte">A−</button>
+ <button type="button" data-action="contrast" aria-pressed="false" aria-label="Alto contraste">◐</button>
+ </div>
+ <svg class="logo logo--govsp logo-govsp" viewBox="0 0 1101 239" role="img" aria-label="Governo do Estado de São Paulo"><use href="#logo-govsp"/></svg>
+ </div>
+</div></div>
+
+<!-- ================= HOME ================= -->
+<div data-view="home">
+ <header class="masthead"><div class="wrap">
+ <a class="brand" href="#home">
+ <svg class="logo logo--masthead logo-fatec" viewBox="0 0 373 118" role="img" aria-label="Fatec Taquaritinga — página inicial"><use href="#logo-fatec"/></svg>
+ <span class="brand__sub">Faculdade de Tecnologia · Centro Paula Souza</span>
+ </a>
+ <form class="search" role="search" action="#">
+ <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+ <label for="q" class="sr-only">Buscar no site</label>
+ <input id="q" type="search" placeholder="Buscar no site">
+ </form>
+ <button type="button" class="icon-btn menu-btn" data-action="menu-open" aria-haspopup="dialog" aria-controls="menu" aria-label="Abrir menu">
+ <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+ </button>
+ </div></header>
+
+ <nav class="nav-main" aria-label="Menu principal"><div class="wrap wrap--flush">
+ <ul>
+ <li><a href="#home" aria-current="page">Home</a></li>
+ <li><a href="#cursos">Cursos</a></li>
+ <li><a href="#institucional">Institucional</a></li>
+ <li><a href="#">Horário de aula</a></li>
+ <li><a href="#vestibular">Vestibular</a></li>
+ <li><a href="#">Professor</a></li>
+ <li><a href="#">Links úteis</a></li>
+ <li><a href="#">Ajuda</a></li>
+ <li><a class="nav-main__student" href="#aluno">Área do Aluno</a></li>
+ </ul>
+ </div></nav>
+
+ <main id="main">
+ <section class="hero" aria-labelledby="hero-title">
+ <img class="ph" src="https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2020/10/fatec-taquaritinga.jpg" alt="Fachada e campus da Fatec Taquaritinga">
+ <div class="wrap">
+ <span class="kicker">Vestibular 1º semestre 2027</span>
+ <h1 id="hero-title" tabindex="-1">Prova do Vestibular neste domingo, 13 de dezembro</h1>
+ <p>Portões abertos das 12h às 13h. Confira seu local de prova na Área do Candidato e leve documento original com foto e caneta azul ou preta.</p>
+ <a class="btn btn--red" href="#vestibular">Consultar local de prova</a>
+ <div class="hero__dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span></div>
+ </div>
+ </section>
+
+ <nav class="quick" aria-label="Acesso rápido"><div class="wrap wrap--flush">
+ <ul>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-portal"/></svg>SIGA Aluno</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Calendário letivo</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Horário de aula</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Biblioteca</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Documentação de estágio</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>E-mail institucional</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>Teams</a></li>
+ <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Fale conosco</a></li>
+ </ul>
+ </div></nav>
+
+ <section class="section" aria-labelledby="news-title"><div class="wrap">
+ <div class="section__head"><h2 id="news-title">Notícias e destaques</h2><a class="section__more" href="#">Todas as notícias →</a></div>
+ <div class="news">
+ <article class="news-card">
+ <a href="#">
+ <img class="ph" src="https://media.istockphoto.com/id/2207759728/photo/group-of-students-e-learning-over-computers-in-the-classroom.jpg?s=612x612&w=0&k=20&c=3DZKjPMUR-XyvgJy-pbg_pu4Smbpf1Pv_5vodf95QMk=" alt="Estudantes e docente em laboratório de informática">
+ <p class="meta"><span class="meta__cat">Processo seletivo</span></p>
+ <h3>Fatec Taquaritinga abre Processo Seletivo Simplificado para Professor de Ensino Superior</h3>
+ <p>Inscrições exclusivamente on-line, pelo site do Centro Paula Souza. A seleção é feita por análise de memorial circunstanciado; o edital traz disciplinas, requisitos e cronograma.</p>
+ </a>
+ </article>
+ <ul>
+ <li><a class="news-item" href="#"><img class="ph" src="https://www.unmc.edu/gradstudies/_images/professional-dev-seminar24.jpg" alt=""><div><p class="meta"><span class="meta__cat">Evento</span></p><h3>Planejamento de carreira: do currículo aprimorado à visão de futuro</h3></div></a></li>
+ <li><a class="news-item" href="#"><img class="ph" src="https://static.vecteezy.com/system/resources/thumbnails/045/633/738/small/college-students-collaborating-in-a-study-group-high-selling-stock-image-potential-clear-and-impactful-photo.jpg" alt=""><div><p class="meta"><span class="meta__cat">Edital</span><time datetime="2026-08">ago/2026</time></p><h3>Edital nº 110/2026 — Monitoria de disciplina</h3></div></a></li>
+ <li><a class="news-item" href="#"><img class="ph" src="https://researchresearch-news-wordpress-media-live.s3.eu-west-1.amazonaws.com/2023/05/robot_harvesting_hydroponic_lettuce-738x443.jpg" alt=""><div><p class="meta"><span class="meta__cat">Pesquisa</span></p><h3>Programa Institucional de Iniciação Científica e Tecnológica (PIIC-T)</h3></div></a></li>
+ </ul>
+ </div>
+ </div></section>
+
+ <section class="section section--alt" id="cursos" aria-labelledby="courses-title"><div class="wrap">
+ <div class="section__head"><h2 id="courses-title">Nossos cursos</h2><a class="section__more" href="#">Ver grades curriculares →</a></div>
+ <ul class="courses">
+ <li><a class="course course--ads" href="#"><small>Tecnólogo · Noite · 6 semestres</small><h3>Análise e Desenvolvimento de Sistemas</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--si" href="#"><small>Tecnólogo · Presencial · 6 semestres</small><h3>Sistemas para Internet</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--agro" href="#"><small>Tecnólogo · Presencial · 6 semestres</small><h3>Agronegócio</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--pi" href="#"><small>Tecnólogo · Noite · 6 semestres</small><h3>Produção Industrial</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--gpi" href="#"><small>Tecnólogo · Novo curso</small><h3>Gestão da Produção Industrial</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--ge" href="#"><small>Tecnólogo · EaD · 6 semestres</small><h3>Gestão Empresarial</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--ams" href="#"><small>AMS · Etec + Fatec</small><h3>Análise e Desenvolvimento de Sistemas – AMS</h3><span>Saiba mais →</span></a></li>
+ <li><a class="course course--pos" href="#"><small>Pós-graduação · Especialização</small><h3>Gestão da Produção Industrial</h3><span>Saiba mais →</span></a></li>
+ </ul>
+ </div></section>
+
+ <section class="cta-band" id="vestibular" aria-labelledby="vest-title"><div class="wrap">
+ <div><h2 id="vest-title">Vestibular das Fatecs</h2><p>Prova em 13/12/2026 · gabarito em 16/12 · resultado e 1ª lista em 18/01/2027.</p></div>
+ <div class="btn-row"><a class="btn btn--white" href="#">Área do Candidato</a><a class="btn btn--line" href="#">Provas anteriores</a></div>
+ </div></section>
+
+ <section class="section" id="institucional" aria-labelledby="about-title"><div class="wrap">
+ <div class="section__head"><h2 id="about-title">A Fatec Taquaritinga</h2><a class="section__more" href="#">Quem somos →</a></div>
+ <div class="about">
+ <img class="ph" src="https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2020/10/fatec-taquaritinga.jpg" alt="Fachada institucional da Fatec Taquaritinga">
+ <div>
+ <p>Criada pelo Decreto Estadual nº 35.236, de 1º de julho de 1992, a Fatec Taquaritinga começou as aulas no 2º semestre daquele ano com o curso de Processamento de Dados. Hoje é uma faculdade pública e gratuita do Centro Paula Souza que forma tecnólogos para a indústria, o agronegócio e a tecnologia da informação da região.</p>
+ <p>O campus fica no Portal Itamaracá, numa área de mais de 32 mil m², com laboratórios, biblioteca e grupos de pesquisa.</p>
+ <dl class="facts">
+ <div><dt>fundação</dt><dd>1992</dd></div>
+ <div><dt>cursos de graduação</dt><dd>7</dd></div>
+ <div><dt>mil m² de campus</dt><dd>32</dd></div>
+ </dl>
+ <a class="btn btn--red" href="#">Conheça a Fatec</a>
+ </div>
+ </div>
+ </div></section>
+
+ <div class="section section--alt"><div class="wrap split">
+ <section aria-labelledby="docs-title">
+ <div class="section__head"><h2 id="docs-title">Editais</h2><a class="section__more" href="#">Todos →</a></div>
+ <ul>
+ <li><a class="row-link" href="#"><span class="pdf-badge" aria-hidden="true">PDF</span><span><strong>Edital nº 110/2026 — Monitoria de disciplina (e anexos)</strong><small>Alunos · PDF</small></span></a></li>
+ <li><a class="row-link" href="#"><span class="pdf-badge" aria-hidden="true">PDF</span><span><strong>Processo Seletivo Simplificado — Professor de Ensino Superior</strong><small>Docentes · PDF</small></span></a></li>
+ <li><a class="row-link" href="#"><span class="pdf-badge" aria-hidden="true">PDF</span><span><strong>Transferência e matrícula para portadores de diploma</strong><small>Secretaria acadêmica · PDF</small></span></a></li>
+ </ul>
+ </section>
+ <section aria-labelledby="agenda-title">
+ <div class="section__head"><h2 id="agenda-title">Agenda</h2><a class="section__more" href="#">Calendário letivo →</a></div>
+ <ul>
+ <li><a class="row-link" href="#"><time class="date-badge" datetime="2026-12-13"><abbr title="dezembro">Dez</abbr><b>13</b></time><span><strong>Prova do Vestibular 1º sem/2027</strong><small>Domingo, às 13h · portões das 12h às 13h</small></span></a></li>
+ <li><a class="row-link" href="#"><time class="date-badge" datetime="2026-12-16"><abbr title="dezembro">Dez</abbr><b>16</b></time><span><strong>Gabarito oficial</strong><small>A partir das 15h, no site do Vestibular</small></span></a></li>
+ <li><a class="row-link" href="#"><time class="date-badge" datetime="2027-01-18"><abbr title="janeiro">Jan</abbr><b>18</b></time><span><strong>Resultado e 1ª lista de aprovados</strong><small>Matrícula remota de 19 a 21/01/2027</small></span></a></li>
+ </ul>
+ </section>
+ </div></div>
+ </main>
+
+ <footer class="site-footer"><div class="wrap">
+ <div class="site-footer__cols">
+ <section><h2>Fatec Taquaritinga</h2><address>Av. Dr. Flávio Henrique Lemos, 585<br>Portal Itamaracá — Taquaritinga/SP<br>CEP 15906-522</address></section>
+ <section><h2>Contato</h2><p><a href="https://wa.me/551632525250">WhatsApp (16) 3252-5250</a><br><a href="tel:+551632559240">Telefone (16) 3255-9240</a><br><a href="mailto:secretaria@fatectq.edu.br">secretaria@fatectq.edu.br</a><br><a href="mailto:admtaqua@fatectq.edu.br">admtaqua@fatectq.edu.br</a></p></section>
+ <section><h2>Atendimento</h2><p>Segunda a sexta-feira<br>Manhã 08h30–11h30<br>Tarde 14h00–17h00<br>Noite 18h30–21h30</p></section>
+ <nav aria-labelledby="ft-inst"><h2 id="ft-inst">Institucional</h2><ul><li><a href="#">Ouvidoria</a></li><li><a href="#">Transparência</a></li><li><a href="#">SIC</a></li><li><a href="#">Concurso público</a></li><li><a href="#">Aviso de privacidade</a></li></ul></nav>
+ </div>
+ <div class="logo-ruler"><svg class="logo logo--fatec logo-fatec" viewBox="0 0 373 118" role="img" aria-label="Fatec Taquaritinga"><use href="#logo-fatec"/></svg><svg class="logo logo--cps logo-cps" viewBox="0 0 544 365" role="img" aria-label="Centro Paula Souza"><use href="#logo-cps"/></svg><svg class="logo logo--govsp logo-govsp" viewBox="0 0 1101 239" role="img" aria-label="Governo do Estado de São Paulo"><use href="#logo-govsp"/></svg></div>
+ <p class="site-footer__copy">© 2002/2026 — Centro Paula Souza · Governo do Estado de São Paulo</p>
+ </div></footer>
+</div>
+
+<!-- ================= ÁREA DO ALUNO ================= -->
+<div data-view="aluno" hidden>
+ <header class="masthead"><div class="wrap">
+ <a class="icon-btn" href="#home" aria-label="Voltar para a página inicial"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></a>
+ <div class="brand">
+ <h1 class="brand__name" tabindex="-1">Área do Aluno</h1>
+ <span class="brand__sub">Fatec Taquaritinga</span>
+ </div>
+ </div></header>
+
+ <div class="student"><div class="wrap">
+ <img class="avatar" src="data:image/jpeg;base64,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" alt="" width="56" height="56">
+ <div>
+ <h2 data-bind="name"></h2>
+ <p><strong data-bind="course"></strong> · <span data-bind="shift"></span><br>Matrícula <span data-bind="enrollment"></span> · <span data-bind="term"></span></p>
+ </div>
+ </div></div>
+
+ <nav class="nav-main tabs" aria-label="Seções da Área do Aluno"><div class="wrap wrap--flush"><ul>
+ <li><a href="#aluno" data-tab="painel">Painel</a></li>
+ <li><a href="#notas" data-tab="notas">Notas</a></li>
+ <li><a href="#declaracao" data-tab="declaracao">Declaração</a></li>
+ </ul></div></nav>
+
+ <main>
+ <!-- Painel -->
+ <section class="panel" data-panel="painel" tabindex="-1" aria-label="Painel"><div class="wrap">
+ <div data-slot="alerts"></div>
+ <nav class="actions" aria-label="Ações rápidas">
+ <a href="#declaracao"><svg class="icon" aria-hidden="true"><use href="#i-file-down"/></svg>Emitir declaração de matrícula</a>
+ <a href="#notas"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Notas e faltas</a>
+ <a href="#"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Horário de aula</a>
+ </nav>
+ <div class="panel-grid">
+ <section class="box" aria-labelledby="cur-title">
+ <div class="box__head"><h3 id="cur-title">Disciplinas em curso</h3><a class="section__more" href="#notas">Ver notas →</a></div>
+ <ul data-slot="current"></ul>
+ </section>
+ <div>
+ <section class="box" aria-labelledby="prog-title">
+ <div class="box__head"><h3 id="prog-title">Progresso no curso</h3></div>
+ <div class="box__body">
+ <div class="progress__top"><b data-bind="progressPct"></b><span data-bind="progressHours"></span></div>
+ <div class="progress__bar" role="progressbar" aria-labelledby="prog-title" aria-valuemin="0" aria-valuemax="100" data-slot="progressbar"><span></span></div>
+ <ol class="steps" data-slot="steps"></ol>
+ </div>
+ <dl class="kpis">
+ <div><dt>Média geral</dt><dd data-bind="kpiAvg"></dd></div>
+ <div><dt>Frequência</dt><dd data-bind="kpiFreq"></dd></div>
+ <div><dt>Aprovações</dt><dd data-bind="kpiPassed"></dd></div>
+ </dl>
+ </section>
+ <section class="box" aria-labelledby="pend-title">
+ <div class="box__head"><h3 id="pend-title">Pendências</h3></div>
+ <ul class="box__body pending" data-slot="pending"></ul>
+ </section>
+ </div>
+ </div>
+ </div></section>
+
+ <!-- Notas -->
+ <section class="panel" data-panel="notas" tabindex="-1" aria-label="Notas" hidden><div class="wrap">
+ <div class="chips" role="group" aria-label="Escolher semestre" data-slot="chips"></div>
+ <div class="panel-grid">
+ <section class="box" aria-labelledby="sem-title">
+ <div class="box__head"><h3 id="sem-title" data-bind="semTitle"></h3><small data-bind="semAvg"></small></div>
+ <ul data-slot="grades"></ul>
+ <p class="box__note">Aprovação: média final ≥ 6,0 e frequência ≥ 75%. Pesos das avaliações conforme o plano de ensino de cada disciplina.</p>
+ </section>
+ <section class="box" aria-labelledby="chart-title">
+ <div class="box__head"><h3 id="chart-title">Média por semestre</h3></div>
+ <div class="box__body"><ol class="chart" data-slot="chart"></ol></div>
+ </section>
+ </div>
+ </div></section>
+
+ <!-- Declaração -->
+ <section class="panel" data-panel="declaracao" tabindex="-1" aria-label="Declaração de matrícula" hidden><div class="wrap">
+ <div class="panel-grid">
+ <div class="doc-stage">
+ <article class="doc" aria-label="Prévia da declaração de matrícula"><div class="doc__sheet"><div class="doc__page">
+ <div class="doc__sys"><span>SIGA · Sistema Integrado de Gestão Acadêmica</span><span>Emitido em <span data-bind="docDate"></span> às <span data-bind="docTime"></span> (horário de Brasília)</span></div>
+ <header class="doc__head">
+ <div class="doc__logos"><svg class="logo logo--cps logo-cps" viewBox="0 0 544 365" role="img" aria-label="Centro Paula Souza"><use href="#logo-cps"/></svg><svg class="logo logo--govsp logo-govsp" viewBox="0 0 1101 239" role="img" aria-label="Governo do Estado de São Paulo"><use href="#logo-govsp"/></svg></div>
+ <p class="doc__inst">Centro Estadual de Educação Tecnológica Paula Souza<b>Faculdade de Tecnologia de Taquaritinga</b>Secretaria Acadêmica</p>
+ </header>
+ <hr class="doc__rule">
+ <h2 class="doc__title">DECLARAÇÃO DE MATRÍCULA</h2>
+ <p class="doc__num">Nº&nbsp;<span data-bind="docNum"></span></p>
+ <dl class="doc__ident">
+ <div class="is-wide"><dt>Aluno(a)</dt><dd data-bind="docFullName"></dd></div>
+ <div><dt>RA</dt><dd data-bind="enrollment"></dd></div>
+ <div class="is-wide"><dt>Curso</dt><dd>CST em <span data-bind="course"></span></dd></div>
+ <div><dt>CPF</dt><dd data-bind="docCpf"></dd></div>
+ <div><dt>Turno</dt><dd data-bind="shift"></dd></div>
+ <div><dt>Período letivo</dt><dd data-bind="docTerm"></dd></div>
+ <div><dt>Semestre</dt><dd data-bind="docSemOf"></dd></div>
+ <div><dt>Ingresso</dt><dd data-bind="docIngress"></dd></div>
+ <div><dt>Situação</dt><dd>Matriculado(a)</dd></div>
+ <div><dt>Validade</dt><dd data-bind="docValid"></dd></div>
+ <div class="is-full" data-slot="docSchedule"><dt>Horário das aulas</dt><dd data-bind="docSchedule"></dd></div>
+ </dl>
+ <p class="doc__body"><b>DECLARAMOS</b>, a pedido do(a) interessado(a) e para fins de <span data-bind="docPurpose"></span>, que <b data-bind="docName"></b>, RA <span data-bind="enrollment"></span>, é aluno(a) regularmente matriculado(a) no <span data-bind="docSem"></span> semestre do Curso Superior de Tecnologia em <b data-bind="course"></b>, turno <span data-bind="docShiftLower"></span>, no <span data-bind="docTermLong"></span>, nesta Faculdade de Tecnologia de Taquaritinga, unidade do Centro Estadual de Educação Tecnológica Paula Souza.</p>
+ <p class="doc__body">O curso tem duração regular de <span data-bind="docTotalSems"></span> semestres. Esta declaração tem validade de 180 dias a partir da data de emissão ou até o término do período letivo, o que ocorrer primeiro.</p>
+ <p class="doc__place">Taquaritinga, <span data-bind="docDateLong"></span>.</p>
+ <p class="doc__sign"><b>Secretaria Acadêmica</b>Fatec Taquaritinga<br>Documento emitido eletronicamente. Dispensa carimbo e assinatura.</p>
+ <div class="doc__verify">
+ <svg class="doc__qr" viewBox="0 0 25 25" aria-hidden="true" data-slot="docQr"></svg>
+ <p>Código de autenticidade<strong data-bind="docAuth"></strong>Confira a autenticidade em <b>fatectq.cps.sp.gov.br/validar</b> informando o código acima ou leia o QR&nbsp;code. Documento válido até <b data-bind="docValid"></b>.</p>
+ </div>
+ <ul class="doc__address"><li>Av. Dr. Flávio Henrique Lemos, 585</li><li>Portal Itamaracá</li><li>CEP 15906-522</li><li>Taquaritinga/SP</li><li>(16) 3252-5250</li><li>fatectq.cps.sp.gov.br</li></ul>
+ </div></div></article>
+ </div>
+ <section class="box" aria-labelledby="emit-title">
+ <div class="box__head"><h3 id="emit-title">Emitir declaração</h3></div>
+ <div class="box__body">
+ <div class="field">
+ <label for="purpose">Finalidade</label>
+ <select id="purpose" data-action="purpose">
+ <option value="matricula">Comprovação de matrícula</option>
+ <option value="curricular">Comprovação curricular</option>
+ <option value="transporte">Passe escolar / transporte</option>
+ <option value="estagio">Estágio</option>
+ <option value="trabalho">Comprovação no trabalho</option>
+ </select>
+ </div>
+ <div class="doc-actions">
+ <button type="button" class="btn btn--red" data-action="doc-download">Baixar PDF</button>
+ <button type="button" class="btn btn--line" data-action="doc-share">Compartilhar</button>
+ <button type="button" class="btn btn--line" data-action="doc-refresh">Atualizar dados</button>
+ </div>
+ <p class="sr-only" aria-live="polite" data-slot="status"></p>
+ </div>
+ </section>
+ </div>
+ </div></section>
+ </main>
+</div>
+
+<!-- Menu lateral (mobile) -->
+<dialog class="drawer" id="menu" aria-labelledby="menu-title">
+ <div class="drawer__head"><span id="menu-title">MENU</span>
+ <button type="button" class="icon-btn" data-action="menu-close" aria-label="Fechar menu"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+ </div>
+ <form class="drawer__search" role="search" action="#"><label for="q2" class="sr-only">Buscar no site</label><input id="q2" type="search" placeholder="Buscar no site"></form>
+ <nav aria-label="Menu completo">
+ <details><summary>Cursos</summary><ul><li><a href="#cursos">Agronegócio</a></li><li><a href="#cursos">Análise e Desenvolvimento de Sistemas</a></li><li><a href="#cursos">ADS – AMS</a></li><li><a href="#cursos">Gestão Empresarial – EaD</a></li><li><a href="#cursos">Produção Industrial</a></li><li><a href="#cursos">Gestão da Produção Industrial (novo)</a></li><li><a href="#cursos">Sistemas para Internet</a></li><li><a href="#cursos">Pós em Gestão da Produção Industrial</a></li></ul></details>
+ <details><summary>Institucional</summary><ul><li><a href="#institucional">Quem somos</a></li><li><a href="#">Grupos de pesquisa</a></li><li><a href="#">Calendário letivo</a></li><li><a href="#">Fale conosco</a></li><li><a href="#">Regulamento geral</a></li><li><a href="#">Identidade visual</a></li><li><a href="#">Documentação de estágio</a></li><li><a href="#">PDI</a></li><li><a href="#">CPA</a></li></ul></details>
+ <details><summary>Aluno</summary><ul><li><a href="#aluno">Área do Aluno</a></li><li><a href="#">SIGA (para alunos)</a></li><li><a href="#">Tutoriais SIGA</a></li><li><a href="#">Exame de proficiência de línguas</a></li><li><a href="#">Teams / E-mail</a></li></ul></details>
+ <details><summary>Professor</summary><ul><li><a href="#">SIGA (para professor)</a></li><li><a href="#">Teams</a></li><li><a href="#">E-mail @fatectq.edu.br</a></li><li><a href="#">E-mail @fatec.sp.gov.br</a></li></ul></details>
+ <details><summary>Vestibular</summary><ul><li><a href="#vestibular">Inscrições</a></li><li><a href="#">Exames anteriores</a></li><li><a href="#">Matrícula remota – ingressantes</a></li></ul></details>
+ <details><summary>Links úteis</summary><ul><li><a href="#">WebSAI</a></li><li><a href="#">Vídeo institucional</a></li><li><a href="#">Revista Interface Tecnológica</a></li><li><a href="#">CPS Carreiras</a></li><li><a href="#">Biblioteca</a></li><li><a href="#">Sistema de reserva</a></li></ul></details>
+ </nav>
+</dialog>
+
+<script>
+(() => {
+ 'use strict';
+
+ /* ---------- Dados de demonstração ---------- */
+ const STUDENT = {
+ name: 'Talis Galhardi',
+ fullName: 'Talis Henrique Corrêa Galhardi',
+ cpf: '404.036.558-54',
+ course: 'Análise e Desenvolvimento de Sistemas',
+ shift: 'Noite',
+ enrollment: '981234-19',
+ schedule: 'segunda a sexta-feira, das 19h00 às 22h30; sábado, das 08h00 às 11h30',
+ currentSem: 3,
+ totalSems: 6,
+ hours: { done: 800, total: 2400 }, // 2.880 aulas = 2.400 h de disciplinas
+ pending: [
+ ['Estágio supervisionado (a partir do 3º sem.)', '0 de 240 h'],
+ ['Trabalho de Graduação (a partir do 5º sem.)', '0 de 160 h'],
+ ['Dependência', 'Cálculo (MCA-002)']
+ ]
+ };
+
+ // Matriz curricular de ADS do Centro Paula Souza (noturno, 24 aulas semanais).
+ // p2/work = null → disciplina em curso.
+ const SEMESTERS = {
+ 1: [
+ { code: 'ILM-001', name: 'Programação em Microinformática', p1: 8.0, p2: 8.5, work: 9.0, freq: 95 },
+ { code: 'IAL-002', name: 'Algoritmos e Lógica de Programação', p1: 7.0, p2: 8.0, work: 8.5, freq: 93 },
+ { code: 'IHW-100', name: 'Laboratório de Hardware', p1: 8.5, p2: 9.0, work: 9.0, freq: 90 },
+ { code: 'IAC-001', name: 'Arquitetura e Organização de Computadores', p1: 6.0, p2: 6.5, work: 7.5, freq: 88 },
+ { code: 'AAG-001', name: 'Administração Geral', p1: 7.5, p2: 8.0, work: 8.5, freq: 96 },
+ { code: 'MMD-001', name: 'Matemática Discreta', p1: 5.5, p2: 6.5, work: 7.0, freq: 91 },
+ { code: 'LIN-100', name: 'Inglês I', p1: 8.5, p2: 9.0, work: 9.5, freq: 92 }
+ ],
+ 2: [
+ { code: 'IES-100', name: 'Engenharia de Software I', p1: 7.5, p2: 8.0, work: 8.5, freq: 94 },
+ { code: 'ILP-010', name: 'Linguagem de Programação', p1: 7.0, p2: 8.5, work: 9.0, freq: 95 },
+ { code: 'ISI-002', name: 'Sistemas de Informação', p1: 7.5, p2: 7.0, work: 8.0, freq: 90 },
+ { code: 'CCG-001', name: 'Contabilidade', p1: 6.5, p2: 7.0, work: 7.5, freq: 89 },
+ { code: 'MCA-002', name: 'Cálculo', p1: 4.0, p2: 5.0, work: 6.5, freq: 84 },
+ { code: 'LPO-001', name: 'Comunicação e Expressão', p1: 8.0, p2: 8.5, work: 9.0, freq: 93 },
+ { code: 'LIN-200', name: 'Inglês II', p1: 8.0, p2: 8.5, work: 9.0, freq: 88 }
+ ],
+ 3: [
+ { code: 'IES-200', name: 'Engenharia de Software II', p1: 7.5, p2: null, work: null, freq: 94, prof: 'Prof. Me. Ricardo Alves', time: 'Seg · 19h00–22h30 · Lab. 3' },
+ { code: 'IED-001', name: 'Estruturas de Dados', p1: 6.5, p2: null, work: null, freq: 92, prof: 'Prof. Dr. Carlos Mendes', time: 'Ter · 19h00–22h30 · Lab. 2' },
+ { code: 'ISO-100', name: 'Sistemas Operacionais I', p1: 7.0, p2: null, work: null, freq: 90, prof: 'Prof. Esp. Marcelo Dias', time: 'Qua · 19h00–22h30 · Lab. 1' },
+ { code: 'MET-100', name: 'Estatística Aplicada', p1: 6.0, p2: null, work: null, freq: 88, prof: 'Profa. Ma. Juliana Rocha', time: 'Qui · 19h00–22h30 · Sala 12' },
+ { code: 'IHC-001', name: 'Interação Humano Computador', p1: 9.0, p2: null, work: null, freq: 100, prof: 'Profa. Ma. Paula Lima', time: 'Sex · 19h00–20h40 · Lab. 4' },
+ { code: 'HST-002', name: 'Sociedade e Tecnologia', p1: 8.5, p2: null, work: null, freq: 95, prof: 'Prof. Me. André Santos', time: 'Sex · 20h50–22h30 · Sala 8' },
+ { code: 'CEF-100', name: 'Economia e Finanças', p1: 7.5, p2: null, work: null, freq: 85, prof: 'Prof. Me. Fábio Moreira', time: 'Sáb · 08h00–09h40 · Sala 10' },
+ { code: 'LIN-300', name: 'Inglês III', p1: 8.0, p2: null, work: null, freq: 78, prof: 'Profa. Esp. Renata Costa', time: 'Sáb · 09h50–11h30 · Sala 10' }
+ ]
+ };
+
+ const RULES = { minGrade: 6, minFreq: 75, maxAbsence: 25, warnFreq: 80, weights: { p1: 0.4, p2: 0.4, work: 0.2 } };
+ const ALERTS = [{ type: 'warn', title: 'Rematrícula para o 1º semestre de 2027', text: 'Confira o prazo no calendário acadêmico e inclua Cálculo (DP) na sua grade pelo SIGA.' }];
+ const PURPOSES = {
+ matricula: 'comprovação de matrícula',
+ curricular: 'comprovação curricular',
+ transporte: 'obtenção de passe escolar / transporte estudantil',
+ estagio: 'celebração de termo de compromisso de estágio',
+ trabalho: 'comprovação junto ao empregador'
+ };
+ const ROUTES = { '': ['home'], home: ['home'], aluno: ['aluno', 'painel'], notas: ['aluno', 'notas'], declaracao: ['aluno', 'declaracao'] };
+ const ZOOM = { min: 0.875, max: 1.375, step: 0.125 };
+
+ /* ---------- Utilidades ---------- */
+ const $ = (sel, root = document) => root.querySelector(sel);
+ const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+ const num = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+ const fmt = (n) => (n == null ? '–' : num.format(n));
+ const avg = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length;
+ const bind = (key, value) => $$(`[data-bind="${key}"]`).forEach((el) => { el.textContent = value; });
+ const slot = (key) => $(`[data-slot="${key}"]`);
+
+ const finalGrade = (s) => (s.p2 == null ? null
+ : Math.round((s.p1 * RULES.weights.p1 + s.p2 * RULES.weights.p2 + s.work * RULES.weights.work) * 10) / 10);
+ const passed = (s) => finalGrade(s) >= RULES.minGrade && s.freq >= RULES.minFreq;
+ const isCurrent = (sem) => Number(sem) === STUDENT.currentSem;
+ const semAverage = (sem) => avg(SEMESTERS[sem].map((s) => (isCurrent(sem) ? s.p1 : finalGrade(s))));
+ const completed = () => Object.keys(SEMESTERS).filter((k) => !isCurrent(k)).flatMap((k) => SEMESTERS[k]);
+ const initials = (name) => { const p = name.split(' '); return (p[0][0] + p[p.length - 1][0]).toUpperCase(); };
+ const termLabel = (d = new Date()) => `${d.getMonth() >= 6 ? 2 : 1}º sem/${d.getFullYear()}`;
+
+ /* ---------- Perfil ---------- */
+ function renderProfile() {
+ bind('name', STUDENT.name);
+ bind('course', STUDENT.course);
+ bind('shift', STUDENT.shift);
+ bind('enrollment', STUDENT.enrollment);
+ bind('term', `${STUDENT.currentSem}º semestre · ${termLabel()}`);
+ }
+
+ /* ---------- Painel ---------- */
+ function renderDashboard() {
+ const current = SEMESTERS[STUDENT.currentSem];
+ const absenceAlerts = current.filter((s) => s.freq < RULES.warnFreq).map((s) => ({
+ type: 'danger',
+ title: `${s.name}: ${100 - s.freq}% de faltas`,
+ text: `O limite é ${RULES.maxAbsence}% das aulas. Acima disso, a reprovação é por falta.`
+ }));
+ slot('alerts').innerHTML = [...ALERTS, ...absenceAlerts].map((a) => `
+ <div class="alert${a.type === 'warn' ? ' alert--warn' : ''}" role="status">
+ <span aria-hidden="true">${a.type === 'warn' ? '⚠' : '!'}</span>
+ <div><strong>${esc(a.title)}</strong>${esc(a.text)}</div>
+ </div>`).join('');
+
+ slot('current').innerHTML = current.map((s) => `
+ <li class="subject">
+ <span class="subject__code">${esc(s.code)}</span>
+ <div><h4>${esc(s.name)}</h4><p>${esc(s.prof)}<br>${esc(s.time)}</p></div>
+ <div class="subject__nums">
+ <b>${fmt(s.p1)}</b><small>P1 · ${s.freq}% freq.</small>
+ <div class="meter${s.freq < RULES.warnFreq ? ' meter--low' : ''}" aria-hidden="true"><span style="width:${s.freq}%"></span></div>
+ </div>
+ </li>`).join('');
+
+ const pct = Math.round((STUDENT.hours.done / STUDENT.hours.total) * 100);
+ bind('progressPct', `${pct}%`);
+ bind('progressHours', `${STUDENT.hours.done.toLocaleString('pt-BR')} de ${STUDENT.hours.total.toLocaleString('pt-BR')} horas`);
+ const bar = slot('progressbar');
+ bar.setAttribute('aria-valuenow', pct);
+ bar.firstElementChild.style.width = `${pct}%`;
+ slot('steps').innerHTML = Array.from({ length: STUDENT.totalSems }, (_, i) => {
+ const n = i + 1;
+ const cls = n < STUDENT.currentSem ? 'is-done' : n === STUDENT.currentSem ? 'is-now' : '';
+ return `<li class="${cls}"${n === STUDENT.currentSem ? ' aria-current="step"' : ''}>${n}º</li>`;
+ }).join('');
+
+ const done = completed();
+ bind('kpiAvg', fmt(avg(done.map(finalGrade))));
+ bind('kpiFreq', `${Math.round(avg(Object.values(SEMESTERS).flat().map((s) => s.freq)))}%`);
+ bind('kpiPassed', done.filter(passed).length);
+ slot('pending').innerHTML = STUDENT.pending.map(([k, v]) => `<li>${esc(k)}: <b>${esc(v)}</b></li>`).join('');
+ }
+
+ /* ---------- Notas ---------- */
+ let selectedSem = STUDENT.currentSem;
+ function renderGrades() {
+ slot('chips').innerHTML = Object.keys(SEMESTERS).map((k) =>
+ `<button type="button" data-action="semester" data-sem="${k}" aria-pressed="${Number(k) === selectedSem}">${k}º semestre</button>`).join('');
+
+ const cur = isCurrent(selectedSem);
+ bind('semTitle', `${selectedSem}º semestre${cur ? ' (em curso)' : ''}`);
+ bind('semAvg', `${cur ? 'Média parcial' : 'Média'} ${fmt(semAverage(selectedSem))}`);
+ slot('grades').innerHTML = SEMESTERS[selectedSem].map((s) => {
+ const [cls, label] = cur ? ['cur', 'Em curso'] : passed(s) ? ['ok', 'Aprovado'] : ['bad', 'Reprovado'];
+ return `<li class="grade">
+ <div class="grade__top"><h4>${esc(s.name)}</h4><span class="badge badge--${cls}">${label}</span></div>
+ <dl class="grade__table">
+ <div><dt>P1</dt><dd>${fmt(s.p1)}</dd></div>
+ <div><dt>P2</dt><dd>${fmt(s.p2)}</dd></div>
+ <div><dt>Trab.</dt><dd>${fmt(s.work)}</dd></div>
+ <div class="is-final"><dt>Final</dt><dd>${fmt(finalGrade(s))}</dd></div>
+ <div><dt>Freq.</dt><dd>${s.freq}%</dd></div>
+ </dl></li>`;
+ }).join('');
+
+ slot('chart').innerHTML = Object.keys(SEMESTERS).map((k) => {
+ const v = semAverage(k);
+ const now = isCurrent(k);
+ return `<li class="${now ? 'is-now' : ''}"><b>${fmt(v)}</b><i style="height:${v * 10}%" aria-hidden="true"></i>
+ ${k}º<span class="sr-only"> semestre${now ? ' (parcial)' : ''}</span></li>`;
+ }).join('');
+ }
+
+ /* ---------- Declaração ---------- */
+ function renderDeclaration({ newAuth = false } = {}) {
+ const d = new Date();
+ const half = d.getMonth() >= 6 ? 2 : 1;
+ const idx = d.getFullYear() * 2 + (half - 1);
+ const ing = idx - (STUDENT.currentSem - 1);
+ const valid = new Date(d.getTime() + 180 * 864e5);
+ const termEnd = new Date(d.getFullYear(), half === 2 ? 11 : 5, half === 2 ? 20 : 30);
+ const until = valid < termEnd ? valid : termEnd;
+ const purpose = $('#purpose').value;
+ bind('docName', STUDENT.fullName.toUpperCase());
+ bind('docFullName', STUDENT.fullName);
+ bind('docCpf', STUDENT.cpf.replace(/^\d{3}\.(\d{3})\.(\d{3})-\d{2}$/, '***.$1.$2-**'));
+ bind('docDate', d.toLocaleDateString('pt-BR'));
+ bind('docDateLong', d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }));
+ bind('docTime', d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }));
+ bind('docSem', `${STUDENT.currentSem}º`);
+ bind('docSemOf', `${STUDENT.currentSem}º de ${STUDENT.totalSems}`);
+ bind('docTotalSems', STUDENT.totalSems);
+ bind('docShiftLower', STUDENT.shift.toLowerCase());
+ bind('docTerm', `${half}º sem/${d.getFullYear()}`);
+ bind('docTermLong', `${half}º semestre letivo de ${d.getFullYear()}`);
+ bind('docIngress', `Vestibular · ${(ing % 2) + 1}º sem/${Math.floor(ing / 2)}`);
+ bind('docValid', until.toLocaleDateString('pt-BR'));
+ bind('docSchedule', STUDENT.schedule);
+ slot('docSchedule').hidden = !['transporte', 'estagio'].includes(purpose);
+ bind('docPurpose', PURPOSES[purpose]);
+ const auth = $('[data-bind="docAuth"]');
+ if (newAuth || !auth.textContent) {
+ const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+ const r = crypto.getRandomValues(new Uint8Array(16));
+ bind('docAuth', [...r].map((b) => A[b % A.length]).join('').match(/.{4}/g).join('-'));
+ bind('docNum', `${d.getFullYear()}/${String(crypto.getRandomValues(new Uint32Array(1))[0] % 1e6).padStart(6, '0')}`);
+ renderQr(r);
+ }
+ }
+
+ // QR ilustrativo (não escaneável): padrões de posição + módulos derivados do código
+ function renderQr(seed) {
+ const N = 25; const on = [];
+ const finder = (x, y) => { for (let i = 0; i < 7; i++) for (let j = 0; j < 7; j++) {
+ const e = i === 0 || i === 6 || j === 0 || j === 6; const c = i >= 2 && i <= 4 && j >= 2 && j <= 4;
+ if (e || c) on.push([x + i, y + j]); } };
+ const inFinder = (x, y) => (x < 8 && y < 8) || (x > N - 9 && y < 8) || (x < 8 && y > N - 9);
+ finder(0, 0); finder(N - 7, 0); finder(0, N - 7);
+ let s = seed.reduce((a, b) => (a * 31 + b) >>> 0, 7);
+ for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+ if (inFinder(x, y)) continue;
+ s = (s * 1103515245 + 12345) >>> 0;
+ if ((s >>> 16) & 1) on.push([x, y]);
+ }
+ slot('docQr').innerHTML = on.map(([x, y]) => `<rect x="${x}" y="${y}" width="1.02" height="1.02"/>`).join('');
+ }
+
+ async function shareDeclaration() {
+ const text = `Declaração de matrícula — autenticação ${$('[data-bind="docAuth"]').textContent}`;
+ const status = slot('status');
+ try {
+ if (navigator.share) { await navigator.share({ title: 'Declaração de matrícula', text }); return; }
+ await navigator.clipboard.writeText(text);
+ status.textContent = 'Código copiado para a área de transferência.';
+ } catch { status.textContent = 'Não foi possível compartilhar.'; }
+ }
+
+ function printDeclaration() {
+ document.documentElement.classList.add('is-printing-doc');
+ window.print();
+ }
+
+ /* ---------- Acessibilidade ---------- */
+ let zoom = 1;
+ const setZoom = (z) => { zoom = Math.min(ZOOM.max, Math.max(ZOOM.min, z)); document.documentElement.style.setProperty('--zoom', zoom); };
+ function toggleContrast(btn) {
+ const on = document.documentElement.classList.toggle('is-contrast');
+ btn.setAttribute('aria-pressed', String(on));
+ }
+
+ /* ---------- Rotas ---------- */
+ let currentView = 'home';
+ let booted = false;
+ function route() {
+ const hash = decodeURIComponent(location.hash.slice(1));
+ const match = ROUTES[hash];
+ if (!match) {
+ // âncora interna da home (#cursos, #vestibular…): garante a home visível
+ const target = hash && document.getElementById(hash);
+ if (target && currentView !== 'home') { show('home'); target.scrollIntoView(); }
+ return;
+ }
+ const [view, panel] = match;
+ const changed = show(view);
+ if (panel) {
+ $$('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== panel; });
+ $$('[data-tab]').forEach((a) => (a.dataset.tab === panel ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+ if (!changed && booted) $(`[data-panel="${panel}"]`).focus({ preventScroll: true });
+ }
+ window.scrollTo(0, 0);
+ }
+ function show(view) {
+ if (view === currentView) return false;
+ $$('[data-view]').forEach((v) => { v.hidden = v.dataset.view !== view; });
+ currentView = view;
+ if (booted) $(`[data-view="${view}"] h1`).focus({ preventScroll: true });
+ return true;
+ }
+
+ /* ---------- Eventos (delegação) ---------- */
+ const menu = $('#menu');
+ document.addEventListener('click', (e) => {
+ if (e.target.closest('a[href="#"]')) e.preventDefault(); // links ainda sem destino no protótipo
+ const el = e.target.closest('[data-action]');
+ if (el) {
+ switch (el.dataset.action) {
+ case 'menu-open': menu.showModal(); break;
+ case 'menu-close': menu.close(); break;
+ case 'zoom-in': setZoom(zoom + ZOOM.step); break;
+ case 'zoom-out': setZoom(zoom - ZOOM.step); break;
+ case 'contrast': toggleContrast(el); break;
+ case 'semester': selectedSem = Number(el.dataset.sem); renderGrades(); $(`[data-sem="${selectedSem}"]`).focus(); break;
+ case 'doc-download': renderDeclaration({ newAuth: true }); printDeclaration(); break;
+ case 'doc-share': shareDeclaration(); break;
+ case 'doc-refresh': renderDeclaration({ newAuth: true }); slot('status').textContent = 'Dados atualizados.'; break;
+ default: break;
+ }
+ }
+ if (e.target === menu) menu.close(); // clique no fundo
+ if (menu.open && e.target.closest('#menu a')) menu.close();
+ });
+ document.addEventListener('change', (e) => { if (e.target.matches('[data-action="purpose"]')) renderDeclaration(); });
+ document.addEventListener('submit', (e) => { if (e.target.matches('[role="search"]')) e.preventDefault(); });
+ window.addEventListener('beforeprint', () => {
+ if ($('[data-panel="declaracao"]').hidden || currentView !== 'aluno') return;
+ document.documentElement.classList.add('is-printing-doc');
+ renderDeclaration();
+ });
+ window.addEventListener('afterprint', () => document.documentElement.classList.remove('is-printing-doc'));
+ window.addEventListener('hashchange', route);
+
+ /* ---------- Escala da prévia A4 (layout em tamanho real, reduzido para caber) ---------- */
+ const docEl = $('.doc');
+ const fitDoc = () => { const w = docEl.clientWidth; if (w) docEl.style.setProperty('--s', w / $('.doc__sheet').offsetWidth); };
+ new ResizeObserver(fitDoc).observe(docEl);
+
+ /* ---------- Início ---------- */
+ renderProfile();
+ renderDashboard();
+ renderGrades();
+ renderDeclaration();
+ route();
+ booted = true;
+})();
+</script>
+</body>
+</html>
